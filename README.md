@@ -78,21 +78,6 @@ This replaces `~/.config/llama/models.user.ini`. If you've put your own
 settings there, paste the contents of the file(s) at the end instead.
 Then restart the Llama app.
 
-**pi** (opencode needs nothing: each task workspace gets its own `opencode.json`):
-
-```sh
-mkdir -p ~/.pi/agent && cp -n setup/pi-models.json ~/.pi/agent/models.json
-```
-
-If you already had a `models.json`, `cp -n` leaves it alone: add the
-`llama-workshop` entry from `setup/pi-models.json` under `"providers"` by hand.
-
-Then check that everything is green:
-
-```sh
-setup/check.sh
-```
-
 ### 4. Try the agent once
 
 opencode downloads a package the first time it's used, so start it once now:
