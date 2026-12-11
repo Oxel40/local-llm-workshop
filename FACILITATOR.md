@@ -20,13 +20,13 @@ prefill makes agents slow, and every model makes things up with confidence.
 These were **not tested against live models** when the repo was built. Check
 them on a real machine:
 
-- [ ] `setup/install.sh` → restart app → `setup/check.sh` shows `ctx 32768` (65536 for Qwen4).
+- [ ] README step 3 → restart app → `setup/check.sh` shows `ctx 32768` (65536 for Qwen4).
       If not, the app may need the section headers spelled differently; compare with
       `~/Library/Application Support/Llama/models.ini`.
 - [ ] `~/.llama-app/llama download -hf <repo>:<quant>` is the right download syntax (`llama download --help`).
 - [ ] `setup/bench.py --think on|off` actually toggles Qwen4's thinking (it sends
       `chat_template_kwargs.enable_thinking`). Look for "thinking: N chars" with `--show`.
-- [ ] Does `reasoning-budget = 2048` in models.user.ini cap thinking without
+- [ ] Does `reasoning-budget = 2048` in qwen4.user.ini cap thinking without
       breaking tool calls? If agent runs on Qwen4 stall, switch to `reasoning = off`.
 - [ ] Llama app chat: does it accept `.wav` for Gemma 4 12B and LFM3-Omni? (Through the API both
       take images and audio, verified 2026-12-11.)
@@ -47,9 +47,9 @@ them on a real machine:
 > 2. Run `python3 --version && git --version` in Terminal. You need Python 3.9+
 >    (if it's missing, run `xcode-select --install`).
 > 3. Install opencode *(or pi)*.
-> 4. Clone [repo] and follow "Setup" in the README: download the
->    models for your RAM size (that's the slow part, 10–40 GB), then run
->    `setup/install.sh` and `setup/check.sh`.
+> 4. Clone [repo] and follow "Setup" in the README: copy the
+>    models for your RAM size (that's the slow part, 10–40 GB), then
+>    paste the settings commands and run `setup/check.sh`.
 > 5. Reply with your Mac model + RAM and whether check.sh was green.
 >
 > 18 GB Macs are fine for the chat part. The coding-agent part works best with 32 GB+.

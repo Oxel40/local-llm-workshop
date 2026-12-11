@@ -69,7 +69,7 @@ for mid, min_ram, agentic in MODELS:
     ctx = ctx_of(m)
     note = "ctx %s, input %s" % (ctx or "?", inputs)
     if agentic and ctx is not None and ctx < 32768:
-        warn("%s  %s -- below 32k: run setup/install.sh and restart the app" % (mid, note))
+        warn("%s  %s -- below 32k: copy the settings (README step 3) and restart the app" % (mid, note))
     elif not expected:
         warn("%s  %s -- installed, but %d GB RAM is tight for it" % (mid, note, ram))
     else:

@@ -54,15 +54,39 @@ Or download them from the Llama app's model browser, or with
 
 ### 3. Settings
 
+Get the repo, then paste the commands for the Llama app and your agent.
+
 ```sh
 git clone <this repo> && cd local-llm-workshop
-setup/install.sh      # workshop settings for the Llama app (and pi)
-# restart the Llama app
-setup/check.sh        # everything green?
 ```
 
-`install.sh` adds a clearly marked block to `~/.config/llama/models.user.ini`
-and keeps a backup and your own settings.
+**Llama app** (context size, sampling, thinking budget):
+
+```sh
+mkdir -p ~/.config/llama
+cp setup/models.user.ini ~/.config/llama/models.user.ini
+# 32 GB+ only, adds Qwen4:
+sed "s|~/|$HOME/|" setup/qwen4.user.ini >> ~/.config/llama/models.user.ini
+```
+
+This replaces `~/.config/llama/models.user.ini`. If you've put your own
+settings there, paste the contents of the two files at the end instead.
+Then restart the Llama app.
+
+**pi** (opencode needs nothing: each task workspace gets its own `opencode.json`):
+
+```sh
+mkdir -p ~/.pi/agent && cp -n setup/pi-models.json ~/.pi/agent/models.json
+```
+
+If you already had a `models.json`, `cp -n` leaves it alone: add the
+`llama-workshop` entry from `setup/pi-models.json` under `"providers"` by hand.
+
+Then check that everything is green:
+
+```sh
+setup/check.sh
+```
 
 ### 4. Try the agent once
 
@@ -79,7 +103,7 @@ For pi: run `pi` there instead, then `/model` → a `llama-workshop` model.
 
 ```
 tasks/            the workshop: overview, chat tasks, agent tasks, results sheet
-setup/            install.sh, check.sh, bench.py, model configs
+setup/            Llama/opencode/pi configs, check.sh, bench.py
 FACILITATOR.md    run sheet, answer keys, dry-run checklist (spoilers)
 work/             agent work copies (git-ignored)
 ```
