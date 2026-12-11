@@ -1,0 +1,1959 @@
+order_id,order_date,region,product,quantity,unit_price,currency,status
+100001,2026-01-01,syd,Kvarn,2,1959.07,SEK,completed
+100002,2026-01-01,Mitt,Mjölkskummare,2,527.55,SEK,completed
+100003,2026-01-01,Norr,Termos,1,22.54,EUR,Completed
+100004,2026-01-02,Norr,Espressomaskin,1,6684.53,SEK,completed
+100005,2026-01-02,Norr,Kvarn,1,1886.18,SEK,completed
+100006,2026-01-02,Mitt,Espressomaskin,1,6996.43,SEK,completed
+100007,2026-01-02,Syd,Espressomaskin,2,7201.07,SEK,refunded
+100008,2026-01-02,syd,Mjölkskummare,1,569.25,SEK,completed
+100009,2026-01-03,Norr,Mjölkskummare,1,50.32,EUR,completed
+100010,2026-01-03,Mitt,Termos,2,258.38,SEK,completed
+100011,2026-01-03,väst,Kaffebönor 1kg,1,180.68,SEK,completed
+100012,2026-01-03,Väst,Termos,3,246.69,SEK,refunded
+100013,2026-01-03,Mitt,Mjölkskummare,10,574.56,SEK,completed
+100014,2026-01-04,Syd,Kvarn,5,1913.41,SEK,completed
+100015,2026-01-04,VÄST,Mjölkskummare,1,49.49,EUR,completed
+100016,2026-01-05,Öst,Kaffebryggare,10,1341.56,SEK,refunded
+100017,2026-01-06,NORR,Kvarn,10,1875.74,SEK,refunded
+100018,2026-01-06,Syd,Kvarn,10,1960.67,SEK,cancelled
+100019,2026-01-06,Öst,Kaffebryggare,5,1322.63,SEK,completed
+100020,2026-01-06,Syd,Mjölkskummare,3,48.09,EUR,completed
+100021,2026-01-07,Norr,Kaffebönor 1kg,2,186.81,SEK,refunded
+100022,2026-01-07,Mitt,Kaffebryggare,2,1269.77,SEK,Completed
+100023,2026-01-07,Syd,Termos,1,236.92,SEK,completed
+100024,2026-01-07,Syd,Mjölkskummare,5,571.44,SEK,completed
+100025,2026-01-08,Syd,Espressomaskin,2,7252.04,SEK,completed
+100026,2026-01-08,Väst,Kaffebönor 1kg,5,190.53,SEK,completed
+100027,2026-01-08,Syd,Mjölkskummare,3,565.71,SEK,completed
+100028,2026-01-08,väst,Termos,1,254.86,SEK,completed
+100029,2026-01-08,Öst,Kaffebryggare,5,1292.84,SEK,completed
+100030,2026-01-08,Norr,Kvarn,2,168.49,EUR,completed
+100031,2026-01-08,Norr,Mjölkskummare,1,549.87,SEK,Completed
+100032,2026-01-08,Väst,Mjölkskummare,1,49.36,EUR,Completed
+100033,2026-01-08,Mitt,Termos,1,241.50,SEK,completed
+100034,2026-01-09,Mitt,Kaffebryggare,1,1256.85,SEK,completed
+100035,2026-01-09,Norr,Mjölkskummare,1,50.38,EUR,completed
+100036,2026-01-09,ÖST,Kaffebryggare,10,1337.85,SEK,completed
+100037,2026-01-09,Öst,Kaffebryggare,10,114.95,EUR,Completed
+100038,2026-01-09,Väst,Termos,1,22.60,EUR,completed
+100039,2026-01-09,Öst,Kaffebönor 1kg,1,16.45,EUR,completed
+100040,2026-01-09,Öst,Kaffebryggare,1,1308.09,SEK,completed
+100041,2026-01-09, Väst ,Mjölkskummare,1,49.77,EUR,Completed
+100042,2026-01-09, Öst ,Termos,2,22.86,EUR,completed
+100043,2026-01-09,Syd,Kaffebönor 1kg,2,16.46,EUR,completed
+100044,2026-01-09,Norr,Termos,1,241.05,SEK,completed
+100045,2026-01-10,Syd,Mjölkskummare,2,561.52,SEK,refunded
+100046,10.01.2026,Norr,Mjölkskummare,10,535.81,SEK,completed
+100047,2026-01-10,öst,Termos,3,245.80,SEK,completed
+100048,2026-01-10,Öst,Termos,3,255.24,SEK,Completed
+100049,2026-01-10,Syd,Termos,1,240.53,SEK,completed
+100050,2026-01-11,SYD,Kaffebönor 1kg,1,198.06,SEK,cancelled
+100051,2026-01-12,Öst,Termos,1,22.78,EUR,completed
+100052,2026-01-12,VÄST,Kaffebryggare,10,1305.55,SEK,Completed
+100053,2026-01-12,Norr,Kvarn,10,1903.76,SEK,completed
+100054,2026-01-12,Väst,Kaffebönor 1kg,1,184.60,SEK,completed
+100055,2026-01-12, Norr ,Espressomaskin,2,6861.29,SEK,cancelled
+100056,2026-01-12,Mitt,Mjölkskummare,1,567.94,SEK,completed
+100057,2026-01-13,Syd,Espressomaskin,3,6827.55,SEK,cancelled
+100058,2026-01-13,Mitt,Espressomaskin,2,6727.38,SEK,completed
+100059,2026-01-13,Syd,Mjölkskummare,1,549.05,SEK,completed
+100060,2026-01-13,Mitt,Mjölkskummare,10,574.69,SEK,completed
+100061,2026-01-13,Väst,Kaffebryggare,1,1307.27,SEK,completed
+100062,2026-01-14,Norr,Mjölkskummare,2,526.56,SEK,completed
+100063,2026-01-14, Mitt ,Espressomaskin,1,6833.08,SEK,cancelled
+100064,2026-01-14,syd,Kaffebryggare,1,1241.86,SEK,cancelled
+100065,2026-01-15,Väst,Kvarn,3,170.24,EUR,Completed
+100066,2026-01-15,Väst,Mjölkskummare,1,50.47,EUR,completed
+100067,2026-01-15,syd,Termos,2,22.89,EUR,completed
+100068,2026-01-15,Väst,Kvarn,1,1805.95,SEK,completed
+100069,2026-01-15,ÖST,Kvarn,1,1882.21,SEK,completed
+100070,2026-01-15,Mitt,Kaffebönor 1kg,2,190.00,SEK,completed
+100071,2026-01-16,Väst,Espressomaskin,1,6653.83,SEK,completed
+100072,2026-01-16,Mitt,Espressomaskin,3,608.35,EUR,completed
+100073,2026-01-16,Mitt,Kaffebryggare,3,112.87,EUR,refunded
+100074,2026-01-16,Syd,Termos,3,241.34,SEK,completed
+100075,16.01.2026,Väst,Kaffebryggare,3,1303.48,SEK,completed
+100076,2026-01-16,Öst,Mjölkskummare,1,541.36,SEK,completed
+100077,2026-01-16,Väst,Kaffebönor 1kg,2,193.92,SEK,completed
+100078,2026-01-17,Mitt,Espressomaskin,1,6869.63,SEK,completed
+100079,2026-01-17,Öst,Kaffebryggare,1,1251.32,SEK,Completed
+100080,2026-01-17, Öst ,Mjölkskummare,1,561.27,SEK,completed
+100081,2026-01-17,Mitt,Termos,3,257.43,SEK,completed
+100082,2026-01-17,Öst,Mjölkskummare,2,540.97,SEK,completed
+100083,2026-01-18,Norr,Termos,3,247.28,SEK,completed
+100084,2026-01-18,Väst,Espressomaskin,2,7206.22,SEK,refunded
+100085,2026-01-18,Syd,Kvarn,2,1847.58,SEK,Completed
+100086,2026-01-18,Väst,Kaffebönor 1kg,2,190.54,SEK,completed
+100087,2026-01-19,Norr,Kvarn,1,1857.48,SEK,completed
+100088,2026-01-20,mitt,Termos,1,236.68,SEK,completed
+100089,2026-01-20,Väst,Mjölkskummare,1,573.62,SEK,completed
+100090,2026-01-20,Norr,Termos,2,258.93,SEK,completed
+100091,2026-01-20,Öst,Kaffebryggare,1,1298.24,SEK,refunded
+100092,2026-01-20,mitt,Espressomaskin,5,6709.58,SEK,completed
+100093,2026-01-20,Öst,Kaffebönor 1kg,2,188.83,SEK,cancelled
+100094,2026-01-20,Norr,Kvarn,5,1895.46,SEK,cancelled
+100095,2026-01-20,Öst,Kvarn,1,1908.67,SEK,completed
+100096,2026-01-20,Syd,Kaffebönor 1kg,5,186.68,SEK,completed
+100097,2026-01-20,Mitt,Termos,2,259.89,SEK,completed
+100098,2026-01-20,Norr,Kvarn,1,1850.20,SEK,refunded
+100099,2026-01-21,Norr,Espressomaskin,1,608.03,EUR,completed
+100100,21.01.2026,Mitt,Espressomaskin,5,7114.55,SEK,Completed
+100101,2026-01-21,Syd,Termos,2,243.22,SEK,completed
+100102,2026-01-21,Mitt,Kaffebryggare,1,114.18,EUR,completed
+100103,2026-01-21,Öst,Kaffebönor 1kg,3,196.18,SEK,completed
+100104,2026-01-21, Syd ,Kvarn,1,1872.04,SEK,completed
+100105,2026-01-22, Väst ,Kaffebönor 1kg,1,16.58,EUR,completed
+100106,2026-01-22,Öst,Kvarn,2,1925.29,SEK,completed
+100107,2026-01-22,väst,Espressomaskin,10,7133.06,SEK,completed
+100108,2026-01-22,öst,Kaffebryggare,1,117.39,EUR,completed
+100109,2026-01-22,Syd,Mjölkskummare,2,555.82,SEK,completed
+100110,2026-01-22,Väst,Mjölkskummare,2,49.66,EUR,Completed
+100111,2026-01-22,Öst,Mjölkskummare,2,49.70,EUR,Completed
+100112,2026-01-22,Öst,Mjölkskummare,2,534.46,SEK,completed
+100113,22.01.2026,Mitt,Kvarn,1,1798.28,SEK,completed
+100114,2026-01-23,Väst,Termos,10,241.57,SEK,completed
+100115,2026-01-23,Syd,Termos,1,254.19,SEK,cancelled
+100116,2026-01-23,Norr,Kaffebryggare,5,1256.59,SEK,refunded
+100117,2026-01-23, Syd ,Kaffebryggare,2,113.77,EUR,completed
+100118,24.01.2026,Väst,Termos,5,240.68,SEK,completed
+100119,2026-01-24,Syd,Mjölkskummare,1,533.74,SEK,completed
+100120,2026-01-24,Mitt,Termos,10,242.72,SEK,refunded
+100121,2026-01-24,ÖST,Espressomaskin,1,7136.09,SEK,refunded
+100122,2026-01-24,Mitt,Espressomaskin,5,626.21,EUR,completed
+100123,2026-01-24,VÄST,Termos,10,248.81,SEK,completed
+100124,2026-01-24,Norr,Kaffebryggare,1,1232.18,SEK,refunded
+100125,2026-01-24,Mitt,Espressomaskin,10,6952.46,SEK,refunded
+100126,2026-01-24,Syd,Espressomaskin,1,6829.19,SEK,refunded
+100127,2026-01-24,Norr,Kvarn,1,1882.43,SEK,Completed
+100128,2026-01-25,Mitt,Mjölkskummare,1,575.24,SEK,completed
+100129,2026-01-25,Väst,Espressomaskin,1,6659.40,SEK,completed
+100130,2026-01-25,syd,Mjölkskummare,1,527.14,SEK,refunded
+100131,2026-01-25,NORR,Espressomaskin,5,6740.89,SEK,completed
+100132,2026-01-25,Norr,Termos,1,249.41,SEK,Completed
+100133,25.01.2026,Mitt,Espressomaskin,1,610.19,EUR,completed
+100134,2026-01-25,Väst,Kvarn,3,1979.93,SEK,completed
+100135,2026-01-25,Väst,Termos,1,22.33,EUR,completed
+100136,2026-01-25,Öst,Espressomaskin,1,7209.99,SEK,completed
+100137,2026-01-26,Norr,Espressomaskin,10,7087.01,SEK,cancelled
+100138,2026-01-26,Mitt,Mjölkskummare,1,548.83,SEK,refunded
+100139,2026-01-26,Öst,Espressomaskin,3,6999.29,SEK,completed
+100140,2026-01-27,Mitt,Kvarn,10,1820.27,SEK,completed
+100141,2026-01-27,Öst,Kaffebryggare,2,1333.54,SEK,refunded
+100142,2026-01-27,Syd,Espressomaskin,1,6803.43,SEK,completed
+100143,2026-01-27,Mitt,Mjölkskummare,2,572.29,SEK,completed
+100144,2026-01-27,Mitt,Kvarn,2,172.60,EUR,completed
+100145,2026-01-28,väst,Kaffebönor 1kg,1,189.39,SEK,Completed
+100146,2026-01-28,Öst,Kaffebönor 1kg,10,180.18,SEK,completed
+100147,2026-01-28,syd,Kaffebönor 1kg,5,184.01,SEK,completed
+100148,2026-01-28,Öst,Kaffebönor 1kg,5,182.28,SEK,Completed
+100149,2026-01-28,Norr,Termos,3,22.55,EUR,completed
+100150,2026-01-28,Väst,Espressomaskin,1,607.08,EUR,completed
+100151,2026-01-28,Väst,Kvarn,1,1966.99,SEK,completed
+100152,2026-01-29,Mitt,Kvarn,1,1933.81,SEK,cancelled
+100153,2026-01-29,Syd,Kaffebönor 1kg,2,191.30,SEK,completed
+100154,2026-01-29,Öst,Espressomaskin,1,6862.11,SEK,completed
+100155,2026-01-29,Norr,Espressomaskin,3,6790.84,SEK,completed
+100156,29.01.2026,Syd,Espressomaskin,5,614.66,EUR,completed
+100157,2026-01-29,Väst,Termos,2,249.58,SEK,completed
+100158,2026-01-30, Väst ,Termos,10,22.77,EUR,completed
+100159,2026-01-30, Mitt ,Kaffebryggare,1,1229.61,SEK,completed
+100160,2026-01-30,Mitt,Kaffebönor 1kg,10,192.77,SEK,Completed
+100161,2026-01-30,Väst,Kaffebryggare,3,1288.76,SEK,Completed
+100162,2026-01-31,mitt,Kvarn,1,1801.90,SEK,completed
+100163,2026-01-31,mitt,Kaffebryggare,2,1239.51,SEK,completed
+100164,2026-01-31,Syd,Kaffebönor 1kg,5,195.08,SEK,cancelled
+100165,2026-01-31,Väst,Kaffebönor 1kg,2,180.08,SEK,refunded
+100166,2026-01-31,Väst,Kaffebönor 1kg,3,191.08,SEK,completed
+100167,2026-01-31,Norr,Mjölkskummare,1,571.26,SEK,completed
+100168,2026-01-31,Syd,Kvarn,10,1816.62,SEK,completed
+100169,2026-02-01,Öst,Kaffebryggare,5,1308.88,SEK,Completed
+100170,2026-02-01,Syd,Kvarn,5,1905.85,SEK,completed
+100171,2026-02-01,norr,Kvarn,1,1902.68,SEK,Completed
+100172,2026-02-01,Öst,Espressomaskin,3,6749.53,SEK,completed
+100173,2026-02-01,Norr,Mjölkskummare,3,555.54,SEK,completed
+100174,2026-02-01,väst,Termos,1,242.99,SEK,completed
+100175,01.02.2026,Öst,Mjölkskummare,2,50.02,EUR,completed
+100176,2026-02-01,Mitt,Kaffebönor 1kg,10,194.14,SEK,completed
+100177,2026-02-01,syd,Kaffebryggare,5,1287.61,SEK,Completed
+100178,01.02.2026,Syd,Kvarn,1,1940.13,SEK,Completed
+100179,2026-02-01,Norr,Termos,10,259.04,SEK,completed
+100180,2026-02-02,Öst,Termos,2,236.67,SEK,completed
+100181,2026-02-02,Norr,Termos,2,249.26,SEK,completed
+100182,2026-02-02,väst,Kvarn,1,1939.60,SEK,completed
+100183,2026-02-03,Öst,Espressomaskin,2,7250.29,SEK,completed
+100184,2026-02-03,Väst,Kaffebönor 1kg,1,195.01,SEK,completed
+100185,2026-02-03,Norr,Kaffebryggare,2,1268.69,SEK,Completed
+100186,2026-02-03,Mitt,Espressomaskin,1,6999.21,SEK,completed
+100187,2026-02-03,Mitt,Termos,5,258.12,SEK,Completed
+100188,2026-02-03,Syd,Kaffebryggare,1,1319.88,SEK,completed
+100189,2026-02-03,Syd,Kvarn,1,1862.91,SEK,completed
+100190,2026-02-04,Mitt,Mjölkskummare,1,559.47,SEK,refunded
+100191,2026-02-04,Öst,Mjölkskummare,1,571.50,SEK,completed
+100192,2026-02-04,syd,Espressomaskin,3,6825.87,SEK,completed
+100193,2026-02-04, Syd ,Espressomaskin,5,7044.77,SEK,cancelled
+100194,2026-02-04,Öst,Kaffebönor 1kg,1,186.79,SEK,cancelled
+100195,05.02.2026,Väst,Kaffebönor 1kg,1,193.12,SEK,completed
+100196,2026-02-05,Väst,Espressomaskin,1,6825.02,SEK,completed
+100197,05.02.2026,Väst,Kvarn,3,1806.22,SEK,Completed
+100198,2026-02-05,Norr,Kvarn,1,1892.11,SEK,completed
+100199,2026-02-05,Norr,Kaffebryggare,3,1285.26,SEK,completed
+100200,2026-02-05,Norr,Kaffebryggare,10,1260.49,SEK,completed
+100201,2026-02-05,Väst,Espressomaskin,10,626.55,EUR,Completed
+100202,2026-02-05,syd,Espressomaskin,10,624.05,EUR,completed
+100203,2026-02-06,Mitt,Mjölkskummare,1,549.30,SEK,completed
+100204,2026-02-06,väst,Kvarn,5,166.03,EUR,completed
+100205,2026-02-06,Mitt,Kaffebönor 1kg,2,193.73,SEK,completed
+100206,2026-02-06,syd,Kaffebönor 1kg,2,196.47,SEK,completed
+100207,2026-02-07,öst,Termos,2,250.19,SEK,completed
+100208,2026-02-07,Syd,Mjölkskummare,5,541.78,SEK,completed
+100209,2026-02-07,Norr,Termos,1,22.63,EUR,Completed
+100210,2026-02-07,Mitt,Mjölkskummare,3,575.85,SEK,completed
+100211,2026-02-07,Väst,Espressomaskin,3,7046.78,SEK,completed
+100212,2026-02-07,Syd,Espressomaskin,1,6658.70,SEK,completed
+100213,2026-02-07,Mitt,Kvarn,1,1833.54,SEK,completed
+100214,2026-02-07,Syd,Kvarn,1,1868.80,SEK,completed
+100215,2026-02-08,Syd,Termos,5,257.96,SEK,Completed
+100216,2026-02-08,Norr,Termos,2,256.10,SEK,refunded
+100217,2026-02-08,Norr,Kaffebryggare,5,1337.07,SEK,cancelled
+100218,2026-02-08,Öst,Mjölkskummare,1,48.90,EUR,completed
+100219,2026-02-08, Öst ,Kaffebönor 1kg,1,195.54,SEK,completed
+100220,2026-02-08,Syd,Kvarn,1,1896.66,SEK,completed
+100221,2026-02-08,Norr,Espressomaskin,2,606.66,EUR,Completed
+100222,2026-02-08,Mitt,Kaffebönor 1kg,5,181.12,SEK,completed
+100223,2026-02-08, Norr ,Kaffebryggare,2,1321.63,SEK,Completed
+100224,2026-02-08,Norr,Kaffebönor 1kg,1,16.55,EUR,completed
+100225,2026-02-09,Öst,Kaffebryggare,2,1230.13,SEK,completed
+100226,2026-02-09,Mitt,Kaffebryggare,10,1346.35,SEK,completed
+100227,2026-02-09,Mitt,Espressomaskin,1,7074.88,SEK,completed
+100228,2026-02-09,Norr,Espressomaskin,2,622.27,EUR,completed
+100229,2026-02-09,Öst,Kvarn,10,1829.49,SEK,Completed
+100230,2026-02-09,Väst,Termos,1,22.40,EUR,completed
+100231,2026-02-10,Norr,Kvarn,3,1969.68,SEK,Completed
+100232,2026-02-10,Väst,Espressomaskin,10,6960.28,SEK,refunded
+100233,2026-02-10,Syd,Kaffebryggare,5,1292.94,SEK,completed
+100234,2026-02-10,Syd,Kvarn,5,1879.32,SEK,completed
+100235,2026-02-10,Norr,Termos,2,240.21,SEK,completed
+100236,2026-02-10,Öst,Mjölkskummare,10,528.55,SEK,Completed
+100237,2026-02-10,Mitt,Kaffebryggare,2,1352.57,SEK,Completed
+100238,2026-02-10,Norr,Termos,2,260.55,SEK,cancelled
+100239,2026-02-10, Öst ,Kaffebönor 1kg,1,187.32,SEK,completed
+100240,2026-02-10,syd,Kaffebryggare,3,112.92,EUR,completed
+100241,2026-02-11,Öst,Termos,3,243.17,SEK,refunded
+100242,2026-02-11,Syd,Kaffebönor 1kg,2,180.79,SEK,completed
+100243,2026-02-11,väst,Espressomaskin,5,634.52,EUR,cancelled
+100244,2026-02-12,Syd,Kaffebryggare,2,1256.57,SEK,completed
+100245,2026-02-12,Norr,Kaffebryggare,10,1352.92,SEK,completed
+100246,2026-02-12,Väst,Kaffebryggare,3,118.42,EUR,completed
+100247,2026-02-12,Norr,Kaffebönor 1kg,2,186.38,SEK,completed
+100248,2026-02-13,Mitt,Kaffebönor 1kg,5,16.80,EUR,completed
+100249,2026-02-13,Öst,Espressomaskin,3,6690.06,SEK,completed
+100250,2026-02-13,Öst,Kaffebönor 1kg,10,182.16,SEK,cancelled
+100251,2026-02-14,Väst,Kaffebryggare,1,1257.95,SEK,completed
+100252,2026-02-14,Mitt,Kvarn,1,1817.79,SEK,cancelled
+100253,2026-02-14,Mitt,Kaffebryggare,1,1231.01,SEK,completed
+100254,2026-02-14,norr,Kaffebönor 1kg,2,188.86,SEK,completed
+100255,2026-02-15,Mitt,Kaffebryggare,2,1237.49,SEK,completed
+100256,2026-02-15, Öst ,Kaffebönor 1kg,10,196.35,SEK,completed
+100257,2026-02-15,Öst,Mjölkskummare,3,536.04,SEK,completed
+100258,2026-02-15,Norr,Kaffebryggare,2,1263.96,SEK,completed
+100259,2026-02-15,norr,Kaffebryggare,2,1300.45,SEK,completed
+100260,2026-02-15,Syd,Kaffebönor 1kg,5,191.79,SEK,completed
+100261,2026-02-16,MITT,Termos,3,22.38,EUR,completed
+100262,2026-02-16,Norr,Espressomaskin,5,6735.44,SEK,cancelled
+100263,2026-02-16,Mitt,Kvarn,2,1874.02,SEK,completed
+100264,2026-02-16,Mitt,Kvarn,3,1956.23,SEK,completed
+100265,2026-02-16,Norr,Kaffebönor 1kg,10,192.34,SEK,refunded
+100266,2026-02-16,Syd,Kaffebönor 1kg,2,188.46,SEK,completed
+100267,2026-02-17,Väst,Mjölkskummare,1,569.61,SEK,completed
+100268,2026-02-17,Norr,Kaffebönor 1kg,2,198.13,SEK,completed
+100269,2026-02-17,öst,Kaffebönor 1kg,1,196.37,SEK,completed
+100270,2026-02-17,Norr,Mjölkskummare,5,530.15,SEK,completed
+100271,2026-02-17,Mitt,Mjölkskummare,2,526.99,SEK,completed
+100272,2026-02-17,syd,Kaffebryggare,10,1252.44,SEK,completed
+100273,2026-02-17,syd,Kvarn,3,1902.73,SEK,completed
+100274,2026-02-17,Väst,Kaffebönor 1kg,2,181.46,SEK,completed
+100275,2026-02-18,Syd,Espressomaskin,3,6894.09,SEK,completed
+100276,2026-02-18,Norr,Mjölkskummare,2,50.29,EUR,completed
+100277,2026-02-18,Norr,Kvarn,1,1962.32,SEK,completed
+100278,2026-02-18,Väst,Espressomaskin,2,6640.73,SEK,completed
+100279,2026-02-18,Mitt,Kvarn,5,1978.22,SEK,completed
+100280,2026-02-18,Syd,Termos,2,22.86,EUR,completed
+100281,2026-02-18, Mitt ,Termos,1,244.97,SEK,Completed
+100282,2026-02-18,Norr,Kvarn,2,1834.77,SEK,completed
+100283,2026-02-18,Syd,Mjölkskummare,3,545.60,SEK,completed
+100284,2026-02-19,Mitt,Kaffebryggare,2,118.44,EUR,completed
+100285,2026-02-19,Mitt,Kaffebönor 1kg,3,181.93,SEK,refunded
+100286,2026-02-19,Norr,Kaffebönor 1kg,1,16.54,EUR,completed
+100287,2026-02-19,Syd,Kaffebönor 1kg,3,195.47,SEK,completed
+100288,2026-02-19,Syd,Termos,5,258.33,SEK,cancelled
+100289,2026-02-20,Syd,Kvarn,2,164.90,EUR,completed
+100290,2026-02-20,Syd,Termos,5,246.03,SEK,completed
+100291,2026-02-20,Väst,Kaffebönor 1kg,2,188.55,SEK,completed
+100292,2026-02-20,Öst,Espressomaskin,3,6915.17,SEK,completed
+100293,2026-02-20,Syd,Kaffebryggare,5,1289.56,SEK,completed
+100294,2026-02-20,Väst,Kaffebryggare,10,1241.81,SEK,completed
+100295,2026-02-21, Väst ,Kvarn,1,1897.09,SEK,Completed
+100296,2026-02-21,NORR,Espressomaskin,1,7195.07,SEK,completed
+100297,2026-02-21,Väst,Kaffebryggare,10,1334.16,SEK,completed
+100298,2026-02-21,Öst,Kaffebönor 1kg,1,187.23,SEK,refunded
+100299,2026-02-22,Öst,Espressomaskin,2,6718.46,SEK,cancelled
+100300,2026-02-22,Syd,Termos,1,253.73,SEK,completed
+100301,2026-02-22,Öst,Kaffebryggare,1,115.59,EUR,completed
+100302,2026-02-22,Norr,Kaffebönor 1kg,1,185.19,SEK,completed
+100303,2026-02-23,Syd,Espressomaskin,1,641.89,EUR,completed
+100304,2026-02-23,Mitt,Espressomaskin,3,6943.34,SEK,completed
+100305,2026-02-23, Syd ,Termos,2,251.19,SEK,completed
+100306,2026-02-23,Väst,Kaffebryggare,2,1323.09,SEK,Completed
+100307,2026-02-24,Norr,Termos,1,21.77,EUR,completed
+100308,2026-02-24,Syd,Kaffebönor 1kg,1,192.63,SEK,completed
+100309,2026-02-24, Öst ,Termos,2,240.20,SEK,refunded
+100310,2026-02-24,norr,Espressomaskin,1,7088.53,SEK,completed
+100311,2026-02-24, Syd ,Termos,2,250.30,SEK,cancelled
+100312,2026-02-25,väst,Termos,10,256.02,SEK,completed
+100313,2026-02-25,Syd,Mjölkskummare,1,574.58,SEK,Completed
+100314,2026-02-25,mitt,Kaffebönor 1kg,2,192.08,SEK,completed
+100315,2026-02-25,Väst,Kaffebönor 1kg,3,196.10,SEK,completed
+100316,2026-02-25,Mitt,Espressomaskin,5,6790.83,SEK,completed
+100317,2026-02-26, Norr ,Mjölkskummare,5,564.07,SEK,cancelled
+100318,2026-02-26,Mitt,Mjölkskummare,3,555.47,SEK,completed
+100319,2026-02-27,Mitt,Kaffebönor 1kg,5,185.35,SEK,completed
+100320,2026-02-27,Syd,Espressomaskin,2,630.97,EUR,completed
+100321,2026-02-27,Öst,Espressomaskin,3,6771.36,SEK,completed
+100322,2026-02-27,Syd,Kvarn,1,1842.16,SEK,completed
+100323,2026-02-27,Väst,Kaffebryggare,10,1334.34,SEK,refunded
+100324,2026-02-28,Öst,Kaffebönor 1kg,2,181.73,SEK,completed
+100325,2026-02-28,Norr,Kvarn,1,1907.17,SEK,cancelled
+100326,2026-02-28,Norr,Espressomaskin,2,640.33,EUR,completed
+100327,2026-02-28,syd,Kaffebryggare,1,117.94,EUR,completed
+100328,2026-02-28,Mitt,Espressomaskin,1,633.79,EUR,Completed
+100329,2026-03-01, Öst ,Kvarn,3,1837.56,SEK,Completed
+100330,2026-03-01,Syd,Espressomaskin,1,637.01,EUR,Completed
+100331,2026-03-01,Mitt,Espressomaskin,1,6653.43,SEK,Completed
+100332,2026-03-02,Öst,Espressomaskin,2,7081.48,SEK,completed
+100333,2026-03-02,Väst,Mjölkskummare,1,554.42,SEK,completed
+100334,2026-03-02,Mitt,Espressomaskin,5,6717.30,SEK,completed
+100335,2026-03-02,Väst,Kaffebönor 1kg,1,193.12,SEK,completed
+100336,2026-03-03,syd,Mjölkskummare,3,49.98,EUR,completed
+100337,2026-03-03,mitt,Termos,1,250.96,SEK,completed
+100338,2026-03-03,Norr,Kvarn,1,169.96,EUR,completed
+100339,2026-03-03,Syd,Kvarn,3,168.21,EUR,completed
+100340,2026-03-04,Öst,Kvarn,10,1868.15,SEK,completed
+100341,2026-03-04,Syd,Kaffebönor 1kg,1,196.90,SEK,completed
+100342,2026-03-04,Syd,Kaffebryggare,3,1241.03,SEK,refunded
+100343,2026-03-04,Syd,Kvarn,1,1801.00,SEK,cancelled
+100344,2026-03-05,Väst,Mjölkskummare,10,522.50,SEK,completed
+100345,2026-03-05,Öst,Mjölkskummare,10,542.53,SEK,completed
+100346,2026-03-05,Mitt,Kvarn,10,1896.88,SEK,completed
+100347,2026-03-05,Norr,Mjölkskummare,1,550.76,SEK,completed
+100348,2026-03-05,öst,Kaffebönor 1kg,1,187.59,SEK,completed
+100349,2026-03-05,Syd,Espressomaskin,2,7200.08,SEK,Completed
+100350,2026-03-05,Syd,Mjölkskummare,1,521.93,SEK,completed
+100351,2026-03-06,Väst,Kvarn,2,1890.87,SEK,completed
+100352,2026-03-06,Norr,Kvarn,5,168.49,EUR,completed
+100353,2026-03-06,Väst,Kvarn,5,1922.08,SEK,completed
+100354,2026-03-06, Väst ,Mjölkskummare,10,546.31,SEK,completed
+100355,2026-03-06,Öst,Mjölkskummare,3,559.52,SEK,completed
+100356,2026-03-07,Syd,Kvarn,1,1866.34,SEK,completed
+100357,2026-03-07,mitt,Kvarn,1,1945.64,SEK,completed
+100358,2026-03-07,ÖST,Kaffebönor 1kg,2,192.49,SEK,completed
+100359,2026-03-07,Mitt,Termos,10,247.43,SEK,completed
+100360,07.03.2026,Norr,Kaffebryggare,2,1327.19,SEK,completed
+100361,2026-03-08,Öst,Kvarn,2,1819.97,SEK,completed
+100362,2026-03-08,Syd,Espressomaskin,3,606.51,EUR,completed
+100363,2026-03-08,VÄST,Termos,2,242.59,SEK,refunded
+100364,2026-03-08,Väst,Termos,2,237.70,SEK,completed
+100365,2026-03-08,Syd,Kvarn,10,169.79,EUR,cancelled
+100366,2026-03-08,Syd,Espressomaskin,5,6864.95,SEK,completed
+100367,2026-03-08,Norr,Kaffebönor 1kg,1,186.45,SEK,completed
+100368,2026-03-08,mitt,Kaffebryggare,5,1241.96,SEK,completed
+100369,2026-03-08, Norr ,Kaffebönor 1kg,10,16.91,EUR,cancelled
+100370,2026-03-09,Syd,Kvarn,1,1924.48,SEK,completed
+100371,2026-03-09,Syd,Kaffebönor 1kg,10,189.68,SEK,Completed
+100372,2026-03-09,Norr,Mjölkskummare,1,47.87,EUR,completed
+100373,2026-03-09,Norr,Mjölkskummare,1,531.38,SEK,completed
+100374,2026-03-09,ÖST,Kvarn,1,1882.84,SEK,completed
+100375,2026-03-09,Syd,Kaffebönor 1kg,3,189.54,SEK,completed
+100376,2026-03-09,Väst,Kaffebryggare,1,1231.44,SEK,Completed
+100377,2026-03-09,Mitt,Espressomaskin,2,609.67,EUR,completed
+100378,2026-03-09,Mitt,Termos,3,256.97,SEK,completed
+100379,2026-03-10,Norr,Kaffebryggare,10,116.20,EUR,completed
+100380,2026-03-10,Mitt,Espressomaskin,1,6722.05,SEK,completed
+100381,2026-03-10,väst,Termos,1,252.17,SEK,Completed
+100382,2026-03-10,väst,Espressomaskin,1,632.09,EUR,completed
+100383,2026-03-11,Väst,Kaffebönor 1kg,1,17.30,EUR,completed
+100384,2026-03-11,Öst,Termos,2,241.50,SEK,cancelled
+100385,2026-03-11,Syd,Termos,1,256.94,SEK,cancelled
+100386,2026-03-11,Öst,Termos,5,244.63,SEK,completed
+100387,2026-03-11,Mitt,Kvarn,1,1899.11,SEK,Completed
+100388,2026-03-11,Öst,Kaffebryggare,3,1237.18,SEK,refunded
+100389,2026-03-12, Mitt ,Kvarn,5,1927.19,SEK,Completed
+100390,12.03.2026,Väst,Kvarn,2,1880.64,SEK,refunded
+100391,2026-03-12,Mitt,Mjölkskummare,2,575.67,SEK,completed
+100392,2026-03-12,Norr,Kvarn,5,170.68,EUR,completed
+100393,2026-03-12,Väst,Kvarn,1,1856.23,SEK,completed
+100394,2026-03-12,Öst,Mjölkskummare,10,525.36,SEK,completed
+100395,2026-03-12,MITT,Kaffebryggare,2,1295.65,SEK,cancelled
+100396,2026-03-12,Väst,Termos,2,239.35,SEK,Completed
+100397,2026-03-12,Norr,Termos,3,22.31,EUR,completed
+100398,2026-03-12, Öst ,Kaffebönor 1kg,1,184.89,SEK,completed
+100399,2026-03-12,öst,Espressomaskin,1,6775.55,SEK,completed
+100400,2026-03-13,norr,Termos,1,252.56,SEK,completed
+100401,2026-03-13,Mitt,Termos,1,241.85,SEK,completed
+100402,2026-03-13,Väst,Kaffebryggare,2,1247.54,SEK,completed
+100403,13.03.2026,Norr,Kaffebryggare,10,1255.10,SEK,completed
+100404,2026-03-14,SYD,Kaffebönor 1kg,2,192.70,SEK,completed
+100405,2026-03-14,mitt,Kaffebryggare,2,1228.33,SEK,refunded
+100406,2026-03-14,öst,Espressomaskin,5,6978.72,SEK,completed
+100407,2026-03-14,Mitt,Mjölkskummare,1,546.62,SEK,completed
+100408,2026-03-14,Norr,Kaffebryggare,2,1229.80,SEK,completed
+100409,2026-03-14,Öst,Kaffebryggare,1,1291.69,SEK,Completed
+100410,2026-03-14,Väst,Kvarn,2,1912.38,SEK,cancelled
+100411,2026-03-14,Syd,Kvarn,2,1817.74,SEK,cancelled
+100412,2026-03-15,Mitt,Espressomaskin,10,7014.19,SEK,completed
+100413,2026-03-15,Syd,Termos,3,22.25,EUR,completed
+100414,2026-03-15, Syd ,Mjölkskummare,2,562.16,SEK,completed
+100415,2026-03-15,Mitt,Kaffebryggare,10,1328.77,SEK,completed
+100416,2026-03-16,Norr,Espressomaskin,1,6736.27,SEK,Completed
+100417,2026-03-16,Väst,Mjölkskummare,10,525.15,SEK,refunded
+100418,2026-03-16, Syd ,Termos,10,254.03,SEK,completed
+100419,2026-03-16,Syd,Kaffebryggare,10,1295.11,SEK,completed
+100420,2026-03-16,Norr,Mjölkskummare,1,542.90,SEK,completed
+100421,2026-03-16,Syd,Mjölkskummare,2,530.22,SEK,completed
+100422,2026-03-16,Syd,Kaffebönor 1kg,2,16.46,EUR,Completed
+100423,2026-03-17,Öst,Mjölkskummare,1,565.21,SEK,completed
+100424,2026-03-17,Mitt,Espressomaskin,10,6788.96,SEK,cancelled
+100425,2026-03-17,Norr,Mjölkskummare,3,534.79,SEK,completed
+100426,2026-03-17,Väst,Mjölkskummare,3,533.22,SEK,cancelled
+100427,2026-03-18,Syd,Mjölkskummare,1,559.39,SEK,completed
+100428,2026-03-18,Väst,Kvarn,2,1899.89,SEK,completed
+100429,2026-03-19,Väst,Mjölkskummare,10,532.02,SEK,completed
+100430,2026-03-19,mitt,Mjölkskummare,1,562.17,SEK,completed
+100431,2026-03-19,Öst,Mjölkskummare,1,528.72,SEK,completed
+100432,2026-03-19,Syd,Kaffebryggare,10,1248.04,SEK,completed
+100433,2026-03-19,Väst,Termos,1,250.28,SEK,completed
+100434,2026-03-19,öst,Kaffebönor 1kg,1,182.82,SEK,completed
+100435,2026-03-19,Öst,Kvarn,5,1918.55,SEK,completed
+100436,2026-03-19,Öst,Espressomaskin,1,6987.28,SEK,completed
+100437,2026-03-20,Norr,Espressomaskin,2,634.75,EUR,completed
+100438,2026-03-20,Syd,Kaffebönor 1kg,2,16.78,EUR,completed
+100439,2026-03-20,Öst,Kvarn,1,1816.90,SEK,cancelled
+100440,2026-03-20,Mitt,Termos,2,22.57,EUR,completed
+100441,2026-03-20,Öst,Kaffebönor 1kg,1,190.47,SEK,Completed
+100442,2026-03-20,Öst,Mjölkskummare,1,572.52,SEK,completed
+100443,2026-03-20,Syd,Kaffebönor 1kg,5,17.02,EUR,cancelled
+100444,2026-03-20,Väst,Kaffebryggare,1,114.15,EUR,completed
+100445,2026-03-20,Norr,Mjölkskummare,1,571.14,SEK,completed
+100446,2026-03-20, Väst ,Termos,2,22.39,EUR,completed
+100447,2026-03-21,Väst,Kaffebryggare,1,1344.27,SEK,completed
+100448,2026-03-21,norr,Termos,3,244.89,SEK,Completed
+100449,2026-03-21,Mitt,Kvarn,1,1979.98,SEK,completed
+100450,2026-03-21,Mitt,Kaffebryggare,3,1312.23,SEK,Completed
+100451,2026-03-21,Syd,Espressomaskin,1,611.68,EUR,completed
+100452,2026-03-21,Norr,Kvarn,2,1864.85,SEK,cancelled
+100453,2026-03-21,Norr,Kaffebönor 1kg,1,188.03,SEK,completed
+100454,2026-03-21,Mitt,Kaffebryggare,2,1312.86,SEK,cancelled
+100455,2026-03-21,Väst,Espressomaskin,3,7161.41,SEK,completed
+100456,2026-03-22,Norr,Kaffebryggare,1,1270.49,SEK,completed
+100457,2026-03-22,Syd,Espressomaskin,10,614.35,EUR,completed
+100458,2026-03-22,Norr,Mjölkskummare,2,48.68,EUR,completed
+100459,2026-03-23,Norr,Mjölkskummare,10,559.52,SEK,Completed
+100460,2026-03-23,Väst,Kaffebryggare,1,112.07,EUR,completed
+100461,2026-03-23,Väst,Termos,2,22.61,EUR,completed
+100462,2026-03-23,Väst,Espressomaskin,3,635.71,EUR,completed
+100463,2026-03-23,Norr,Termos,2,247.27,SEK,completed
+100464,2026-03-23,Öst,Mjölkskummare,2,557.47,SEK,completed
+100465,2026-03-23,syd,Kvarn,2,1953.14,SEK,completed
+100466,2026-03-23,Syd,Kaffebönor 1kg,10,191.78,SEK,completed
+100467,2026-03-23,Syd,Kaffebryggare,1,1339.48,SEK,completed
+100468,2026-03-23,Mitt,Espressomaskin,1,6803.91,SEK,completed
+100469,2026-03-23,Norr,Kaffebönor 1kg,2,196.34,SEK,completed
+100470,2026-03-24,Norr,Kaffebryggare,5,1273.62,SEK,completed
+100471,2026-03-24,Öst,Kaffebryggare,1,1230.72,SEK,completed
+100472,2026-03-25,Syd,Kvarn,5,1966.50,SEK,Completed
+100473,2026-03-25,Norr,Kaffebönor 1kg,1,180.06,SEK,completed
+100474,2026-03-25,Öst,Espressomaskin,1,6901.62,SEK,refunded
+100475,2026-03-26,Norr,Mjölkskummare,2,541.19,SEK,completed
+100476,2026-03-26, Norr ,Espressomaskin,1,6808.22,SEK,Completed
+100477,2026-03-26,Syd,Kaffebryggare,5,1348.10,SEK,completed
+100478,2026-03-26,Öst,Kvarn,1,1797.84,SEK,completed
+100479,2026-03-26,Syd,Kaffebryggare,1,1261.38,SEK,completed
+100480,2026-03-26,Öst,Kvarn,3,1826.00,SEK,completed
+100481,2026-03-26, Väst ,Espressomaskin,1,608.24,EUR,completed
+100482,2026-03-27,Mitt,Espressomaskin,2,7079.91,SEK,completed
+100483,2026-03-27, Väst ,Mjölkskummare,1,566.02,SEK,completed
+100484,2026-03-27,Norr,Espressomaskin,1,7170.09,SEK,refunded
+100485,2026-03-27,Öst,Mjölkskummare,10,574.75,SEK,completed
+100486,2026-03-27,Norr,Espressomaskin,5,7056.79,SEK,completed
+100487,2026-03-28,Öst,Termos,2,247.06,SEK,Completed
+100488,2026-03-28,Norr,Mjölkskummare,1,561.01,SEK,completed
+100489,2026-03-28,Öst,Mjölkskummare,5,549.29,SEK,completed
+100490,2026-03-28,Norr,Kvarn,5,1874.62,SEK,cancelled
+100491,2026-03-28,Norr,Mjölkskummare,1,533.05,SEK,completed
+100492,2026-03-28,Syd,Kaffebönor 1kg,10,189.11,SEK,refunded
+100493,2026-03-28, Syd ,Kaffebönor 1kg,10,16.39,EUR,completed
+100494,2026-03-28,Mitt,Espressomaskin,10,6958.06,SEK,completed
+100495,2026-03-28,Väst,Termos,2,257.93,SEK,completed
+100496,2026-03-29,Norr,Kvarn,5,1924.03,SEK,completed
+100497,2026-03-29,Syd,Espressomaskin,1,7226.20,SEK,completed
+100498,2026-03-29,Väst,Kaffebönor 1kg,10,186.34,SEK,completed
+100499,2026-03-30,Öst,Termos,10,248.43,SEK,completed
+100500,2026-03-30,Norr,Termos,1,246.00,SEK,completed
+100501,2026-03-30,Norr,Kaffebryggare,1,1231.67,SEK,completed
+100502,2026-03-30,Väst,Espressomaskin,10,7272.36,SEK,completed
+100503,2026-03-30,Väst,Termos,10,241.68,SEK,completed
+100504,2026-03-30,mitt,Espressomaskin,5,7282.68,SEK,completed
+100505,2026-03-30,Öst,Kaffebryggare,10,1281.06,SEK,completed
+100506,2026-04-01,Öst,Kaffebryggare,5,1324.74,SEK,completed
+100507,2026-04-01, Syd ,Kaffebryggare,2,117.37,EUR,refunded
+100508,2026-04-01,Öst,Kaffebönor 1kg,3,187.45,SEK,Completed
+100509,2026-04-01,VÄST,Kaffebryggare,5,117.55,EUR,completed
+100510,2026-04-01,Norr,Termos,10,238.10,SEK,completed
+100511,2026-04-01,Öst,Kvarn,1,1909.72,SEK,completed
+100512,2026-04-02,Mitt,Termos,5,245.44,SEK,completed
+100513,2026-04-03, Mitt ,Espressomaskin,1,7301.12,SEK,cancelled
+100514,2026-04-03,ÖST,Termos,10,240.91,SEK,completed
+100515,2026-04-03,Mitt,Mjölkskummare,10,558.30,SEK,Completed
+100516,2026-04-03, Norr ,Kaffebryggare,10,1244.70,SEK,Completed
+100517,2026-04-03,Mitt,Kaffebönor 1kg,3,185.31,SEK,completed
+100518,2026-04-04, Norr ,Termos,1,21.68,EUR,completed
+100519,2026-04-05,Syd,Kaffebryggare,2,1266.18,SEK,completed
+100520,05.04.2026,Väst,Kaffebryggare,10,1334.59,SEK,completed
+100521,2026-04-05,Väst,Termos,1,22.33,EUR,Completed
+100522,2026-04-05,Öst,Kaffebryggare,3,1333.13,SEK,Completed
+100523,2026-04-05,Öst,Espressomaskin,3,7276.98,SEK,completed
+100524,2026-04-05,Väst,Kaffebryggare,5,1299.55,SEK,completed
+100525,2026-04-05,NORR,Kaffebryggare,2,1321.49,SEK,completed
+100526,2026-04-05,Norr,Mjölkskummare,2,553.73,SEK,completed
+100527,2026-04-06,Mitt,Mjölkskummare,2,563.66,SEK,Completed
+100528,2026-04-06,Mitt,Espressomaskin,1,6904.45,SEK,completed
+100529,2026-04-06,Mitt,Termos,1,243.46,SEK,completed
+100530,06.04.2026,Syd,Kaffebryggare,10,1300.61,SEK,cancelled
+100531,2026-04-06,Öst,Termos,1,260.46,SEK,completed
+100532,2026-04-06,Öst,Kvarn,10,1847.52,SEK,Completed
+100533,2026-04-07,MITT,Termos,3,250.24,SEK,cancelled
+100534,2026-04-07,Öst,Espressomaskin,2,619.21,EUR,completed
+100535,2026-04-07,Öst,Termos,10,252.04,SEK,completed
+100536,2026-04-07,Väst,Kaffebönor 1kg,2,191.69,SEK,completed
+100537,2026-04-07,Norr,Mjölkskummare,1,50.31,EUR,completed
+100538,2026-04-07,Öst,Kvarn,1,1811.40,SEK,cancelled
+100539,2026-04-07,Norr,Kvarn,2,1843.37,SEK,completed
+100540,2026-04-07,Norr,Kaffebönor 1kg,10,16.90,EUR,completed
+100541,2026-04-07,Syd,Espressomaskin,1,7111.75,SEK,cancelled
+100542,2026-04-08, Öst ,Kaffebryggare,1,1280.90,SEK,completed
+100543,2026-04-08, Norr ,Termos,1,237.17,SEK,Completed
+100544,2026-04-08,Syd,Kaffebryggare,10,1326.72,SEK,cancelled
+100545,2026-04-08,Öst,Kaffebryggare,2,1263.78,SEK,completed
+100546,2026-04-08,Syd,Mjölkskummare,1,529.87,SEK,completed
+100547,2026-04-08,SYD,Espressomaskin,3,7256.47,SEK,refunded
+100548,2026-04-08,Öst,Kaffebryggare,1,113.25,EUR,completed
+100549,08.04.2026,Syd,Kvarn,1,1918.64,SEK,completed
+100550,2026-04-08,norr,Mjölkskummare,10,50.35,EUR,Completed
+100551,2026-04-09,Öst,Kvarn,10,166.85,EUR,completed
+100552,2026-04-09,Öst,Kaffebryggare,5,1294.14,SEK,Completed
+100553,2026-04-09,Syd,Kaffebönor 1kg,3,183.29,SEK,cancelled
+100554,2026-04-09,Väst,Termos,3,22.79,EUR,completed
+100555,2026-04-10,Norr,Kaffebryggare,3,1304.31,SEK,completed
+100556,2026-04-10,Öst,Espressomaskin,10,7292.01,SEK,completed
+100557,2026-04-10,Norr,Espressomaskin,1,7116.60,SEK,completed
+100558,2026-04-10, Öst ,Kaffebönor 1kg,5,194.10,SEK,cancelled
+100559,2026-04-11,Väst,Kvarn,1,170.82,EUR,completed
+100560,2026-04-11, Väst ,Kaffebryggare,3,1327.83,SEK,completed
+100561,2026-04-11,Norr,Mjölkskummare,1,542.34,SEK,completed
+100562,2026-04-11,Väst,Espressomaskin,3,635.36,EUR,cancelled
+100563,2026-04-11,Mitt,Kaffebryggare,3,1294.54,SEK,completed
+100564,11.04.2026,Syd,Termos,3,260.33,SEK,completed
+100565,2026-04-11,Norr,Kvarn,3,1841.62,SEK,completed
+100566,2026-04-12,Norr,Kaffebryggare,10,1228.32,SEK,completed
+100567,2026-04-12,Syd,Kaffebönor 1kg,5,191.30,SEK,completed
+100568,2026-04-12, Öst ,Termos,1,22.77,EUR,completed
+100569,2026-04-12,SYD,Termos,3,242.41,SEK,refunded
+100570,2026-04-13,norr,Kaffebryggare,10,1254.09,SEK,cancelled
+100571,2026-04-13,Öst,Mjölkskummare,3,539.23,SEK,completed
+100572,2026-04-13,Väst,Kvarn,1,168.52,EUR,Completed
+100573,2026-04-13,Mitt,Mjölkskummare,2,48.72,EUR,completed
+100574,2026-04-13,Mitt,Mjölkskummare,2,565.18,SEK,completed
+100575,2026-04-13,Norr,Kaffebönor 1kg,1,16.66,EUR,refunded
+100576,2026-04-14,Norr,Espressomaskin,1,7213.68,SEK,completed
+100577,2026-04-14,Mitt,Kaffebönor 1kg,2,180.47,SEK,completed
+100578,2026-04-14,väst,Kvarn,10,1797.16,SEK,completed
+100579,2026-04-14,Väst,Kaffebryggare,1,118.25,EUR,cancelled
+100580,2026-04-14,öst,Espressomaskin,3,6869.07,SEK,completed
+100581,2026-04-14,Syd,Kaffebönor 1kg,5,191.47,SEK,refunded
+100582,2026-04-14,Öst,Termos,3,254.36,SEK,completed
+100583,2026-04-14,väst,Mjölkskummare,1,573.83,SEK,completed
+100584,2026-04-14,Öst,Kaffebönor 1kg,3,16.83,EUR,completed
+100585,2026-04-15,Väst,Kaffebönor 1kg,1,182.41,SEK,completed
+100586,15.04.2026, Norr ,Kaffebryggare,2,1268.81,SEK,completed
+100587,2026-04-15,öst,Kaffebryggare,2,113.70,EUR,completed
+100588,2026-04-15,mitt,Mjölkskummare,3,48.61,EUR,completed
+100589,2026-04-15,Mitt,Espressomaskin,2,7142.02,SEK,completed
+100590,2026-04-15,Mitt,Espressomaskin,2,7122.52,SEK,cancelled
+100591,2026-04-16,NORR,Termos,1,240.56,SEK,cancelled
+100592,2026-04-16,Norr,Termos,1,256.29,SEK,Completed
+100593,2026-04-16,Öst,Kvarn,5,1907.44,SEK,refunded
+100594,16.04.2026,Väst,Mjölkskummare,1,539.48,SEK,completed
+100595,2026-04-16,Norr,Kaffebönor 1kg,2,194.37,SEK,refunded
+100596,2026-04-16,syd,Kaffebönor 1kg,10,186.25,SEK,completed
+100597,2026-04-16,Väst,Kvarn,1,1953.38,SEK,Completed
+100598,2026-04-16,Öst,Mjölkskummare,2,567.01,SEK,completed
+100599,2026-04-16, Mitt ,Kvarn,1,1920.71,SEK,completed
+100600,2026-04-17,Syd,Mjölkskummare,1,561.65,SEK,completed
+100601,2026-04-17, Väst ,Espressomaskin,5,6940.33,SEK,completed
+100602,17.04.2026,Norr,Termos,3,246.68,SEK,completed
+100603,2026-04-18,syd,Kaffebönor 1kg,10,189.18,SEK,completed
+100604,2026-04-18,Mitt,Kvarn,10,1863.47,SEK,completed
+100605,2026-04-18,Norr,Kaffebönor 1kg,1,180.99,SEK,completed
+100606,2026-04-18,väst,Kaffebryggare,1,1272.71,SEK,cancelled
+100607,2026-04-18,mitt,Espressomaskin,3,6978.07,SEK,completed
+100608,2026-04-19,Öst,Kaffebönor 1kg,1,185.16,SEK,completed
+100609,2026-04-19,Mitt,Mjölkskummare,10,562.25,SEK,Completed
+100610,2026-04-19,Väst,Espressomaskin,2,6964.51,SEK,refunded
+100611,2026-04-19, Väst ,Termos,1,22.51,EUR,completed
+100612,2026-04-19, Öst ,Mjölkskummare,5,526.31,SEK,completed
+100613,2026-04-19,Mitt,Kvarn,5,1906.21,SEK,completed
+100614,2026-04-19,Norr,Espressomaskin,2,613.54,EUR,completed
+100615,2026-04-19,Väst,Termos,5,253.23,SEK,completed
+100616,2026-04-19,öst,Kaffebönor 1kg,5,187.41,SEK,completed
+100617,2026-04-20,Syd,Espressomaskin,1,7148.81,SEK,completed
+100618,2026-04-20,Syd,Espressomaskin,10,7283.53,SEK,Completed
+100619,2026-04-20, Syd ,Espressomaskin,3,7307.94,SEK,completed
+100620,2026-04-20,Syd,Kvarn,1,1966.47,SEK,completed
+100621,2026-04-21,Öst,Termos,2,239.36,SEK,refunded
+100622,2026-04-21,Öst,Espressomaskin,10,623.36,EUR,completed
+100623,2026-04-21,Väst,Termos,10,22.21,EUR,completed
+100624,2026-04-22,Öst,Mjölkskummare,2,565.17,SEK,Completed
+100625,2026-04-22,Öst,Termos,1,248.29,SEK,completed
+100626,2026-04-22,Norr,Espressomaskin,1,7313.56,SEK,refunded
+100627,2026-04-22,Väst,Kaffebönor 1kg,3,17.13,EUR,completed
+100628,2026-04-22,VÄST,Espressomaskin,10,6777.06,SEK,completed
+100629,2026-04-22,Väst,Kaffebönor 1kg,10,16.93,EUR,completed
+100630,2026-04-22,Norr,Termos,1,22.04,EUR,cancelled
+100631,2026-04-22,Norr,Termos,2,251.61,SEK,completed
+100632,2026-04-22,Öst,Kvarn,1,166.15,EUR,completed
+100633,2026-04-22,Öst,Termos,2,241.35,SEK,completed
+100634,2026-04-23,Väst,Termos,10,252.95,SEK,completed
+100635,2026-04-23,Mitt,Mjölkskummare,10,526.33,SEK,Completed
+100636,2026-04-23,Öst,Kaffebryggare,2,1327.23,SEK,completed
+100637,2026-04-23,Öst,Kaffebönor 1kg,1,180.23,SEK,completed
+100638,2026-04-23,Syd,Espressomaskin,1,7100.15,SEK,refunded
+100639,2026-04-23,Syd,Mjölkskummare,10,572.58,SEK,completed
+100640,2026-04-23,Norr,Mjölkskummare,1,50.04,EUR,cancelled
+100641,2026-04-24,Mitt,Kaffebryggare,5,1259.66,SEK,refunded
+100642,2026-04-24,Syd,Kaffebryggare,1,1309.98,SEK,completed
+100643,2026-04-24,Öst,Mjölkskummare,1,541.76,SEK,completed
+100644,2026-04-24,Väst,Espressomaskin,1,6750.20,SEK,refunded
+100645,2026-04-24,Öst,Espressomaskin,3,6718.83,SEK,completed
+100646,2026-04-25,Mitt,Kaffebönor 1kg,1,185.43,SEK,completed
+100647,2026-04-26,Väst,Kaffebryggare,2,1334.07,SEK,completed
+100648,2026-04-26,Väst,Kvarn,2,1913.15,SEK,Completed
+100649,2026-04-26,Väst,Kaffebryggare,1,1270.15,SEK,completed
+100650,2026-04-26,Mitt,Termos,5,260.65,SEK,Completed
+100651,2026-04-27, Mitt ,Kaffebryggare,5,1300.73,SEK,completed
+100652,2026-04-27,Syd,Mjölkskummare,5,48.77,EUR,completed
+100653,2026-04-27,Syd,Kvarn,2,1886.19,SEK,Completed
+100654,2026-04-27,Väst,Mjölkskummare,1,49.94,EUR,cancelled
+100655,2026-04-27,Öst,Kvarn,10,1926.54,SEK,completed
+100656,2026-04-27,Syd,Kaffebönor 1kg,1,185.83,SEK,Completed
+100657,2026-04-28,Öst,Kvarn,1,1941.65,SEK,completed
+100658,2026-04-28, Öst ,Kaffebönor 1kg,1,16.75,EUR,completed
+100659,2026-04-28,Mitt,Kvarn,1,1944.65,SEK,completed
+100660,28.04.2026,Norr,Termos,1,257.84,SEK,completed
+100661,2026-04-28,Öst,Espressomaskin,1,6770.03,SEK,cancelled
+100662,2026-04-28, Väst ,Kaffebryggare,5,1261.89,SEK,completed
+100663,2026-04-29, Mitt ,Espressomaskin,1,7325.48,SEK,completed
+100664,2026-04-29,Väst,Kaffebryggare,3,1253.48,SEK,completed
+100665,2026-04-29,Mitt,Termos,10,240.22,SEK,completed
+100666,2026-04-29,Väst,Kaffebryggare,1,112.45,EUR,completed
+100667,2026-04-29,syd,Kaffebryggare,2,118.44,EUR,completed
+100668,2026-04-29,Öst,Kvarn,2,1878.79,SEK,completed
+100669,2026-04-30,Syd,Espressomaskin,1,7246.11,SEK,completed
+100670,2026-04-30,Öst,Mjölkskummare,3,49.32,EUR,completed
+100671,2026-04-30, Norr ,Kaffebönor 1kg,1,187.16,SEK,cancelled
+100672,2026-04-30,Mitt,Kvarn,5,1892.52,SEK,completed
+100673,2026-04-30,Öst,Termos,2,247.53,SEK,completed
+100674,2026-05-01,Väst,Termos,5,237.08,SEK,completed
+100675,2026-05-01,SYD,Mjölkskummare,3,556.95,SEK,completed
+100676,2026-05-01,Öst,Espressomaskin,1,6978.68,SEK,completed
+100677,2026-05-01,Mitt,Kaffebönor 1kg,3,196.27,SEK,refunded
+100678,2026-05-01,Mitt,Termos,10,249.57,SEK,completed
+100679,2026-05-01,Öst,Kaffebryggare,1,1257.08,SEK,Completed
+100680,2026-05-02,Väst,Espressomaskin,1,628.38,EUR,refunded
+100681,2026-05-02,mitt,Kvarn,2,165.23,EUR,completed
+100682,2026-05-02,syd,Mjölkskummare,1,533.21,SEK,Completed
+100683,2026-05-02, Öst ,Mjölkskummare,1,528.03,SEK,Completed
+100684,2026-05-02,Öst,Espressomaskin,1,7284.27,SEK,refunded
+100685,2026-05-02,Väst,Kvarn,1,1939.33,SEK,completed
+100686,2026-05-02,Mitt,Kaffebryggare,1,117.98,EUR,completed
+100687,2026-05-03,Mitt,Kaffebönor 1kg,2,197.65,SEK,refunded
+100688,2026-05-03,Syd,Kaffebryggare,1,1288.83,SEK,completed
+100689,2026-05-03,Mitt,Kaffebryggare,2,1277.05,SEK,completed
+100690,2026-05-03,norr,Kaffebryggare,10,118.07,EUR,completed
+100691,2026-05-03,Norr,Mjölkskummare,3,572.76,SEK,completed
+100692,2026-05-04,Mitt,Termos,2,248.05,SEK,completed
+100693,2026-05-04,Öst,Kvarn,1,1880.59,SEK,completed
+100694,2026-05-04,Väst,Mjölkskummare,1,522.09,SEK,completed
+100695,2026-05-05,Mitt,Mjölkskummare,1,558.35,SEK,completed
+100696,2026-05-05,Syd,Espressomaskin,2,638.67,EUR,completed
+100697,2026-05-05,Syd,Kaffebönor 1kg,3,185.58,SEK,refunded
+100698,2026-05-05,Norr,Kvarn,1,1901.70,SEK,completed
+100699,2026-05-05,Mitt,Kaffebryggare,5,1283.99,SEK,completed
+100700,2026-05-05,Mitt,Kaffebönor 1kg,2,17.09,EUR,completed
+100701,2026-05-05,Norr,Mjölkskummare,1,529.18,SEK,completed
+100702,2026-05-05,Mitt,Espressomaskin,5,6947.84,SEK,completed
+100703,2026-05-05,Öst,Kaffebryggare,3,1335.60,SEK,completed
+100704,2026-05-05,ÖST,Termos,1,236.91,SEK,Completed
+100705,2026-05-06,Väst,Termos,1,243.55,SEK,Completed
+100706,2026-05-07,Mitt,Kvarn,1,1896.97,SEK,completed
+100707,2026-05-07,Öst,Kaffebönor 1kg,10,180.77,SEK,completed
+100708,2026-05-07,Syd,Mjölkskummare,1,49.77,EUR,refunded
+100709,2026-05-07,Syd,Espressomaskin,1,6703.89,SEK,refunded
+100710,2026-05-07,Norr,Mjölkskummare,10,50.29,EUR,completed
+100711,2026-05-08,Mitt,Mjölkskummare,3,553.96,SEK,refunded
+100712,2026-05-08,MITT,Kaffebryggare,3,1243.22,SEK,completed
+100713,2026-05-08,Syd,Kvarn,10,1980.74,SEK,completed
+100714,2026-05-08,Öst,Kaffebönor 1kg,2,194.07,SEK,refunded
+100715,2026-05-08,Öst,Kaffebryggare,3,1333.85,SEK,completed
+100716,2026-05-08,Öst,Kvarn,2,1855.73,SEK,completed
+100717,2026-05-08,Öst,Termos,1,255.68,SEK,completed
+100718,2026-05-08,Mitt,Termos,1,254.93,SEK,completed
+100719,2026-05-09,Norr,Termos,5,258.65,SEK,completed
+100720,2026-05-09,Väst,Kaffebryggare,1,1313.71,SEK,completed
+100721,2026-05-09,Öst,Kaffebönor 1kg,5,194.46,SEK,refunded
+100722,2026-05-09,ÖST,Kaffebönor 1kg,2,196.08,SEK,refunded
+100723,2026-05-09,Väst,Kaffebönor 1kg,2,188.28,SEK,completed
+100724,2026-05-09,Öst,Kaffebryggare,1,1227.31,SEK,completed
+100725,2026-05-10,Mitt,Kaffebryggare,1,1242.39,SEK,completed
+100726,2026-05-10,Norr,Kvarn,1,1860.98,SEK,completed
+100727,2026-05-11,Öst,Mjölkskummare,1,541.43,SEK,refunded
+100728,2026-05-11,Väst,Espressomaskin,3,7143.07,SEK,completed
+100729,2026-05-11,Väst,Mjölkskummare,2,542.81,SEK,completed
+100730,2026-05-11,Norr,Termos,1,255.16,SEK,completed
+100731,2026-05-12,Mitt,Kvarn,3,1984.00,SEK,completed
+100732,2026-05-12,Syd,Kvarn,3,1833.16,SEK,completed
+100733,2026-05-12,Öst,Kvarn,1,1802.34,SEK,completed
+100734,2026-05-13,Norr,Mjölkskummare,10,560.69,SEK,Completed
+100735,2026-05-13,Öst,Mjölkskummare,5,49.34,EUR,Completed
+100736,2026-05-13, Öst ,Kaffebryggare,2,1255.27,SEK,Completed
+100737,2026-05-13,syd,Espressomaskin,3,641.94,EUR,completed
+100738,2026-05-13,Öst,Mjölkskummare,2,47.55,EUR,completed
+100739,2026-05-13,Öst,Mjölkskummare,1,48.66,EUR,completed
+100740,2026-05-14,Öst,Kvarn,1,166.49,EUR,completed
+100741,2026-05-14, Mitt ,Kaffebönor 1kg,1,182.04,SEK,completed
+100742,2026-05-14,Väst,Kaffebryggare,1,116.68,EUR,completed
+100743,2026-05-14,Väst,Kaffebönor 1kg,1,186.84,SEK,completed
+100744,2026-05-15,Norr,Kvarn,2,172.05,EUR,completed
+100745,2026-05-15,Norr,Espressomaskin,1,6923.99,SEK,completed
+100746,2026-05-15,Mitt,Termos,1,249.66,SEK,completed
+100747,2026-05-15,Öst,Mjölkskummare,5,572.52,SEK,completed
+100748,2026-05-15,Mitt,Kvarn,2,1848.73,SEK,completed
+100749,2026-05-15,Väst,Kaffebryggare,3,117.63,EUR,completed
+100750,2026-05-15,Väst,Kaffebönor 1kg,5,17.04,EUR,completed
+100751,2026-05-15,Väst,Kaffebryggare,1,1329.78,SEK,completed
+100752,2026-05-16,Syd,Kaffebönor 1kg,3,190.00,SEK,completed
+100753,2026-05-16,Syd,Kvarn,2,1973.67,SEK,completed
+100754,2026-05-16,öst,Kaffebryggare,2,1325.61,SEK,completed
+100755,2026-05-17, Norr ,Kaffebryggare,1,1272.68,SEK,completed
+100756,2026-05-17,Syd,Kvarn,5,169.84,EUR,refunded
+100757,2026-05-17,SYD,Mjölkskummare,3,554.09,SEK,completed
+100758,2026-05-17,Mitt,Termos,1,21.67,EUR,completed
+100759,2026-05-17,Norr,Mjölkskummare,5,575.33,SEK,completed
+100760,2026-05-18,Väst,Kvarn,2,1892.19,SEK,cancelled
+100761,2026-05-18,VÄST,Kaffebönor 1kg,3,17.19,EUR,completed
+100762,2026-05-18, Mitt ,Termos,2,259.57,SEK,completed
+100763,2026-05-18,Väst,Termos,3,256.00,SEK,completed
+100764,2026-05-18,Mitt,Kaffebryggare,1,1271.87,SEK,completed
+100765,2026-05-18,Mitt,Kaffebönor 1kg,5,17.10,EUR,completed
+100766,2026-05-18,Väst,Kaffebönor 1kg,5,17.06,EUR,completed
+100767,2026-05-19,Väst,Kvarn,10,1809.62,SEK,completed
+100768,2026-05-19,Norr,Kaffebönor 1kg,10,189.36,SEK,completed
+100769,2026-05-19,Öst,Termos,1,244.85,SEK,completed
+100770,2026-05-20,Norr,Kaffebryggare,10,1341.64,SEK,completed
+100771,2026-05-20, Väst ,Kaffebönor 1kg,5,185.62,SEK,completed
+100772,2026-05-20,Mitt,Termos,2,257.57,SEK,completed
+100773,2026-05-20,Mitt,Kaffebryggare,10,1278.13,SEK,cancelled
+100774,2026-05-20,Mitt,Termos,5,22.88,EUR,completed
+100775,2026-05-20,Öst,Termos,1,259.03,SEK,completed
+100776,2026-05-20,Öst,Kvarn,1,1946.17,SEK,completed
+100777,2026-05-21,Syd,Kvarn,3,1941.52,SEK,completed
+100778,2026-05-21,Väst,Termos,1,254.62,SEK,completed
+100779,2026-05-21,väst,Termos,1,259.96,SEK,completed
+100780,2026-05-21,Syd,Kaffebönor 1kg,2,182.69,SEK,completed
+100781,2026-05-21,Öst,Mjölkskummare,5,552.94,SEK,completed
+100782,2026-05-21,Väst,Termos,2,240.83,SEK,Completed
+100783,2026-05-21,Syd,Kvarn,1,1823.84,SEK,completed
+100784,2026-05-21,MITT,Termos,2,246.44,SEK,completed
+100785,2026-05-22,Syd,Kvarn,1,1919.67,SEK,completed
+100786,2026-05-22,Norr,Kaffebönor 1kg,10,193.06,SEK,refunded
+100787,2026-05-22,mitt,Kaffebryggare,5,1293.77,SEK,refunded
+100788,2026-05-22,Mitt,Kaffebryggare,3,1324.85,SEK,completed
+100789,2026-05-22,Syd,Kaffebryggare,3,1299.51,SEK,completed
+100790,2026-05-22,Syd,Kaffebönor 1kg,5,197.87,SEK,completed
+100791,2026-05-22,Mitt,Kaffebönor 1kg,2,196.99,SEK,Completed
+100792,2026-05-22, Väst ,Termos,10,251.56,SEK,completed
+100793,2026-05-23, Norr ,Kaffebönor 1kg,2,16.76,EUR,completed
+100794,2026-05-23,Väst,Kvarn,5,1933.02,SEK,completed
+100795,2026-05-23,Öst,Espressomaskin,2,7208.03,SEK,completed
+100796,2026-05-24, Öst ,Kaffebönor 1kg,5,197.54,SEK,completed
+100797,2026-05-24,Öst,Kaffebönor 1kg,10,193.28,SEK,Completed
+100798,2026-05-24,Syd,Termos,2,247.15,SEK,completed
+100799,2026-05-24,Väst,Espressomaskin,1,6825.47,SEK,completed
+100800,2026-05-24, Norr ,Mjölkskummare,10,527.19,SEK,completed
+100801,2026-05-24,Öst,Mjölkskummare,2,531.23,SEK,completed
+100802,2026-05-24,Mitt,Mjölkskummare,1,565.87,SEK,completed
+100803,2026-05-25,Väst,Mjölkskummare,1,521.94,SEK,completed
+100804,2026-05-25,Norr,Espressomaskin,1,6997.24,SEK,completed
+100805,2026-05-25,Väst,Kvarn,2,171.28,EUR,completed
+100806,2026-05-25,NORR,Espressomaskin,3,618.71,EUR,completed
+100807,2026-05-25,ÖST,Kaffebönor 1kg,3,17.15,EUR,cancelled
+100808,2026-05-25,syd,Termos,1,22.44,EUR,completed
+100809,2026-05-26,Norr,Kaffebryggare,3,1253.58,SEK,completed
+100810,27.05.2026,Väst,Kvarn,1,1928.65,SEK,completed
+100811,27.05.2026,Öst,Kaffebönor 1kg,2,192.40,SEK,completed
+100812,2026-05-27,Norr,Mjölkskummare,2,544.36,SEK,completed
+100813,2026-05-28,Väst,Mjölkskummare,1,557.26,SEK,Completed
+100814,2026-05-28,Syd,Kaffebryggare,5,1228.87,SEK,completed
+100815,2026-05-28,Mitt,Mjölkskummare,3,527.26,SEK,completed
+100816,2026-05-28,väst,Kvarn,1,1823.80,SEK,completed
+100817,29.05.2026,Väst,Espressomaskin,10,6780.27,SEK,completed
+100818,2026-05-29, Norr ,Termos,1,237.29,SEK,Completed
+100819,2026-05-29,Mitt,Kaffebryggare,10,1298.11,SEK,completed
+100820,2026-05-30,Syd,Mjölkskummare,2,550.47,SEK,completed
+100821,2026-05-30,Väst,Kaffebryggare,3,1255.39,SEK,Completed
+100822,2026-05-30,Syd,Mjölkskummare,3,551.40,SEK,completed
+100823,2026-05-30,NORR,Kvarn,3,1928.08,SEK,completed
+100824,2026-05-30,Väst,Kaffebryggare,1,1308.25,SEK,Completed
+100825,2026-05-30,syd,Espressomaskin,1,6979.10,SEK,completed
+100826,2026-05-30,Öst,Kaffebryggare,1,116.32,EUR,Completed
+100827,2026-05-31,Mitt,Termos,10,253.15,SEK,completed
+100828,2026-05-31,Norr,Mjölkskummare,5,556.96,SEK,completed
+100829,2026-05-31,Norr,Kvarn,1,1962.48,SEK,refunded
+100830,2026-05-31,Norr,Espressomaskin,2,6887.83,SEK,completed
+100831,2026-05-31,Syd,Kaffebönor 1kg,1,188.08,SEK,completed
+100832,2026-05-31,Norr,Mjölkskummare,1,525.49,SEK,cancelled
+100833,2026-05-31,Öst,Espressomaskin,1,631.24,EUR,completed
+100834,2026-06-01,Öst,Kaffebönor 1kg,2,16.81,EUR,completed
+100835,2026-06-01,Väst,Kvarn,2,1846.21,SEK,completed
+100836,2026-06-01,Väst,Mjölkskummare,3,48.79,EUR,cancelled
+100837,2026-06-02,Öst,Kvarn,1,1835.85,SEK,completed
+100838,2026-06-02,Norr,Kaffebryggare,10,1234.93,SEK,completed
+100839,2026-06-02,Öst,Mjölkskummare,10,576.04,SEK,completed
+100840,2026-06-02,norr,Mjölkskummare,1,50.03,EUR,completed
+100841,2026-06-02,Väst,Kvarn,1,166.27,EUR,completed
+100842,2026-06-02,Öst,Kaffebönor 1kg,2,192.09,SEK,completed
+100843,2026-06-04,Öst,Termos,10,239.65,SEK,cancelled
+100844,2026-06-04, Väst ,Kvarn,2,1918.86,SEK,completed
+100845,2026-06-04,mitt,Kaffebryggare,2,1301.35,SEK,completed
+100846,2026-06-04,Väst,Kaffebönor 1kg,2,196.37,SEK,cancelled
+100847,2026-06-04,Mitt,Kvarn,1,1900.22,SEK,Completed
+100848,2026-06-05,MITT,Termos,1,238.75,SEK,refunded
+100849,2026-06-05,VÄST,Kaffebryggare,5,1307.31,SEK,completed
+100850,2026-06-05,Öst,Mjölkskummare,1,539.30,SEK,completed
+100851,2026-06-05,Syd,Mjölkskummare,2,534.11,SEK,completed
+100852,2026-06-06,Syd,Espressomaskin,3,6717.86,SEK,completed
+100853,2026-06-06,Mitt,Espressomaskin,1,6857.68,SEK,completed
+100854,2026-06-06,Väst,Kvarn,1,1845.39,SEK,completed
+100855,2026-06-06,öst,Termos,3,252.29,SEK,cancelled
+100856,2026-06-06,Norr,Espressomaskin,2,7298.32,SEK,Completed
+100857,2026-06-06,Öst,Mjölkskummare,3,538.37,SEK,cancelled
+100858,2026-06-06,Mitt,Kaffebryggare,5,1240.55,SEK,completed
+100859,2026-06-07,ÖST,Kaffebönor 1kg,1,189.62,SEK,completed
+100860,2026-06-07,Väst,Termos,5,21.94,EUR,completed
+100861,2026-06-07,Öst,Termos,1,239.69,SEK,Completed
+100862,2026-06-07,Öst,Espressomaskin,1,6969.50,SEK,completed
+100863,2026-06-07,Norr,Mjölkskummare,5,542.67,SEK,completed
+100864,2026-06-07,Syd,Espressomaskin,2,634.18,EUR,completed
+100865,2026-06-08, Mitt ,Mjölkskummare,3,530.16,SEK,completed
+100866,2026-06-08,Väst,Kvarn,1,1856.09,SEK,completed
+100867,2026-06-08,Syd,Kaffebryggare,1,1352.11,SEK,cancelled
+100868,2026-06-08,Norr,Kaffebönor 1kg,1,194.74,SEK,cancelled
+100869,2026-06-08,Väst,Termos,2,238.39,SEK,completed
+100870,2026-06-09, Norr ,Kvarn,1,1847.47,SEK,completed
+100871,09.06.2026,Norr,Espressomaskin,1,6932.43,SEK,refunded
+100872,2026-06-09,Väst,Kaffebönor 1kg,1,196.89,SEK,completed
+100873,2026-06-09,Väst,Espressomaskin,1,6787.44,SEK,completed
+100874,2026-06-10,Öst,Termos,1,22.73,EUR,completed
+100875,10.06.2026,Mitt,Espressomaskin,3,607.00,EUR,completed
+100876,2026-06-10,Väst,Mjölkskummare,1,47.78,EUR,completed
+100877,2026-06-10,Norr,Espressomaskin,1,7011.19,SEK,completed
+100878,2026-06-10,VÄST,Termos,2,244.29,SEK,completed
+100879,2026-06-11,Väst,Kaffebönor 1kg,3,196.21,SEK,completed
+100880,2026-06-11,Norr,Kvarn,2,168.92,EUR,completed
+100881,2026-06-12,Norr,Mjölkskummare,10,533.47,SEK,completed
+100882,2026-06-12,Mitt,Kaffebönor 1kg,1,181.07,SEK,completed
+100883,2026-06-12,Öst,Kaffebönor 1kg,2,195.15,SEK,cancelled
+100884,2026-06-12,Öst,Termos,2,22.21,EUR,completed
+100885,2026-06-12,Öst,Kaffebönor 1kg,2,186.10,SEK,completed
+100886,2026-06-13,Väst,Kaffebryggare,1,1322.73,SEK,completed
+100887,2026-06-13,Norr,Kaffebryggare,10,1230.74,SEK,Completed
+100888,2026-06-13,Väst,Kaffebönor 1kg,2,185.43,SEK,refunded
+100889,2026-06-14,Mitt,Kvarn,3,166.07,EUR,completed
+100890,2026-06-14,Öst,Mjölkskummare,2,537.84,SEK,completed
+100891,2026-06-14,Öst,Kaffebönor 1kg,5,197.59,SEK,completed
+100892,2026-06-14,Öst,Espressomaskin,2,7232.93,SEK,completed
+100893,2026-06-14,Syd,Mjölkskummare,1,562.26,SEK,completed
+100894,2026-06-14,Öst,Kaffebryggare,3,1331.02,SEK,completed
+100895,2026-06-14,Öst,Kaffebönor 1kg,2,191.28,SEK,completed
+100896,2026-06-14,Öst,Espressomaskin,5,6966.82,SEK,completed
+100897,2026-06-15,Norr,Kaffebryggare,1,1303.04,SEK,completed
+100898,2026-06-15,Öst,Kvarn,10,1803.56,SEK,completed
+100899,2026-06-15,Norr,Mjölkskummare,2,532.26,SEK,refunded
+100900,2026-06-16,Norr,Kaffebryggare,10,1332.17,SEK,refunded
+100901,2026-06-16,Öst,Kvarn,3,1973.60,SEK,completed
+100902,2026-06-16,Öst,Kvarn,2,1897.26,SEK,completed
+100903,2026-06-16,NORR,Mjölkskummare,2,524.78,SEK,completed
+100904,2026-06-17, Väst ,Mjölkskummare,3,530.06,SEK,completed
+100905,2026-06-17,Öst,Kvarn,1,170.06,EUR,Completed
+100906,2026-06-17, Väst ,Kaffebönor 1kg,2,180.48,SEK,completed
+100907,2026-06-17,Norr,Kaffebryggare,2,1250.97,SEK,completed
+100908,2026-06-17,Norr,Kaffebryggare,10,1253.14,SEK,completed
+100909,2026-06-17,Syd,Mjölkskummare,3,562.85,SEK,completed
+100910,2026-06-18,Norr,Kaffebönor 1kg,10,197.80,SEK,completed
+100911,2026-06-18,Syd,Termos,3,245.99,SEK,completed
+100912,18.06.2026,Öst,Kvarn,1,1816.03,SEK,cancelled
+100913,2026-06-18,Norr,Termos,1,236.78,SEK,cancelled
+100914,2026-06-19,Norr,Kaffebryggare,2,1251.69,SEK,refunded
+100915,2026-06-19,SYD,Termos,10,237.38,SEK,completed
+100916,2026-06-19,Mitt,Espressomaskin,1,6934.74,SEK,completed
+100917,2026-06-19,Väst,Termos,10,22.39,EUR,completed
+100918,2026-06-19,mitt,Espressomaskin,2,6886.29,SEK,completed
+100919,2026-06-19,Norr,Kaffebönor 1kg,2,192.84,SEK,completed
+100920,2026-06-20,Norr,Mjölkskummare,1,566.16,SEK,completed
+100921,2026-06-20,Väst,Espressomaskin,5,6848.12,SEK,completed
+100922,2026-06-20,Norr,Kaffebönor 1kg,5,17.21,EUR,completed
+100923,2026-06-21, Mitt ,Espressomaskin,1,7196.68,SEK,completed
+100924,2026-06-21,Mitt,Espressomaskin,3,7115.25,SEK,completed
+100925,2026-06-21,väst,Kaffebönor 1kg,2,16.53,EUR,completed
+100926,2026-06-21,Mitt,Kaffebryggare,3,1285.85,SEK,completed
+100927,2026-06-21,Syd,Termos,1,257.16,SEK,completed
+100928,2026-06-21,Syd,Termos,5,242.86,SEK,completed
+100929,2026-06-21,Öst,Mjölkskummare,1,555.33,SEK,completed
+100930,2026-06-21,Mitt,Kvarn,2,1848.54,SEK,completed
+100931,2026-06-21,Väst,Termos,10,22.84,EUR,cancelled
+100932,2026-06-21,Mitt,Kvarn,1,1828.76,SEK,completed
+100933,2026-06-21,Öst,Mjölkskummare,2,553.03,SEK,Completed
+100934,2026-06-21,Mitt,Kaffebönor 1kg,1,187.76,SEK,completed
+100935,2026-06-22,Norr,Kaffebryggare,1,1317.41,SEK,completed
+100936,2026-06-22,Öst,Kvarn,1,1833.23,SEK,completed
+100937,2026-06-22,mitt,Kvarn,1,1971.37,SEK,completed
+100938,2026-06-22,NORR,Kaffebönor 1kg,5,193.99,SEK,completed
+100939,2026-06-22,Syd,Kvarn,1,1966.51,SEK,completed
+100940,2026-06-23,Väst,Kaffebönor 1kg,1,181.80,SEK,completed
+100941,2026-06-23,Norr,Kaffebryggare,3,1310.96,SEK,Completed
+100942,2026-06-23,Syd,Kaffebönor 1kg,1,189.26,SEK,completed
+100943,2026-06-23,Syd,Termos,10,257.85,SEK,completed
+100944,2026-06-23,Norr,Termos,5,252.07,SEK,completed
+100945,2026-06-23,Öst,Mjölkskummare,1,563.09,SEK,completed
+100946,23.06.2026,Norr,Kaffebryggare,1,115.73,EUR,completed
+100947,2026-06-24,Väst,Termos,1,245.98,SEK,completed
+100948,2026-06-24,Norr,Kaffebryggare,5,112.79,EUR,completed
+100949,2026-06-24,Syd,Mjölkskummare,1,545.65,SEK,completed
+100950,2026-06-24,Mitt,Kvarn,5,1830.42,SEK,completed
+100951,2026-06-24,Syd,Espressomaskin,2,6908.69,SEK,completed
+100952,2026-06-24,Syd,Termos,2,240.29,SEK,completed
+100953,2026-06-24,MITT,Espressomaskin,1,6692.58,SEK,completed
+100954,2026-06-25,Öst,Espressomaskin,2,637.23,EUR,refunded
+100955,2026-06-25,Syd,Kvarn,1,1821.99,SEK,completed
+100956,2026-06-25,Öst,Kaffebryggare,1,1336.74,SEK,completed
+100957,2026-06-25,Syd,Kvarn,3,166.99,EUR,completed
+100958,2026-06-25,Mitt,Kaffebryggare,1,1269.60,SEK,completed
+100959,2026-06-25,Norr,Termos,1,252.60,SEK,completed
+100960,2026-06-26,Norr,Termos,3,249.99,SEK,completed
+100961,2026-06-26, Öst ,Espressomaskin,2,6740.23,SEK,completed
+100962,2026-06-26,Syd,Espressomaskin,2,611.41,EUR,completed
+100963,2026-06-26,Syd,Kvarn,1,1874.07,SEK,completed
+100964,2026-06-26,Norr,Espressomaskin,5,6774.11,SEK,refunded
+100965,2026-06-27,Öst,Kaffebönor 1kg,3,194.07,SEK,completed
+100966,2026-06-27,Väst,Kaffebönor 1kg,1,186.86,SEK,Completed
+100967,2026-06-28,Syd,Kaffebönor 1kg,3,198.36,SEK,completed
+100968,2026-06-28,MITT,Kaffebönor 1kg,1,196.27,SEK,completed
+100969,2026-06-28,Mitt,Mjölkskummare,2,565.85,SEK,completed
+100970,2026-06-28,Syd,Kaffebryggare,10,1283.64,SEK,completed
+100971,2026-06-29,norr,Mjölkskummare,2,532.01,SEK,refunded
+100972,2026-06-29,Väst,Kaffebönor 1kg,1,193.60,SEK,refunded
+100973,2026-06-29,Väst,Termos,5,251.56,SEK,completed
+100974,2026-06-29,Öst,Termos,1,240.72,SEK,completed
+100975,2026-06-29,Mitt,Espressomaskin,2,632.53,EUR,Completed
+100976,2026-06-30,Väst,Kaffebönor 1kg,2,187.94,SEK,completed
+100977,2026-06-30,Väst,Mjölkskummare,2,523.11,SEK,completed
+100978,2026-06-30,Öst,Kaffebryggare,3,112.63,EUR,completed
+100979,2026-06-30,Öst,Kaffebönor 1kg,1,192.18,SEK,completed
+100980,2026-07-01,Syd,Termos,3,22.52,EUR,completed
+100981,2026-07-01,Norr,Kaffebryggare,1,1354.09,SEK,cancelled
+100982,2026-07-01,Mitt,Kvarn,1,1938.77,SEK,completed
+100983,2026-07-01,Syd,Mjölkskummare,2,48.75,EUR,refunded
+100984,2026-07-01,Syd,Kaffebönor 1kg,2,195.04,SEK,completed
+100985,2026-07-01,Norr,Espressomaskin,1,6961.02,SEK,completed
+100986,01.07.2026,Norr,Kaffebönor 1kg,10,187.18,SEK,Completed
+100987,2026-07-02,Norr,Espressomaskin,1,6737.95,SEK,completed
+100988,2026-07-02,Norr,Espressomaskin,5,6759.68,SEK,completed
+100989,2026-07-02,Väst,Mjölkskummare,2,568.09,SEK,cancelled
+100990,2026-07-02,norr,Mjölkskummare,1,559.19,SEK,completed
+100991,2026-07-02,norr,Kaffebönor 1kg,3,182.62,SEK,refunded
+100992,2026-07-02,Norr,Mjölkskummare,5,49.53,EUR,completed
+100993,03.07.2026,Väst,Mjölkskummare,1,572.37,SEK,Completed
+100994,2026-07-03,Norr,Kaffebryggare,1,1241.82,SEK,completed
+100995,03.07.2026,Väst,Mjölkskummare,1,559.14,SEK,completed
+100996,2026-07-03,Norr,Termos,1,249.28,SEK,completed
+100997,2026-07-04,Norr,Espressomaskin,10,7024.66,SEK,completed
+100998,2026-07-04,mitt,Espressomaskin,2,6781.96,SEK,completed
+100999,2026-07-04,mitt,Termos,2,236.91,SEK,completed
+101000,2026-07-04,Mitt,Kvarn,1,1817.14,SEK,completed
+101001,2026-07-04,Öst,Kvarn,1,1922.34,SEK,completed
+101002,2026-07-04,Norr,Espressomaskin,3,6679.56,SEK,Completed
+101003,2026-07-04,VÄST,Kaffebryggare,5,1268.37,SEK,completed
+101004,2026-07-04,Öst,Termos,2,246.87,SEK,completed
+101005,2026-07-05,öst,Kaffebönor 1kg,3,16.65,EUR,refunded
+101006,2026-07-05,syd,Espressomaskin,1,6654.24,SEK,cancelled
+101007,2026-07-07,Norr,Kaffebönor 1kg,1,183.88,SEK,Completed
+101008,2026-07-07,Mitt,Espressomaskin,3,6908.64,SEK,completed
+101009,2026-07-07,Norr,Espressomaskin,5,6933.24,SEK,completed
+101010,07.07.2026,Syd,Kaffebönor 1kg,2,17.01,EUR,completed
+101011,2026-07-07,Öst,Espressomaskin,5,7297.97,SEK,completed
+101012,2026-07-08,Norr,Kaffebönor 1kg,1,189.53,SEK,completed
+101013,2026-07-08,Väst,Espressomaskin,2,7159.53,SEK,completed
+101014,2026-07-08,Väst,Kvarn,1,1911.54,SEK,completed
+101015,2026-07-09,Öst,Espressomaskin,10,630.38,EUR,cancelled
+101016,2026-07-09,Norr,Kvarn,10,1816.67,SEK,completed
+101017,2026-07-10,Mitt,Espressomaskin,3,607.91,EUR,cancelled
+101018,2026-07-10,norr,Kaffebryggare,2,115.05,EUR,completed
+101019,2026-07-10,väst,Mjölkskummare,1,546.82,SEK,completed
+101020,2026-07-10,Väst,Termos,3,240.76,SEK,refunded
+101021,2026-07-10,Mitt,Espressomaskin,10,612.17,EUR,completed
+101022,2026-07-10,Syd,Kvarn,5,1829.13,SEK,completed
+101023,2026-07-11,MITT,Kvarn,1,1887.43,SEK,completed
+101024,2026-07-11,Syd,Mjölkskummare,1,538.59,SEK,completed
+101025,2026-07-11,Norr,Espressomaskin,2,631.67,EUR,cancelled
+101026,2026-07-11,Norr,Kvarn,2,1799.16,SEK,completed
+101027,12.07.2026,Syd,Espressomaskin,2,609.69,EUR,completed
+101028,2026-07-12,Mitt,Espressomaskin,1,7161.13,SEK,cancelled
+101029,2026-07-12,Norr,Kaffebryggare,2,1296.01,SEK,completed
+101030,2026-07-12,Väst,Termos,2,256.52,SEK,cancelled
+101031,2026-07-13,Mitt,Termos,1,257.18,SEK,completed
+101032,2026-07-13,Norr,Kaffebönor 1kg,10,180.72,SEK,refunded
+101033,2026-07-13,Väst,Kvarn,5,1971.81,SEK,completed
+101034,2026-07-13,Norr,Termos,10,248.57,SEK,completed
+101035,2026-07-13,Syd,Termos,2,22.73,EUR,completed
+101036,2026-07-13,Väst,Espressomaskin,5,6993.18,SEK,completed
+101037,2026-07-13,väst,Espressomaskin,3,6988.31,SEK,completed
+101038,2026-07-13,Syd,Kaffebryggare,1,1298.90,SEK,completed
+101039,2026-07-14,Mitt,Kaffebryggare,10,1236.38,SEK,completed
+101040,2026-07-14,norr,Mjölkskummare,10,564.11,SEK,completed
+101041,14.07.2026,Väst,Kaffebönor 1kg,2,183.03,SEK,completed
+101042,2026-07-14,Mitt,Kaffebryggare,5,1318.77,SEK,completed
+101043,2026-07-14,Syd,Kvarn,2,165.65,EUR,completed
+101044,2026-07-14,Öst,Kaffebönor 1kg,2,192.51,SEK,cancelled
+101045,2026-07-14,Norr,Kaffebönor 1kg,2,17.10,EUR,Completed
+101046,2026-07-15,Öst,Kaffebönor 1kg,10,195.91,SEK,completed
+101047,2026-07-15,Väst,Termos,1,22.02,EUR,completed
+101048,2026-07-15,Öst,Kaffebönor 1kg,5,188.91,SEK,refunded
+101049,2026-07-15,Öst,Kaffebryggare,5,1229.67,SEK,Completed
+101050,2026-07-15,Mitt,Mjölkskummare,3,528.42,SEK,cancelled
+101051,16.07.2026,Norr,Kaffebryggare,3,1304.79,SEK,Completed
+101052,16.07.2026,Norr,Kaffebönor 1kg,2,183.96,SEK,completed
+101053,2026-07-16,Syd,Kaffebönor 1kg,10,182.66,SEK,completed
+101054,2026-07-16,Syd,Kaffebryggare,1,1225.84,SEK,completed
+101055,2026-07-17,Väst,Kaffebönor 1kg,10,180.32,SEK,cancelled
+101056,2026-07-17,Väst,Kvarn,1,1891.74,SEK,completed
+101057,2026-07-17,Öst,Kvarn,1,1955.95,SEK,Completed
+101058,2026-07-17,Väst,Termos,5,246.81,SEK,completed
+101059,2026-07-17,Norr,Termos,1,238.10,SEK,completed
+101060,2026-07-17,Norr,Kaffebönor 1kg,1,190.51,SEK,completed
+101061,2026-07-18,norr,Mjölkskummare,2,48.20,EUR,completed
+101062,2026-07-18,Norr,Kvarn,2,1918.33,SEK,completed
+101063,2026-07-18,Norr,Espressomaskin,1,6735.03,SEK,completed
+101064,2026-07-18,Väst,Kvarn,1,1918.24,SEK,completed
+101065,2026-07-18,Syd,Kaffebönor 1kg,10,17.25,EUR,completed
+101066,2026-07-19,syd,Mjölkskummare,1,575.97,SEK,completed
+101067,2026-07-19,mitt,Termos,1,22.46,EUR,refunded
+101068,2026-07-19,Väst,Kvarn,2,1809.99,SEK,completed
+101069,2026-07-19, Väst ,Mjölkskummare,1,556.86,SEK,cancelled
+101070,19.07.2026,Väst,Espressomaskin,2,7232.52,SEK,completed
+101071,2026-07-19,Norr,Kaffebryggare,1,1330.51,SEK,completed
+101072,2026-07-20,Mitt,Mjölkskummare,1,529.53,SEK,Completed
+101073,2026-07-20,Mitt,Termos,2,238.19,SEK,refunded
+101074,2026-07-20,Syd,Kvarn,1,1866.40,SEK,completed
+101075,2026-07-21,Mitt,Kvarn,1,1978.08,SEK,refunded
+101076,2026-07-21,Norr,Kvarn,1,1896.91,SEK,completed
+101077,2026-07-21,Syd,Espressomaskin,10,614.44,EUR,completed
+101078,2026-07-21,Väst,Kaffebryggare,10,1345.15,SEK,completed
+101079,2026-07-21,Väst,Kaffebönor 1kg,1,193.66,SEK,completed
+101080,2026-07-22,Mitt,Espressomaskin,1,6652.23,SEK,Completed
+101081,2026-07-22,Väst,Kaffebryggare,1,1338.29,SEK,completed
+101082,2026-07-22, Mitt ,Termos,10,239.96,SEK,completed
+101083,2026-07-23,Väst,Termos,1,246.68,SEK,refunded
+101084,2026-07-23, Mitt ,Espressomaskin,1,7054.17,SEK,Completed
+101085,2026-07-23,Mitt,Espressomaskin,2,7252.84,SEK,completed
+101086,2026-07-24,Norr,Kaffebryggare,1,1230.99,SEK,completed
+101087,2026-07-24,Mitt,Mjölkskummare,10,524.68,SEK,completed
+101088,2026-07-24,Norr,Kvarn,1,1920.50,SEK,completed
+101089,2026-07-24,Mitt,Espressomaskin,10,6819.31,SEK,completed
+101090,2026-07-25,Syd,Termos,2,22.53,EUR,completed
+101091,2026-07-25, Norr ,Mjölkskummare,1,570.89,SEK,cancelled
+101092,2026-07-25,Väst,Kaffebryggare,1,1300.10,SEK,completed
+101093,2026-07-26,Mitt,Espressomaskin,2,7145.39,SEK,completed
+101094,2026-07-26,ÖST,Espressomaskin,2,607.81,EUR,completed
+101095,2026-07-26,väst,Termos,3,239.42,SEK,Completed
+101096,2026-07-26,väst,Kvarn,5,1890.60,SEK,Completed
+101097,2026-07-26,Väst,Kaffebönor 1kg,1,16.99,EUR,Completed
+101098,26.07.2026,Öst,Termos,10,254.36,SEK,completed
+101099,2026-07-26,mitt,Kaffebryggare,1,1292.68,SEK,completed
+101100,2026-07-26, Mitt ,Termos,1,249.14,SEK,completed
+101101,2026-07-26,Öst,Kaffebryggare,1,1226.52,SEK,completed
+101102,2026-07-27,Mitt,Mjölkskummare,1,544.48,SEK,completed
+101103,2026-07-27,Mitt,Kvarn,1,1920.81,SEK,completed
+101104,2026-07-27,Mitt,Kvarn,5,1820.85,SEK,completed
+101105,2026-07-28,norr,Mjölkskummare,1,532.43,SEK,completed
+101106,2026-07-28,Väst,Kaffebryggare,1,1250.17,SEK,completed
+101107,2026-07-28,väst,Kaffebryggare,1,1330.81,SEK,completed
+101108,2026-07-28,Mitt,Mjölkskummare,5,554.38,SEK,completed
+101109,2026-07-28,Norr,Espressomaskin,1,6907.41,SEK,refunded
+101110,2026-07-28,SYD,Espressomaskin,5,6817.76,SEK,completed
+101111,2026-07-28,Norr,Kvarn,2,1944.96,SEK,completed
+101112,2026-07-29, Syd ,Termos,3,251.58,SEK,Completed
+101113,29.07.2026,SYD,Kaffebönor 1kg,1,16.61,EUR,completed
+101114,2026-07-30,Norr,Mjölkskummare,5,559.55,SEK,completed
+101115,2026-07-30,Norr,Mjölkskummare,1,571.25,SEK,completed
+101116,2026-07-30,öst,Kvarn,3,1860.36,SEK,completed
+101117,2026-07-30,Syd,Termos,10,241.38,SEK,completed
+101118,2026-07-30,Syd,Kaffebryggare,1,1309.97,SEK,completed
+101119,2026-07-30, Väst ,Kvarn,5,1867.39,SEK,completed
+101120,2026-07-30,Mitt,Kaffebryggare,1,1228.19,SEK,completed
+101121,2026-07-30,Norr,Kvarn,1,165.64,EUR,completed
+101122,2026-07-31,öst,Kvarn,1,1816.87,SEK,completed
+101123,2026-07-31,Öst,Kvarn,3,1806.53,SEK,Completed
+101124,2026-07-31,Syd,Kvarn,2,173.29,EUR,completed
+101125,2026-07-31,syd,Kaffebönor 1kg,2,186.79,SEK,refunded
+101126,2026-07-31,Norr,Kaffebryggare,1,1315.54,SEK,cancelled
+101127,2026-07-31,Mitt,Mjölkskummare,10,548.47,SEK,Completed
+101128,2026-08-01,Öst,Termos,1,21.63,EUR,completed
+101129,2026-08-01,Norr,Espressomaskin,1,6764.44,SEK,completed
+101130,2026-08-01,Mitt,Kaffebönor 1kg,10,192.39,SEK,cancelled
+101131,2026-08-01,Syd,Termos,2,259.22,SEK,completed
+101132,2026-08-01,Väst,Mjölkskummare,1,545.54,SEK,cancelled
+101133,2026-08-01,Norr,Kaffebönor 1kg,1,193.83,SEK,completed
+101134,2026-08-02,syd,Termos,3,22.78,EUR,refunded
+101135,2026-08-02,Mitt,Kaffebryggare,1,1239.10,SEK,completed
+101136,2026-08-02,öst,Mjölkskummare,2,532.80,SEK,completed
+101137,2026-08-02,Syd,Espressomaskin,5,7211.60,SEK,completed
+101138,2026-08-02,syd,Termos,3,22.72,EUR,completed
+101139,2026-08-03,Mitt,Espressomaskin,10,6996.31,SEK,completed
+101140,2026-08-03,Väst,Termos,1,247.19,SEK,cancelled
+101141,2026-08-03,Mitt,Kaffebönor 1kg,1,185.21,SEK,Completed
+101142,2026-08-03,Mitt,Mjölkskummare,2,552.61,SEK,completed
+101143,2026-08-03,Mitt,Termos,3,244.19,SEK,completed
+101144,04.08.2026,Mitt,Kvarn,3,1850.48,SEK,completed
+101145,2026-08-04,Väst,Termos,1,242.30,SEK,refunded
+101146,2026-08-04,syd,Kaffebönor 1kg,2,193.38,SEK,refunded
+101147,2026-08-04,NORR,Kaffebryggare,1,1234.19,SEK,cancelled
+101148,2026-08-04,Mitt,Kaffebryggare,1,1227.80,SEK,completed
+101149,2026-08-04,Norr,Kaffebönor 1kg,10,197.74,SEK,Completed
+101150,2026-08-05,Norr,Kvarn,2,1809.25,SEK,completed
+101151,2026-08-05,Syd,Termos,5,21.62,EUR,completed
+101152,2026-08-05,Norr,Kvarn,1,1902.66,SEK,Completed
+101153,2026-08-05,Norr,Kaffebönor 1kg,5,198.03,SEK,completed
+101154,05.08.2026,Öst,Kaffebryggare,1,1296.26,SEK,completed
+101155,2026-08-06,Väst,Mjölkskummare,1,555.21,SEK,completed
+101156,2026-08-06,Väst,Espressomaskin,1,7090.28,SEK,Completed
+101157,2026-08-06,Väst,Mjölkskummare,5,571.74,SEK,completed
+101158,2026-08-06,Norr,Kvarn,1,1838.83,SEK,completed
+101159,2026-08-07,Norr,Kvarn,1,1929.86,SEK,completed
+101160,2026-08-07,Öst,Mjölkskummare,2,557.83,SEK,completed
+101161,2026-08-08,Väst,Kaffebryggare,5,1323.96,SEK,completed
+101162,2026-08-09,Syd,Kaffebönor 1kg,3,16.95,EUR,completed
+101163,2026-08-09,norr,Kaffebönor 1kg,1,16.40,EUR,completed
+101164,2026-08-09,Norr,Espressomaskin,1,7128.34,SEK,completed
+101165,2026-08-09,Mitt,Kaffebönor 1kg,10,16.70,EUR,completed
+101166,2026-08-09,Mitt,Termos,5,247.59,SEK,refunded
+101167,2026-08-10,Mitt,Kaffebönor 1kg,2,187.21,SEK,completed
+101168,2026-08-10,Norr,Kaffebryggare,1,1326.70,SEK,completed
+101169,10.08.2026,Öst,Termos,3,249.87,SEK,Completed
+101170,2026-08-10,Mitt,Kaffebryggare,1,1230.91,SEK,completed
+101171,2026-08-10,Norr,Espressomaskin,2,6833.78,SEK,completed
+101172,2026-08-10,Syd,Kaffebönor 1kg,1,16.87,EUR,completed
+101173,2026-08-11,Väst,Espressomaskin,3,6894.88,SEK,completed
+101174,2026-08-11,Norr,Mjölkskummare,5,525.49,SEK,completed
+101175,2026-08-11,Mitt,Espressomaskin,2,7143.71,SEK,completed
+101176,2026-08-11,syd,Termos,2,258.07,SEK,completed
+101177,2026-08-11,Norr,Kaffebryggare,10,1244.27,SEK,completed
+101178,2026-08-11,Norr,Mjölkskummare,1,524.99,SEK,completed
+101179,2026-08-11,Väst,Kaffebönor 1kg,5,17.35,EUR,completed
+101180,2026-08-11,Öst,Kvarn,10,1863.62,SEK,Completed
+101181,2026-08-11,Mitt,Termos,5,22.63,EUR,refunded
+101182,2026-08-11,Väst,Kvarn,1,1842.84,SEK,Completed
+101183,2026-08-11,Öst,Mjölkskummare,1,559.55,SEK,cancelled
+101184,2026-08-11,Syd,Espressomaskin,1,6969.63,SEK,completed
+101185,2026-08-11,Mitt,Kaffebryggare,1,1335.94,SEK,completed
+101186,2026-08-12,Väst,Termos,1,257.76,SEK,completed
+101187,2026-08-12,Norr,Kvarn,3,1888.39,SEK,completed
+101188,2026-08-12,Öst,Kaffebryggare,2,1252.77,SEK,completed
+101189,12.08.2026,Väst,Kaffebryggare,5,1308.45,SEK,completed
+101190,2026-08-12, Öst ,Kaffebönor 1kg,10,16.38,EUR,completed
+101191,2026-08-12,Mitt,Espressomaskin,1,6731.11,SEK,refunded
+101192,2026-08-12,MITT,Mjölkskummare,3,523.30,SEK,Completed
+101193,2026-08-13,Väst,Kaffebryggare,3,1229.59,SEK,completed
+101194,2026-08-13, Syd ,Kaffebryggare,1,1314.98,SEK,completed
+101195,2026-08-13,Väst,Espressomaskin,3,7214.02,SEK,completed
+101196,2026-08-14,Norr,Espressomaskin,2,6799.17,SEK,completed
+101197,2026-08-14,Väst,Kaffebryggare,5,1347.87,SEK,completed
+101198,2026-08-14,Mitt,Kaffebönor 1kg,3,185.30,SEK,completed
+101199,2026-08-15,Mitt,Espressomaskin,3,6857.03,SEK,completed
+101200,2026-08-15,Mitt,Kaffebönor 1kg,1,188.96,SEK,completed
+101201,2026-08-15,Väst,Mjölkskummare,2,565.63,SEK,completed
+101202,2026-08-15, Syd ,Termos,2,22.61,EUR,completed
+101203,2026-08-15,Väst,Kvarn,1,1877.42,SEK,cancelled
+101204,16.08.2026,Väst,Kaffebryggare,2,1238.91,SEK,cancelled
+101205,2026-08-16,Väst,Termos,1,22.71,EUR,completed
+101206,2026-08-16, Väst ,Espressomaskin,1,6819.34,SEK,completed
+101207,2026-08-16,Mitt,Espressomaskin,10,7305.93,SEK,completed
+101208,2026-08-16,Väst,Espressomaskin,2,6919.21,SEK,completed
+101209,2026-08-16,Väst,Kaffebryggare,10,1333.26,SEK,refunded
+101210,2026-08-17, Väst ,Mjölkskummare,10,49.54,EUR,completed
+101211,2026-08-17,Väst,Mjölkskummare,1,549.09,SEK,completed
+101212,2026-08-17,Öst,Mjölkskummare,1,567.87,SEK,completed
+101213,2026-08-17,Syd,Termos,1,22.81,EUR,completed
+101214,2026-08-17, Mitt ,Kaffebönor 1kg,1,185.71,SEK,completed
+101215,2026-08-17,Syd,Termos,1,255.22,SEK,completed
+101216,2026-08-17,Syd,Kaffebryggare,1,1278.18,SEK,completed
+101217,2026-08-18,Syd,Kaffebryggare,1,114.90,EUR,completed
+101218,2026-08-18,mitt,Termos,2,244.77,SEK,completed
+101219,2026-08-18,Norr,Kvarn,2,1853.94,SEK,completed
+101220,2026-08-19,Norr,Kvarn,10,166.03,EUR,completed
+101221,2026-08-19,Väst,Kaffebryggare,5,1228.14,SEK,completed
+101222,2026-08-19,Öst,Espressomaskin,10,7023.36,SEK,completed
+101223,2026-08-19,Norr,Kaffebönor 1kg,1,195.10,SEK,completed
+101224,2026-08-19,Väst,Kaffebryggare,2,1317.74,SEK,completed
+101225,2026-08-19,Väst,Espressomaskin,5,612.09,EUR,refunded
+101226,2026-08-19,Öst,Mjölkskummare,2,539.57,SEK,completed
+101227,2026-08-20,Öst,Espressomaskin,2,6916.09,SEK,completed
+101228,2026-08-20,Mitt,Kaffebönor 1kg,3,182.01,SEK,completed
+101229,2026-08-21,Norr,Espressomaskin,10,6702.05,SEK,completed
+101230,2026-08-21,MITT,Espressomaskin,3,7250.30,SEK,Completed
+101231,2026-08-21,Väst,Mjölkskummare,2,557.14,SEK,cancelled
+101232,2026-08-22,Syd,Termos,2,253.95,SEK,completed
+101233,2026-08-22,norr,Mjölkskummare,3,523.92,SEK,completed
+101234,2026-08-22,Norr,Kvarn,1,1835.34,SEK,completed
+101235,2026-08-23,Norr,Espressomaskin,3,7033.81,SEK,completed
+101236,2026-08-23,Norr,Mjölkskummare,5,524.68,SEK,cancelled
+101237,2026-08-23,Syd,Kaffebönor 1kg,10,16.79,EUR,completed
+101238,2026-08-23,Norr,Kvarn,10,1832.62,SEK,completed
+101239,2026-08-23,Norr,Kaffebönor 1kg,1,196.63,SEK,refunded
+101240,2026-08-24,Mitt,Termos,1,255.01,SEK,completed
+101241,2026-08-24,Väst,Termos,1,242.12,SEK,completed
+101242,2026-08-24,Syd,Termos,1,237.74,SEK,completed
+101243,2026-08-24,Mitt,Kaffebryggare,5,112.59,EUR,completed
+101244,2026-08-24,Öst,Kaffebryggare,1,1242.39,SEK,completed
+101245,2026-08-24,Syd,Termos,2,22.38,EUR,Completed
+101246,2026-08-24,norr,Espressomaskin,1,6774.10,SEK,Completed
+101247,2026-08-24, Mitt ,Kvarn,10,173.25,EUR,completed
+101248,2026-08-25,Syd,Kaffebryggare,3,1280.70,SEK,cancelled
+101249,2026-08-25,Väst,Kvarn,1,1913.98,SEK,completed
+101250,2026-08-25, Mitt ,Espressomaskin,2,6672.94,SEK,completed
+101251,2026-08-25,Öst,Termos,10,254.15,SEK,completed
+101252,2026-08-25,Väst,Mjölkskummare,10,532.37,SEK,completed
+101253,2026-08-25,syd,Kaffebryggare,2,1342.24,SEK,completed
+101254,2026-08-26,mitt,Kvarn,1,1855.08,SEK,Completed
+101255,2026-08-26,Norr,Kvarn,3,1869.38,SEK,completed
+101256,2026-08-26,Norr,Kvarn,2,1942.01,SEK,completed
+101257,2026-08-26,Syd,Termos,1,248.92,SEK,completed
+101258,2026-08-26,Väst,Termos,3,256.72,SEK,completed
+101259,2026-08-26,Norr,Kaffebönor 1kg,3,192.71,SEK,completed
+101260,2026-08-27,Syd,Espressomaskin,2,621.39,EUR,completed
+101261,2026-08-27,Norr,Kaffebönor 1kg,5,180.31,SEK,cancelled
+101262,2026-08-27,Syd,Kaffebryggare,1,1335.08,SEK,completed
+101263,2026-08-28,norr,Kaffebönor 1kg,10,188.49,SEK,Completed
+101264,2026-08-28,Mitt,Kaffebryggare,2,1267.42,SEK,completed
+101265,2026-08-28,väst,Kaffebönor 1kg,1,188.30,SEK,completed
+101266,2026-08-28,Öst,Kaffebryggare,1,1336.10,SEK,completed
+101267,2026-08-28,NORR,Kaffebryggare,2,1319.59,SEK,completed
+101268,2026-08-28,mitt,Kaffebryggare,10,1295.37,SEK,completed
+101269,2026-08-29, Norr ,Mjölkskummare,5,539.41,SEK,completed
+101270,2026-08-29,Mitt,Kaffebryggare,1,1247.28,SEK,cancelled
+101271,2026-08-29,Norr,Kaffebönor 1kg,2,16.60,EUR,completed
+101272,2026-08-29,mitt,Kvarn,2,1974.34,SEK,Completed
+101273,2026-08-29,syd,Kaffebönor 1kg,2,17.27,EUR,refunded
+101274,2026-08-29,Mitt,Kaffebryggare,1,1237.82,SEK,completed
+101275,2026-08-30,Öst,Espressomaskin,5,7064.44,SEK,completed
+101276,2026-08-30,Mitt,Termos,5,251.49,SEK,completed
+101277,2026-08-30,Syd,Mjölkskummare,10,561.60,SEK,completed
+101278,2026-08-30,Syd,Kaffebönor 1kg,1,16.93,EUR,completed
+101279,2026-08-30,väst,Termos,3,247.55,SEK,completed
+101280,2026-08-30,Norr,Kaffebryggare,10,1297.76,SEK,completed
+101281,2026-08-30, Öst ,Mjölkskummare,1,545.85,SEK,completed
+101282,2026-08-30,Mitt,Kaffebönor 1kg,10,197.07,SEK,completed
+101283,2026-08-30,Mitt,Espressomaskin,3,7045.05,SEK,completed
+101284,2026-08-30,Norr,Kvarn,5,1861.63,SEK,completed
+101285,2026-08-30,Väst,Mjölkskummare,2,545.61,SEK,Completed
+101286,2026-08-30,Norr,Termos,5,255.44,SEK,cancelled
+101287,2026-08-30,Mitt,Mjölkskummare,10,543.97,SEK,refunded
+101288,2026-08-31, Väst ,Termos,5,241.52,SEK,completed
+101289,2026-08-31,Syd,Kaffebönor 1kg,3,16.57,EUR,refunded
+101290,2026-08-31,Öst,Kaffebönor 1kg,3,182.42,SEK,completed
+101291,2026-08-31,Väst,Kaffebryggare,5,1287.29,SEK,Completed
+101292,2026-08-31,Norr,Kaffebryggare,1,1240.30,SEK,completed
+101293,2026-08-31,mitt,Espressomaskin,2,7240.69,SEK,completed
+101294,2026-09-01,Väst,Kaffebönor 1kg,1,16.43,EUR,completed
+101295,2026-09-01,Öst,Kaffebönor 1kg,3,189.68,SEK,completed
+101296,2026-09-01,Norr,Kvarn,1,1928.95,SEK,completed
+101297,2026-09-01,mitt,Termos,2,248.31,SEK,completed
+101298,2026-09-01,Syd,Kvarn,3,168.73,EUR,completed
+101299,2026-09-01,Öst,Mjölkskummare,3,545.82,SEK,completed
+101300,2026-09-01,Väst,Kaffebönor 1kg,10,193.94,SEK,completed
+101301,2026-09-01,Öst,Mjölkskummare,10,525.41,SEK,completed
+101302,2026-09-01,Mitt,Kaffebryggare,3,1227.60,SEK,completed
+101303,2026-09-01, Väst ,Kaffebönor 1kg,10,183.43,SEK,completed
+101304,2026-09-02,Mitt,Mjölkskummare,5,525.73,SEK,completed
+101305,2026-09-02,VÄST,Mjölkskummare,5,49.90,EUR,completed
+101306,2026-09-02,NORR,Kaffebönor 1kg,2,191.82,SEK,cancelled
+101307,2026-09-03,öst,Kaffebryggare,2,1238.64,SEK,completed
+101308,2026-09-03,Norr,Termos,1,254.93,SEK,completed
+101309,2026-09-03,Norr,Kvarn,1,1945.28,SEK,completed
+101310,2026-09-03,Syd,Mjölkskummare,3,553.76,SEK,Completed
+101311,2026-09-03,Syd,Termos,1,21.74,EUR,cancelled
+101312,03.09.2026,Öst,Kaffebryggare,3,1303.94,SEK,completed
+101313,2026-09-04,Väst,Kaffebryggare,1,1334.54,SEK,cancelled
+101314,2026-09-04,Syd,Mjölkskummare,2,574.45,SEK,completed
+101315,2026-09-05,Mitt,Kvarn,1,1908.74,SEK,completed
+101316,2026-09-05,Syd,Mjölkskummare,1,50.49,EUR,Completed
+101317,2026-09-05,Norr,Kaffebryggare,5,1308.77,SEK,completed
+101318,2026-09-05, Öst ,Kaffebönor 1kg,2,184.15,SEK,completed
+101319,2026-09-05,Väst,Espressomaskin,1,6842.98,SEK,completed
+101320,2026-09-06,Mitt,Termos,1,236.82,SEK,completed
+101321,2026-09-06,öst,Kvarn,3,1911.52,SEK,completed
+101322,2026-09-06,Mitt,Kaffebryggare,1,1298.66,SEK,completed
+101323,2026-09-06,Mitt,Termos,1,250.89,SEK,completed
+101324,2026-09-06,Väst,Kaffebönor 1kg,10,182.46,SEK,Completed
+101325,2026-09-07, Norr ,Kvarn,1,1822.90,SEK,completed
+101326,2026-09-07,Väst,Kvarn,3,1841.50,SEK,refunded
+101327,2026-09-07,Syd,Espressomaskin,2,610.77,EUR,refunded
+101328,07.09.2026,Öst,Espressomaskin,1,6785.09,SEK,completed
+101329,2026-09-08,Väst,Kvarn,1,1825.38,SEK,completed
+101330,2026-09-08,Syd,Mjölkskummare,3,47.59,EUR,Completed
+101331,2026-09-08,Väst,Kaffebryggare,1,113.47,EUR,Completed
+101332,2026-09-08,Norr,Termos,10,260.14,SEK,completed
+101333,2026-09-09,Mitt,Kaffebönor 1kg,3,188.07,SEK,completed
+101334,2026-09-09,Norr,Kaffebönor 1kg,2,196.37,SEK,completed
+101335,2026-09-09,Väst,Espressomaskin,10,6923.46,SEK,Completed
+101336,2026-09-10,öst,Espressomaskin,10,7000.05,SEK,completed
+101337,2026-09-10,Väst,Mjölkskummare,5,572.87,SEK,Completed
+101338,2026-09-10,Norr,Mjölkskummare,2,533.23,SEK,completed
+101339,2026-09-10,Syd,Mjölkskummare,1,49.01,EUR,cancelled
+101340,2026-09-10, Mitt ,Termos,2,258.96,SEK,completed
+101341,2026-09-10,Mitt,Kaffebönor 1kg,3,16.68,EUR,refunded
+101342,2026-09-11,öst,Kvarn,1,1847.95,SEK,refunded
+101343,2026-09-11,Öst,Kaffebryggare,1,1330.21,SEK,completed
+101344,2026-09-11,Mitt,Termos,1,241.22,SEK,completed
+101345,2026-09-11,Öst,Espressomaskin,3,6658.37,SEK,cancelled
+101346,2026-09-12,Väst,Kaffebryggare,3,1232.04,SEK,completed
+101347,2026-09-12,norr,Kaffebryggare,1,1242.09,SEK,cancelled
+101348,2026-09-12, Öst ,Kaffebönor 1kg,5,183.08,SEK,completed
+101349,2026-09-12,Väst,Espressomaskin,10,7089.30,SEK,completed
+101350,2026-09-12,mitt,Mjölkskummare,3,528.88,SEK,refunded
+101351,2026-09-12,Syd,Espressomaskin,1,7096.87,SEK,completed
+101352,2026-09-12,Norr,Kaffebryggare,2,1350.19,SEK,completed
+101353,2026-09-12,mitt,Mjölkskummare,1,523.28,SEK,completed
+101354,2026-09-13,Norr,Kaffebönor 1kg,3,17.24,EUR,completed
+101355,2026-09-13,Väst,Kaffebryggare,1,1340.47,SEK,completed
+101356,2026-09-13,Norr,Kaffebönor 1kg,1,193.83,SEK,completed
+101357,2026-09-13,Mitt,Termos,5,251.87,SEK,completed
+101358,2026-09-13,Väst,Termos,2,248.58,SEK,refunded
+101359,2026-09-13,Öst,Kaffebryggare,2,1340.12,SEK,completed
+101360,2026-09-13,Norr,Termos,2,241.92,SEK,completed
+101361,2026-09-14,SYD,Kvarn,1,165.90,EUR,completed
+101362,2026-09-14, Norr ,Kvarn,2,1964.05,SEK,refunded
+101363,2026-09-14,Öst,Termos,2,248.28,SEK,cancelled
+101364,2026-09-14,Norr,Termos,2,245.59,SEK,completed
+101365,2026-09-14,Norr,Kvarn,1,1970.61,SEK,completed
+101366,2026-09-14,mitt,Espressomaskin,1,7165.40,SEK,completed
+101367,2026-09-14,norr,Kaffebryggare,1,1331.03,SEK,Completed
+101368,2026-09-14,väst,Kaffebönor 1kg,2,193.30,SEK,completed
+101369,2026-09-14,väst,Termos,1,260.47,SEK,completed
+101370,2026-09-14,Mitt,Kaffebryggare,2,1302.63,SEK,completed
+101371,2026-09-14,Mitt,Kaffebryggare,2,1333.51,SEK,completed
+101372,2026-09-14,Syd,Kaffebönor 1kg,3,195.10,SEK,cancelled
+101373,2026-09-15,norr,Kvarn,1,1966.89,SEK,completed
+101374,2026-09-15,Öst,Kaffebryggare,1,1235.55,SEK,Completed
+101375,2026-09-15,Öst,Kvarn,2,168.15,EUR,completed
+101376,2026-09-16,Norr,Kaffebönor 1kg,1,196.34,SEK,refunded
+101377,2026-09-16,Väst,Termos,5,255.96,SEK,completed
+101378,2026-09-16,Norr,Espressomaskin,5,7291.57,SEK,cancelled
+101379,2026-09-16,Öst,Termos,2,246.98,SEK,completed
+101380,2026-09-17,Öst,Kaffebryggare,1,1293.76,SEK,completed
+101381,2026-09-17,Väst,Kaffebönor 1kg,2,181.55,SEK,completed
+101382,2026-09-17,Syd,Kvarn,1,1899.99,SEK,completed
+101383,2026-09-17,Norr,Mjölkskummare,1,548.74,SEK,completed
+101384,2026-09-17,Norr,Kvarn,1,1796.14,SEK,completed
+101385,2026-09-17,Öst,Termos,1,252.56,SEK,completed
+101386,2026-09-18,Väst,Kvarn,1,1915.54,SEK,completed
+101387,18.09.2026,Mitt,Espressomaskin,1,611.59,EUR,completed
+101388,2026-09-18,öst,Kaffebryggare,10,1251.13,SEK,completed
+101389,2026-09-19,väst,Kvarn,3,1869.13,SEK,completed
+101390,2026-09-19,Norr,Termos,1,246.47,SEK,completed
+101391,2026-09-19,Syd,Termos,1,22.07,EUR,Completed
+101392,2026-09-19,norr,Mjölkskummare,1,524.41,SEK,completed
+101393,2026-09-19,norr,Kvarn,1,1924.15,SEK,completed
+101394,2026-09-19,Mitt,Mjölkskummare,1,561.00,SEK,refunded
+101395,20.09.2026,Syd,Espressomaskin,5,628.71,EUR,completed
+101396,2026-09-20,Norr,Espressomaskin,2,6644.92,SEK,completed
+101397,2026-09-20,Väst,Kaffebönor 1kg,2,183.06,SEK,completed
+101398,2026-09-21,Mitt,Kaffebryggare,2,1323.23,SEK,completed
+101399,2026-09-21,Väst,Kaffebönor 1kg,5,184.91,SEK,Completed
+101400,2026-09-21,Öst,Espressomaskin,2,7160.25,SEK,cancelled
+101401,2026-09-21,öst,Espressomaskin,3,6956.68,SEK,completed
+101402,2026-09-21,väst,Kaffebryggare,2,1280.54,SEK,completed
+101403,2026-09-22,Öst,Kaffebryggare,1,112.98,EUR,completed
+101404,2026-09-22,Norr,Kvarn,10,1842.65,SEK,completed
+101405,2026-09-22,VÄST,Mjölkskummare,2,572.77,SEK,refunded
+101406,2026-09-22,Mitt,Mjölkskummare,5,530.56,SEK,completed
+101407,2026-09-23,ÖST,Kaffebönor 1kg,5,184.12,SEK,completed
+101408,2026-09-23,Syd,Kvarn,3,1950.10,SEK,Completed
+101409,2026-09-23,norr,Espressomaskin,2,7289.15,SEK,refunded
+101410,23.09.2026,mitt,Termos,1,22.34,EUR,completed
+101411,2026-09-23,Syd,Kaffebryggare,1,115.60,EUR,completed
+101412,2026-09-23,syd,Mjölkskummare,3,537.44,SEK,completed
+101413,2026-09-23,Öst,Termos,10,259.24,SEK,completed
+101414,2026-09-23,Väst,Termos,1,238.21,SEK,refunded
+101415,2026-09-24, Mitt ,Termos,2,250.73,SEK,completed
+101416,2026-09-24,Mitt,Kaffebryggare,5,1352.19,SEK,refunded
+101417,2026-09-24,Mitt,Mjölkskummare,2,530.82,SEK,completed
+101418,2026-09-24, Väst ,Espressomaskin,2,6912.60,SEK,completed
+101419,2026-09-24, Syd ,Kaffebönor 1kg,2,16.58,EUR,completed
+101420,2026-09-25,Syd,Espressomaskin,1,614.87,EUR,completed
+101421,2026-09-25,Väst,Kvarn,10,173.18,EUR,completed
+101422,2026-09-25,Mitt,Kaffebryggare,5,1346.22,SEK,completed
+101423,2026-09-25,Syd,Espressomaskin,3,612.57,EUR,completed
+101424,2026-09-25,Mitt,Kaffebönor 1kg,1,186.05,SEK,Completed
+101425,2026-09-25,öst,Termos,1,261.44,SEK,completed
+101426,2026-09-25,Öst,Mjölkskummare,2,558.28,SEK,refunded
+101427,2026-09-25,Mitt,Espressomaskin,1,625.54,EUR,refunded
+101428,2026-09-25,Mitt,Kaffebryggare,1,1309.45,SEK,completed
+101429,2026-09-26,Mitt,Termos,1,248.03,SEK,completed
+101430,2026-09-26,Väst,Termos,1,251.28,SEK,completed
+101431,2026-09-26,Syd,Espressomaskin,2,626.91,EUR,completed
+101432,2026-09-26,Öst,Kaffebönor 1kg,10,181.07,SEK,completed
+101433,2026-09-26,Väst,Espressomaskin,1,7061.61,SEK,completed
+101434,2026-09-26,Syd,Mjölkskummare,5,48.65,EUR,completed
+101435,2026-09-26,Syd,Kaffebönor 1kg,1,181.56,SEK,cancelled
+101436,2026-09-26,Mitt,Espressomaskin,1,7124.76,SEK,completed
+101437,2026-09-27,Syd,Kvarn,2,171.60,EUR,completed
+101438,2026-09-27,Norr,Kvarn,1,1853.61,SEK,Completed
+101439,2026-09-27,Norr,Mjölkskummare,5,536.60,SEK,completed
+101440,2026-09-27,Mitt,Termos,2,257.33,SEK,completed
+101441,2026-09-27,Öst,Mjölkskummare,1,50.19,EUR,completed
+101442,2026-09-27,öst,Termos,10,239.58,SEK,completed
+101443,2026-09-27,Mitt,Espressomaskin,1,7269.76,SEK,completed
+101444,28.09.2026,Väst,Termos,1,248.24,SEK,completed
+101445,2026-09-28,Norr,Kaffebryggare,2,1250.02,SEK,completed
+101446,2026-09-28,Öst,Mjölkskummare,1,550.19,SEK,refunded
+101447,2026-09-28,Mitt,Kaffebönor 1kg,5,188.23,SEK,completed
+101448,2026-09-28,mitt,Kvarn,2,1948.35,SEK,completed
+101449,2026-09-29,Öst,Espressomaskin,5,7172.64,SEK,completed
+101450,2026-09-29,öst,Espressomaskin,10,6927.05,SEK,completed
+101451,2026-09-29,Mitt,Termos,10,22.15,EUR,completed
+101452,2026-09-29,Öst,Kvarn,10,1816.22,SEK,completed
+101453,2026-09-29,Öst,Termos,1,261.22,SEK,completed
+101454,2026-09-30,Norr,Espressomaskin,10,6858.03,SEK,completed
+101455,2026-09-30,Mitt,Termos,2,244.44,SEK,completed
+101456,2026-09-30,öst,Kaffebryggare,3,1235.50,SEK,completed
+101457,2026-09-30,Mitt,Kaffebryggare,1,1338.18,SEK,refunded
+101458,2026-09-30,Norr,Kaffebryggare,5,1280.95,SEK,completed
+101459,2026-09-30, Norr ,Kaffebönor 1kg,3,189.72,SEK,completed
+101460,2026-10-01, Norr ,Kaffebönor 1kg,10,195.82,SEK,completed
+101461,2026-10-01,Väst,Kaffebryggare,2,1228.45,SEK,Completed
+101462,2026-10-01,Väst,Mjölkskummare,3,526.31,SEK,completed
+101463,2026-10-01,Väst,Mjölkskummare,3,531.68,SEK,completed
+101464,2026-10-01,MITT,Kaffebönor 1kg,5,17.16,EUR,refunded
+101465,2026-10-01,Väst,Mjölkskummare,2,527.12,SEK,completed
+101466,2026-10-01,Mitt,Termos,1,22.36,EUR,completed
+101467,2026-10-01,Norr,Termos,1,21.77,EUR,completed
+101468,2026-10-02, Mitt ,Espressomaskin,10,6647.41,SEK,completed
+101469,2026-10-02,Mitt,Espressomaskin,1,7035.63,SEK,completed
+101470,2026-10-02,Öst,Kvarn,2,1913.93,SEK,completed
+101471,2026-10-02,Norr,Kaffebönor 1kg,1,193.76,SEK,refunded
+101472,2026-10-03,Norr,Espressomaskin,2,6642.33,SEK,completed
+101473,2026-10-03,Väst,Termos,3,22.76,EUR,refunded
+101474,2026-10-03,Väst,Termos,2,22.31,EUR,refunded
+101475,2026-10-03,Väst,Kvarn,5,1829.10,SEK,completed
+101476,2026-10-04,Öst,Mjölkskummare,2,50.30,EUR,refunded
+101477,2026-10-04, Öst ,Termos,1,237.87,SEK,completed
+101478,2026-10-04,Norr,Kvarn,2,164.83,EUR,completed
+101479,2026-10-05,VÄST,Kvarn,5,1881.51,SEK,Completed
+101480,2026-10-05, Väst ,Mjölkskummare,10,49.91,EUR,completed
+101481,2026-10-05,Syd,Espressomaskin,2,611.43,EUR,completed
+101482,2026-10-05,Syd,Kaffebönor 1kg,2,192.11,SEK,refunded
+101483,2026-10-05,Syd,Kaffebönor 1kg,5,188.20,SEK,completed
+101484,2026-10-05,Mitt,Kaffebönor 1kg,5,180.92,SEK,refunded
+101485,2026-10-06,Syd,Kaffebönor 1kg,5,16.83,EUR,completed
+101486,2026-10-06,Norr,Espressomaskin,5,613.06,EUR,completed
+101487,2026-10-06,Väst,Kaffebryggare,1,1350.83,SEK,refunded
+101488,2026-10-06,Norr,Termos,10,251.64,SEK,Completed
+101489,2026-10-06,Mitt,Kvarn,3,166.80,EUR,completed
+101490,2026-10-06,Mitt,Kvarn,5,171.00,EUR,completed
+101491,2026-10-06, Syd ,Kaffebönor 1kg,5,195.14,SEK,completed
+101492,2026-10-06, Norr ,Espressomaskin,3,7013.17,SEK,cancelled
+101493,2026-10-07,Syd,Espressomaskin,5,7151.45,SEK,completed
+101494,2026-10-07,syd,Kaffebryggare,1,1279.06,SEK,Completed
+101495,2026-10-07,Norr,Termos,2,237.37,SEK,completed
+101496,2026-10-07,mitt,Kvarn,3,172.33,EUR,completed
+101497,2026-10-07,Väst,Kaffebönor 1kg,2,184.70,SEK,completed
+101498,2026-10-07,VÄST,Kaffebönor 1kg,2,196.70,SEK,Completed
+101499,2026-10-08,Väst,Espressomaskin,1,7174.97,SEK,completed
+101500,2026-10-08,Väst,Termos,1,239.65,SEK,completed
+101501,2026-10-08,mitt,Kvarn,10,1936.55,SEK,completed
+101502,2026-10-08,Norr,Termos,1,21.99,EUR,completed
+101503,2026-10-08,Syd,Kaffebryggare,2,1288.77,SEK,cancelled
+101504,2026-10-08,Öst,Mjölkskummare,1,536.35,SEK,Completed
+101505,2026-10-09,MITT,Termos,5,248.58,SEK,completed
+101506,2026-10-09,Syd,Espressomaskin,1,7163.26,SEK,Completed
+101507,2026-10-09,Öst,Espressomaskin,2,6944.43,SEK,refunded
+101508,2026-10-09,Norr,Termos,1,245.42,SEK,completed
+101509,2026-10-09,Väst,Kaffebryggare,5,1306.49,SEK,completed
+101510,2026-10-10,Väst,Kvarn,3,1974.54,SEK,completed
+101511,2026-10-10,Mitt,Kaffebryggare,1,116.85,EUR,completed
+101512,2026-10-10,Norr,Kaffebryggare,1,1227.09,SEK,completed
+101513,2026-10-10,Syd,Termos,2,250.09,SEK,completed
+101514,10.10.2026, Norr ,Espressomaskin,2,625.95,EUR,completed
+101515,2026-10-10, Syd ,Kvarn,10,1970.94,SEK,Completed
+101516,2026-10-10,Syd,Espressomaskin,2,640.90,EUR,completed
+101517,2026-10-10,VÄST,Mjölkskummare,3,558.43,SEK,completed
+101518,2026-10-11,Norr,Kaffebönor 1kg,2,16.43,EUR,refunded
+101519,2026-10-11,Väst,Espressomaskin,1,7203.51,SEK,completed
+101520,2026-10-12,Väst,Mjölkskummare,1,532.52,SEK,completed
+101521,2026-10-12,Öst,Kaffebönor 1kg,1,182.11,SEK,completed
+101522,2026-10-12,Norr,Espressomaskin,3,7221.29,SEK,completed
+101523,2026-10-12,öst,Kvarn,1,1836.08,SEK,completed
+101524,2026-10-12, Väst ,Kaffebönor 1kg,2,181.79,SEK,Completed
+101525,2026-10-12,Öst,Espressomaskin,1,6701.86,SEK,cancelled
+101526,2026-10-13,väst,Termos,2,251.71,SEK,completed
+101527,2026-10-13,Syd,Termos,3,22.23,EUR,completed
+101528,2026-10-13,syd,Kaffebönor 1kg,1,16.85,EUR,completed
+101529,2026-10-13,Väst,Kvarn,5,1825.16,SEK,Completed
+101530,2026-10-14,Öst,Mjölkskummare,1,49.98,EUR,completed
+101531,2026-10-14,Öst,Kaffebryggare,2,1233.83,SEK,completed
+101532,2026-10-14,NORR,Kaffebönor 1kg,2,185.93,SEK,refunded
+101533,2026-10-14,Öst,Termos,1,237.02,SEK,completed
+101534,2026-10-14,Norr,Kaffebönor 1kg,1,197.54,SEK,Completed
+101535,2026-10-14,Norr,Termos,10,249.32,SEK,completed
+101536,2026-10-15,Mitt,Mjölkskummare,5,523.83,SEK,completed
+101537,2026-10-15,väst,Kaffebönor 1kg,1,193.29,SEK,completed
+101538,2026-10-15,Syd,Kvarn,1,1881.10,SEK,refunded
+101539,2026-10-16,Syd,Kaffebryggare,5,1288.41,SEK,completed
+101540,2026-10-17,Väst,Kaffebönor 1kg,1,188.35,SEK,completed
+101541,2026-10-17,Mitt,Kaffebryggare,2,1244.78,SEK,refunded
+101542,2026-10-17,Väst,Kaffebryggare,3,1307.76,SEK,completed
+101543,2026-10-17,Syd,Kaffebryggare,1,1247.98,SEK,Completed
+101544,2026-10-17,Öst,Kaffebryggare,5,1290.62,SEK,completed
+101545,2026-10-17,VÄST,Kaffebryggare,2,1349.57,SEK,completed
+101546,2026-10-18,Mitt,Espressomaskin,10,7104.24,SEK,completed
+101547,2026-10-18,Mitt,Mjölkskummare,2,548.02,SEK,completed
+101548,2026-10-18, Öst ,Kaffebönor 1kg,1,179.86,SEK,completed
+101549,2026-10-18,Väst,Kaffebönor 1kg,3,186.78,SEK,completed
+101550,18.10.2026,Öst,Kvarn,5,173.13,EUR,completed
+101551,2026-10-18,Syd,Espressomaskin,1,7085.18,SEK,completed
+101552,2026-10-18,Öst,Kaffebönor 1kg,1,181.71,SEK,cancelled
+101553,2026-10-18,Syd,Mjölkskummare,1,49.88,EUR,completed
+101554,2026-10-18,Norr,Espressomaskin,5,6952.72,SEK,completed
+101555,2026-10-19,mitt,Kaffebönor 1kg,1,198.18,SEK,cancelled
+101556,2026-10-19,Väst,Termos,2,242.77,SEK,completed
+101557,2026-10-19,Väst,Kaffebryggare,1,1296.05,SEK,refunded
+101558,2026-10-19,NORR,Termos,2,238.19,SEK,completed
+101559,2026-10-19,norr,Kaffebryggare,1,1250.00,SEK,completed
+101560,2026-10-19,Väst,Espressomaskin,1,6978.49,SEK,Completed
+101561,2026-10-20,Norr,Kvarn,2,1798.91,SEK,completed
+101562,2026-10-20,Syd,Espressomaskin,2,629.42,EUR,completed
+101563,2026-10-21,Öst,Mjölkskummare,3,548.43,SEK,completed
+101564,2026-10-21,Norr,Mjölkskummare,10,563.29,SEK,cancelled
+101565,2026-10-21,Norr,Kaffebryggare,1,1304.03,SEK,completed
+101566,2026-10-22,Mitt,Kvarn,1,1897.01,SEK,completed
+101567,2026-10-22,Mitt,Kaffebönor 1kg,10,17.36,EUR,completed
+101568,2026-10-22,Syd,Termos,1,259.28,SEK,completed
+101569,2026-10-22,Öst,Termos,3,241.57,SEK,Completed
+101570,2026-10-23,väst,Espressomaskin,2,7211.49,SEK,completed
+101571,2026-10-23,öst,Espressomaskin,5,6899.41,SEK,completed
+101572,2026-10-23,Mitt,Kvarn,10,1980.79,SEK,Completed
+101573,2026-10-24,mitt,Espressomaskin,2,6657.22,SEK,refunded
+101574,2026-10-24,väst,Kvarn,2,1888.94,SEK,Completed
+101575,2026-10-24,Väst,Kaffebönor 1kg,5,186.26,SEK,completed
+101576,25.10.2026,Syd,Kvarn,1,1962.00,SEK,Completed
+101577,2026-10-25,Öst,Kaffebönor 1kg,1,17.19,EUR,completed
+101578,2026-10-25,Öst,Kaffebönor 1kg,10,195.35,SEK,completed
+101579,2026-10-25,Norr,Termos,1,22.46,EUR,completed
+101580,2026-10-25,Norr,Kaffebryggare,1,1272.45,SEK,completed
+101581,2026-10-26,Väst,Kvarn,1,1900.25,SEK,completed
+101582,2026-10-26,Norr,Mjölkskummare,1,561.24,SEK,completed
+101583,2026-10-26,Syd,Mjölkskummare,1,575.82,SEK,completed
+101584,2026-10-26,Mitt,Espressomaskin,1,6951.70,SEK,completed
+101585,2026-10-27,Öst,Mjölkskummare,5,530.83,SEK,completed
+101586,2026-10-27,ÖST,Espressomaskin,3,6908.82,SEK,completed
+101587,2026-10-27,Väst,Kaffebönor 1kg,1,189.19,SEK,completed
+101588,2026-10-27,Syd,Mjölkskummare,1,538.74,SEK,completed
+101589,2026-10-27,Öst,Kaffebönor 1kg,1,183.47,SEK,completed
+101590,2026-10-28,Syd,Espressomaskin,2,7131.41,SEK,refunded
+101591,2026-10-28,Norr,Kaffebönor 1kg,2,17.04,EUR,completed
+101592,2026-10-28,Syd,Termos,5,246.96,SEK,completed
+101593,2026-10-29,mitt,Termos,1,254.18,SEK,completed
+101594,2026-10-29,Syd,Kaffebryggare,5,1340.85,SEK,completed
+101595,2026-10-29,Väst,Kaffebönor 1kg,3,198.44,SEK,completed
+101596,2026-10-29,Mitt,Kaffebönor 1kg,10,187.96,SEK,completed
+101597,29.10.2026,Öst,Kaffebönor 1kg,1,190.22,SEK,completed
+101598,2026-10-30,Syd,Termos,10,22.70,EUR,completed
+101599,2026-10-30,Mitt,Termos,1,248.82,SEK,completed
+101600,30.10.2026,Väst,Termos,3,260.24,SEK,completed
+101601,2026-10-30,Norr,Termos,2,239.86,SEK,completed
+101602,2026-10-31,Öst,Mjölkskummare,1,524.53,SEK,completed
+101603,2026-10-31,Öst,Termos,1,239.89,SEK,completed
+101604,2026-10-31,väst,Kaffebönor 1kg,2,182.20,SEK,completed
+101605,2026-10-31,Syd,Kaffebönor 1kg,1,188.77,SEK,completed
+101606,2026-10-31,Norr,Kvarn,1,1846.84,SEK,Completed
+101607,2026-10-31,MITT,Mjölkskummare,10,543.86,SEK,cancelled
+101608,2026-11-01,Syd,Mjölkskummare,2,543.52,SEK,completed
+101609,2026-11-01,Öst,Termos,3,22.30,EUR,completed
+101610,2026-11-01,väst,Espressomaskin,1,608.47,EUR,completed
+101611,01.11.2026,Norr,Kaffebryggare,1,112.69,EUR,completed
+101612,2026-11-01,Mitt,Mjölkskummare,1,528.11,SEK,completed
+101613,01.11.2026,Väst,Kaffebryggare,10,1342.49,SEK,completed
+101614,2026-11-01,Norr,Kvarn,1,1874.13,SEK,completed
+101615,2026-11-01,väst,Kaffebönor 1kg,2,192.95,SEK,completed
+101616,2026-11-02,Syd,Mjölkskummare,3,529.95,SEK,completed
+101617,2026-11-03,Mitt,Mjölkskummare,3,530.18,SEK,completed
+101618,2026-11-03,Väst,Kaffebryggare,2,1269.31,SEK,completed
+101619,2026-11-03,syd,Kaffebönor 1kg,3,192.18,SEK,completed
+101620,2026-11-04,Öst,Espressomaskin,2,7089.75,SEK,cancelled
+101621,2026-11-04,Mitt,Kaffebryggare,1,113.81,EUR,refunded
+101622,2026-11-04,Syd,Kaffebönor 1kg,1,192.14,SEK,completed
+101623,2026-11-04,väst,Mjölkskummare,1,546.73,SEK,Completed
+101624,2026-11-04,Mitt,Mjölkskummare,1,550.89,SEK,Completed
+101625,2026-11-04,Mitt,Kaffebryggare,5,1299.88,SEK,completed
+101626,2026-11-04, Väst ,Kaffebryggare,2,1267.22,SEK,completed
+101627,2026-11-04,Väst,Mjölkskummare,5,530.65,SEK,completed
+101628,2026-11-04,Väst,Kaffebryggare,2,1311.11,SEK,completed
+101629,2026-11-04,Norr,Kaffebönor 1kg,2,16.43,EUR,refunded
+101630,2026-11-05,Syd,Mjölkskummare,2,49.63,EUR,completed
+101631,2026-11-05,mitt,Termos,5,259.89,SEK,completed
+101632,2026-11-05,väst,Mjölkskummare,1,550.48,SEK,cancelled
+101633,2026-11-06,Öst,Kaffebönor 1kg,1,197.97,SEK,cancelled
+101634,2026-11-06,Norr,Kvarn,2,1868.78,SEK,completed
+101635,2026-11-07,Norr,Termos,1,22.71,EUR,completed
+101636,2026-11-07,Syd,Espressomaskin,3,7121.75,SEK,Completed
+101637,2026-11-07,Öst,Kaffebryggare,10,1253.85,SEK,completed
+101638,2026-11-07,syd,Espressomaskin,3,6985.61,SEK,completed
+101639,2026-11-07,Mitt,Kvarn,1,166.24,EUR,completed
+101640,2026-11-07,Syd,Termos,2,238.79,SEK,completed
+101641,2026-11-07,Väst,Kaffebryggare,5,1255.31,SEK,completed
+101642,2026-11-07,öst,Termos,2,244.23,SEK,completed
+101643,2026-11-08,Norr,Kaffebönor 1kg,5,181.98,SEK,completed
+101644,2026-11-08,Mitt,Kaffebryggare,10,1268.27,SEK,completed
+101645,2026-11-08,norr,Termos,3,260.76,SEK,completed
+101646,2026-11-09,väst,Kaffebryggare,5,1353.53,SEK,completed
+101647,2026-11-09,öst,Mjölkskummare,3,547.82,SEK,refunded
+101648,2026-11-09,Väst,Kvarn,2,1939.67,SEK,completed
+101649,2026-11-10,Väst,Kaffebryggare,10,1298.24,SEK,completed
+101650,2026-11-10,syd,Kvarn,1,1961.50,SEK,completed
+101651,2026-11-10, Mitt ,Kaffebönor 1kg,1,185.41,SEK,completed
+101652,2026-11-10,Norr,Kaffebryggare,5,111.83,EUR,completed
+101653,2026-11-10,Syd,Kvarn,1,166.62,EUR,cancelled
+101654,2026-11-10, Öst ,Espressomaskin,3,633.94,EUR,completed
+101655,2026-11-10,Norr,Termos,1,250.27,SEK,completed
+101656,2026-11-10,Mitt,Termos,2,252.63,SEK,cancelled
+101657,2026-11-10,Öst,Kaffebönor 1kg,1,17.28,EUR,completed
+101658,2026-11-10,Mitt,Termos,2,22.43,EUR,completed
+101659,2026-11-10,Väst,Espressomaskin,2,7214.38,SEK,completed
+101660,2026-11-10,Norr,Kaffebönor 1kg,1,192.88,SEK,completed
+101661,2026-11-10,Mitt,Kaffebryggare,5,1345.65,SEK,cancelled
+101662,2026-11-11,Öst,Kvarn,2,1821.36,SEK,Completed
+101663,2026-11-11,Öst,Espressomaskin,3,7254.58,SEK,completed
+101664,2026-11-11,Väst,Kaffebönor 1kg,1,182.35,SEK,completed
+101665,2026-11-11,Mitt,Kaffebryggare,1,1307.90,SEK,completed
+101666,2026-11-11,Öst,Termos,10,22.18,EUR,completed
+101667,2026-11-11,Norr,Termos,2,250.36,SEK,cancelled
+101668,2026-11-11,Väst,Kaffebönor 1kg,1,192.01,SEK,completed
+101669,2026-11-11,Väst,Espressomaskin,2,7331.73,SEK,completed
+101670,2026-11-12,Syd,Kaffebryggare,1,112.96,EUR,Completed
+101671,2026-11-12,Norr,Termos,1,248.15,SEK,completed
+101672,2026-11-12,Väst,Espressomaskin,10,6746.67,SEK,completed
+101673,2026-11-12,Syd,Termos,2,253.03,SEK,completed
+101674,2026-11-12,Mitt,Kaffebryggare,5,1303.72,SEK,completed
+101675,2026-11-12, Syd ,Kaffebryggare,5,1250.64,SEK,completed
+101676,2026-11-12, Mitt ,Kaffebryggare,5,116.36,EUR,completed
+101677,2026-11-13,Norr,Espressomaskin,2,609.02,EUR,completed
+101678,2026-11-13, Norr ,Kvarn,2,1880.47,SEK,Completed
+101679,2026-11-13,Mitt,Kaffebryggare,5,114.86,EUR,completed
+101680,2026-11-14,Norr,Kaffebönor 1kg,2,196.40,SEK,cancelled
+101681,2026-11-14,Norr,Mjölkskummare,10,553.98,SEK,refunded
+101682,2026-11-14,Norr,Espressomaskin,10,7075.55,SEK,completed
+101683,2026-11-14,Norr,Kvarn,1,1926.41,SEK,Completed
+101684,2026-11-14,Väst,Termos,2,241.37,SEK,cancelled
+101685,2026-11-14,Väst,Kvarn,2,172.33,EUR,completed
+101686,2026-11-15,Mitt,Kaffebönor 1kg,2,189.06,SEK,Completed
+101687,2026-11-15,Mitt,Mjölkskummare,1,48.43,EUR,cancelled
+101688,2026-11-15,Norr,Kvarn,2,1799.56,SEK,completed
+101689,2026-11-15,väst,Termos,2,257.11,SEK,completed
+101690,2026-11-16,Öst,Mjölkskummare,5,541.82,SEK,completed
+101691,2026-11-16,Mitt,Espressomaskin,2,7016.10,SEK,Completed
+101692,2026-11-16,Väst,Termos,3,21.98,EUR,completed
+101693,2026-11-16,Öst,Kaffebryggare,1,1325.22,SEK,completed
+101694,2026-11-16,Öst,Kvarn,1,1795.95,SEK,completed
+101695,2026-11-16,Öst,Kaffebryggare,1,1315.63,SEK,completed
+101696,2026-11-17,mitt,Kaffebönor 1kg,3,183.04,SEK,completed
+101697,2026-11-17,Syd,Kaffebryggare,1,1339.43,SEK,completed
+101698,2026-11-18,Mitt,Mjölkskummare,3,553.88,SEK,completed
+101699,2026-11-18, Mitt ,Kvarn,1,1823.94,SEK,completed
+101700,2026-11-18,Norr,Kaffebönor 1kg,2,187.82,SEK,completed
+101701,18.11.2026,norr,Espressomaskin,10,7035.58,SEK,Completed
+101702,2026-11-19,Mitt,Espressomaskin,1,629.91,EUR,completed
+101703,2026-11-19,väst,Termos,5,260.08,SEK,Completed
+101704,19.11.2026, Norr ,Kaffebryggare,2,1273.63,SEK,completed
+101705,2026-11-20,VÄST,Kvarn,1,1825.72,SEK,completed
+101706,2026-11-20,Norr,Mjölkskummare,2,570.15,SEK,completed
+101707,2026-11-20,Mitt,Termos,1,246.50,SEK,completed
+101708,2026-11-20,Väst,Kaffebryggare,10,1292.23,SEK,completed
+101709,2026-11-20,Syd,Termos,2,22.75,EUR,completed
+101710,2026-11-20,Öst,Mjölkskummare,1,48.45,EUR,refunded
+101711,2026-11-20,Väst,Termos,3,236.65,SEK,completed
+101712,2026-11-20,Mitt,Mjölkskummare,1,568.65,SEK,Completed
+101713,2026-11-20,Väst,Kvarn,3,167.90,EUR,completed
+101714,2026-11-21,Syd,Mjölkskummare,2,548.05,SEK,completed
+101715,2026-11-21,Syd,Termos,10,254.22,SEK,refunded
+101716,2026-11-21,Mitt,Kvarn,1,1933.13,SEK,completed
+101717,2026-11-21,Öst,Mjölkskummare,2,567.89,SEK,completed
+101718,2026-11-21,Mitt,Termos,1,243.86,SEK,Completed
+101719,2026-11-22,Norr,Mjölkskummare,10,47.76,EUR,completed
+101720,2026-11-22, Mitt ,Termos,1,250.15,SEK,refunded
+101721,2026-11-22,Väst,Termos,2,241.74,SEK,completed
+101722,2026-11-22,Väst,Kaffebryggare,10,1255.53,SEK,cancelled
+101723,2026-11-22,Norr,Termos,1,251.05,SEK,completed
+101724,2026-11-22,Norr,Espressomaskin,1,6673.05,SEK,refunded
+101725,2026-11-22,Väst,Termos,1,245.92,SEK,completed
+101726,2026-11-23,Öst,Mjölkskummare,5,49.91,EUR,completed
+101727,2026-11-23,Öst,Espressomaskin,1,7107.56,SEK,Completed
+101728,2026-11-23,Öst,Termos,3,22.63,EUR,cancelled
+101729,2026-11-23,SYD,Kaffebryggare,10,1244.97,SEK,cancelled
+101730,2026-11-24, Syd ,Kaffebryggare,3,1298.96,SEK,completed
+101731,2026-11-24,Väst,Kvarn,1,1829.76,SEK,completed
+101732,2026-11-24,Väst,Termos,5,249.25,SEK,completed
+101733,2026-11-24,Norr,Kaffebönor 1kg,5,180.47,SEK,completed
+101734,2026-11-24,Syd,Mjölkskummare,2,47.64,EUR,completed
+101735,2026-11-24,Öst,Kaffebryggare,5,1331.20,SEK,completed
+101736,2026-11-24,Öst,Termos,1,249.94,SEK,refunded
+101737,2026-11-24,Syd,Mjölkskummare,1,536.97,SEK,refunded
+101738,2026-11-24,Öst,Espressomaskin,5,6751.01,SEK,completed
+101739,2026-11-24,Syd,Kaffebönor 1kg,2,192.49,SEK,completed
+101740,2026-11-24,Öst,Termos,5,251.88,SEK,Completed
+101741,2026-11-24, Mitt ,Termos,1,252.52,SEK,completed
+101742,2026-11-24,Mitt,Espressomaskin,3,7034.74,SEK,Completed
+101743,2026-11-25,Norr,Kaffebönor 1kg,5,16.54,EUR,completed
+101744,2026-11-25,Väst,Kvarn,10,170.68,EUR,completed
+101745,2026-11-25,Väst,Espressomaskin,2,613.26,EUR,completed
+101746,2026-11-25,syd,Kaffebryggare,1,1228.27,SEK,completed
+101747,2026-11-25,Mitt,Kaffebryggare,1,118.52,EUR,completed
+101748,2026-11-25,Norr,Kvarn,1,1921.10,SEK,completed
+101749,2026-11-25,Syd,Kaffebönor 1kg,1,180.16,SEK,completed
+101750,2026-11-25,väst,Kaffebönor 1kg,2,180.82,SEK,completed
+101751,2026-11-25,Norr,Kaffebryggare,1,1310.36,SEK,cancelled
+101752,2026-11-25,Mitt,Espressomaskin,1,633.24,EUR,completed
+101753,2026-11-26,VÄST,Kvarn,1,1904.61,SEK,completed
+101754,2026-11-26,Väst,Kaffebryggare,1,1253.19,SEK,completed
+101755,2026-11-26,Norr,Termos,2,244.82,SEK,completed
+101756,2026-11-26,Syd,Termos,3,22.63,EUR,completed
+101757,2026-11-26,Öst,Kaffebönor 1kg,3,190.36,SEK,completed
+101758,2026-11-26,Syd,Termos,1,22.43,EUR,completed
+101759,2026-11-27,Norr,Kaffebryggare,1,1255.37,SEK,completed
+101760,2026-11-27,Öst,Kvarn,1,1902.91,SEK,completed
+101761,2026-11-27,Mitt,Espressomaskin,1,6690.16,SEK,completed
+101762,2026-11-27,Väst,Espressomaskin,10,7222.84,SEK,completed
+101763,27.11.2026,Syd,Mjölkskummare,1,570.60,SEK,completed
+101764,2026-11-27,Norr,Termos,3,22.65,EUR,completed
+101765,2026-11-27,Mitt,Kaffebönor 1kg,5,16.74,EUR,completed
+101766,2026-11-27,Mitt,Kaffebryggare,1,117.65,EUR,completed
+101767,2026-11-28,Mitt,Kvarn,10,1967.72,SEK,completed
+101768,2026-11-28,Väst,Mjölkskummare,1,48.99,EUR,completed
+101769,2026-11-28,Norr,Mjölkskummare,2,49.01,EUR,completed
+101770,2026-11-28,Mitt,Mjölkskummare,2,47.57,EUR,completed
+101771,2026-11-28,Öst,Kaffebönor 1kg,1,189.37,SEK,completed
+101772,2026-11-29,Norr,Kaffebönor 1kg,1,184.58,SEK,completed
+101773,2026-11-29,Syd,Espressomaskin,2,6909.59,SEK,refunded
+101774,29.11.2026,Norr,Espressomaskin,1,7184.72,SEK,completed
+101775,2026-11-29,Öst,Kaffebryggare,5,1260.88,SEK,completed
+101776,2026-11-29,MITT,Mjölkskummare,2,551.44,SEK,completed
+101777,2026-11-29,Syd,Kaffebönor 1kg,3,197.12,SEK,completed
+101778,2026-11-29,ÖST,Kvarn,1,1810.15,SEK,completed
+101779,2026-11-30,Öst,Mjölkskummare,1,526.20,SEK,refunded
+101780,2026-11-30,Öst,Kaffebönor 1kg,3,193.04,SEK,cancelled
+101781,2026-11-30,Öst,Mjölkskummare,2,532.95,SEK,cancelled
+101782,2026-11-30,Syd,Espressomaskin,1,7068.55,SEK,completed
+101783,2026-11-30,Syd,Kaffebönor 1kg,2,187.13,SEK,cancelled
+101784,2026-11-30,Öst,Kvarn,1,168.36,EUR,refunded
+101785,2026-11-30,Syd,Termos,1,249.79,SEK,completed
+101786,2026-11-30,NORR,Espressomaskin,10,7116.88,SEK,refunded
+101787,2026-12-01,Syd,Kaffebryggare,1,1354.04,SEK,refunded
+101788,2026-12-01,Väst,Termos,3,251.75,SEK,completed
+101789,2026-12-01,Syd,Termos,1,249.30,SEK,completed
+101790,2026-12-01, Öst ,Kaffebönor 1kg,1,179.97,SEK,Completed
+101791,2026-12-01,Mitt,Kvarn,1,1884.90,SEK,completed
+101792,2026-12-01,Mitt,Kvarn,1,1874.02,SEK,Completed
+101793,2026-12-02,Öst,Espressomaskin,2,612.50,EUR,completed
+101794,2026-12-02,Öst,Kaffebönor 1kg,5,190.06,SEK,completed
+101795,2026-12-02,Väst,Kaffebryggare,2,115.30,EUR,completed
+101796,2026-12-02,Norr,Kaffebryggare,10,1342.74,SEK,completed
+101797,2026-12-02, Syd ,Kaffebryggare,1,1311.71,SEK,completed
+101798,2026-12-02,ÖST,Kaffebönor 1kg,2,195.89,SEK,completed
+101799,2026-12-02,Väst,Termos,1,251.16,SEK,completed
+101800,2026-12-03,Norr,Espressomaskin,1,6987.67,SEK,completed
+101801,2026-12-03,Mitt,Mjölkskummare,3,558.22,SEK,completed
+101802,03.12.2026,Väst,Espressomaskin,5,616.90,EUR,completed
+101803,2026-12-03,Väst,Mjölkskummare,10,50.01,EUR,completed
+101804,2026-12-03,Mitt,Mjölkskummare,1,559.19,SEK,completed
+101805,2026-12-04,Öst,Mjölkskummare,1,554.59,SEK,Completed
+101806,2026-12-04,Norr,Kaffebryggare,2,1263.73,SEK,cancelled
+101807,2026-12-04,Syd,Kvarn,1,1861.67,SEK,Completed
+101808,2026-12-04,norr,Kaffebryggare,1,1340.19,SEK,Completed
+101809,2026-12-05,Norr,Kvarn,1,1875.39,SEK,completed
+101810,2026-12-05,Syd,Mjölkskummare,1,567.54,SEK,completed
+101811,2026-12-05,Mitt,Kaffebönor 1kg,5,16.46,EUR,completed
+101812,2026-12-05,Syd,Kaffebryggare,1,117.14,EUR,completed
+101813,2026-12-05,Syd,Kaffebryggare,2,1234.05,SEK,completed
+101814,2026-12-06, Väst ,Kaffebönor 1kg,5,181.10,SEK,completed
+101815,2026-12-06,syd,Mjölkskummare,2,557.35,SEK,completed
+101816,06.12.2026, Öst ,Kaffebryggare,10,111.74,EUR,completed
+101817,2026-12-06,Syd,Kvarn,1,1850.25,SEK,completed
+101818,2026-12-06,Norr,Espressomaskin,3,6660.74,SEK,completed
+101819,2026-12-06,Syd,Mjölkskummare,2,556.07,SEK,Completed
+101820,2026-12-07,syd,Mjölkskummare,10,571.65,SEK,completed
+101821,2026-12-07,Syd,Kaffebönor 1kg,2,180.30,SEK,completed
+101822,2026-12-07,Väst,Espressomaskin,1,6818.58,SEK,completed
+101823,2026-12-07, Mitt ,Kaffebryggare,10,1318.79,SEK,completed
+101824,2026-12-07,Norr,Kaffebönor 1kg,1,184.23,SEK,completed
+101825,2026-12-07,syd,Mjölkskummare,5,576.07,SEK,completed
+101826,2026-12-07,Öst,Kaffebryggare,2,116.63,EUR,completed
+101827,2026-12-08,Syd,Mjölkskummare,2,48.37,EUR,completed
+101828,2026-12-08,Mitt,Mjölkskummare,1,525.36,SEK,completed
+101829,2026-12-08,Mitt,Kaffebryggare,1,1307.19,SEK,completed
+101830,2026-12-08,Öst,Kaffebönor 1kg,1,187.96,SEK,Completed
+101831,2026-12-09,Norr,Kaffebönor 1kg,5,181.58,SEK,completed
+101832,2026-12-09,Öst,Termos,1,238.09,SEK,completed
+101833,2026-12-09,Öst,Mjölkskummare,10,47.87,EUR,completed
+101834,2026-12-10,Väst,Kvarn,1,1887.75,SEK,completed
+101835,2026-12-10,Mitt,Kaffebryggare,2,1322.84,SEK,completed
+101836,2026-12-10,Mitt,Kaffebryggare,1,1322.17,SEK,completed
+101837,2026-12-10,VÄST,Mjölkskummare,2,572.04,SEK,completed
+101838,2026-12-10,Mitt,Espressomaskin,1,7000.97,SEK,completed
+101839,2026-12-10,Syd,Kvarn,3,166.75,EUR,completed
+101840,2026-12-11,Norr,Kvarn,1,1942.72,SEK,Completed
+101841,2026-12-12,Syd,Kaffebryggare,3,1296.97,SEK,completed
+101842,2026-12-12,öst,Termos,10,260.33,SEK,Completed
+101843,2026-12-12,Öst,Kaffebönor 1kg,1,190.55,SEK,completed
+101844,2026-12-12,Väst,Kaffebryggare,5,1232.36,SEK,completed
+101845,12.12.2026,norr,Kaffebönor 1kg,1,191.20,SEK,Completed
+101846,2026-12-12,Norr,Kvarn,1,1921.05,SEK,completed
+101847,2026-12-12,Norr,Espressomaskin,1,6640.99,SEK,completed
+101848,2026-12-12,Syd,Kaffebönor 1kg,1,190.61,SEK,completed
+101849,2026-12-12,Väst,Kaffebryggare,1,1307.96,SEK,completed
+101850,2026-12-13,Öst,Kaffebönor 1kg,1,197.46,SEK,completed
+101851,2026-12-13,Öst,Mjölkskummare,5,566.19,SEK,completed
+101852,2026-12-13,Mitt,Kaffebönor 1kg,10,184.12,SEK,completed
+101853,2026-12-13,öst,Espressomaskin,10,6906.37,SEK,completed
+101854,2026-12-13,Syd,Kaffebönor 1kg,1,16.61,EUR,completed
+101855,2026-12-13,Öst,Kvarn,1,1803.95,SEK,completed
+101856,2026-12-14,Mitt,Kaffebönor 1kg,1,16.89,EUR,completed
+101857,2026-12-14, Syd ,Mjölkskummare,10,561.53,SEK,refunded
+101858,2026-12-14,Öst,Mjölkskummare,1,531.36,SEK,cancelled
+101859,2026-12-14,Syd,Termos,1,258.39,SEK,Completed
+101860,2026-12-14,Öst,Termos,10,257.55,SEK,completed
+101861,2026-12-15,Norr,Termos,2,247.44,SEK,Completed
+101862,2026-12-15,Mitt,Mjölkskummare,2,547.14,SEK,Completed
+101863,2026-12-15, Öst ,Termos,2,258.06,SEK,completed
+101864,2026-12-15,Norr,Kaffebönor 1kg,2,187.80,SEK,refunded
+101865,2026-12-15,Öst,Termos,1,250.40,SEK,completed
+101866,2026-12-15,Mitt,Espressomaskin,1,7121.35,SEK,completed
+101867,2026-12-15,Väst,Kvarn,2,168.12,EUR,completed
+101868,2026-12-15,Väst,Termos,1,243.62,SEK,completed
+101869,2026-12-15,Norr,Kvarn,2,1951.43,SEK,completed
+101870,2026-12-15,Syd,Termos,1,250.51,SEK,completed
+101871,2026-12-15,Väst,Kaffebönor 1kg,1,191.95,SEK,completed
+101872,2026-12-15,Norr,Kaffebönor 1kg,1,196.58,SEK,completed
+101873,2026-12-16,syd,Mjölkskummare,2,561.64,SEK,completed
+101874,2026-12-16,norr,Kvarn,1,1889.11,SEK,completed
+101875,2026-12-16,Mitt,Espressomaskin,1,7058.44,SEK,completed
+101876,2026-12-16,Syd,Mjölkskummare,1,48.50,EUR,completed
+101877,2026-12-16,Syd,Mjölkskummare,1,537.02,SEK,Completed
+101878,2026-12-16,Mitt,Mjölkskummare,10,48.91,EUR,completed
+101879,2026-12-17,Väst,Espressomaskin,5,7287.38,SEK,completed
+101880,2026-12-17,Väst,Mjölkskummare,3,569.96,SEK,completed
+101881,2026-12-17,Syd,Kaffebönor 1kg,2,181.07,SEK,completed
+101882,2026-12-17,Mitt,Kaffebryggare,1,1241.37,SEK,completed
+101883,2026-12-17,Öst,Kvarn,5,1859.76,SEK,completed
+101884,2026-12-17,SYD,Mjölkskummare,3,48.92,EUR,Completed
+101885,2026-12-17,Öst,Kaffebönor 1kg,1,193.22,SEK,completed
+101886,2026-12-18,Väst,Espressomaskin,1,7196.54,SEK,refunded
+101887,2026-12-18,Öst,Kvarn,2,1910.18,SEK,completed
+101888,2026-12-18,Mitt,Kaffebryggare,5,1276.55,SEK,completed
+101889,2026-12-18,Väst,Kaffebryggare,3,1354.42,SEK,completed
+101890,2026-12-18,Öst,Kaffebryggare,10,1282.18,SEK,completed
+101891,2026-12-18,Norr,Espressomaskin,2,7329.10,SEK,completed
+101892,2026-12-18,Syd,Termos,1,248.90,SEK,completed
+101893,2026-12-18,Mitt,Termos,1,248.61,SEK,Completed
+101894,2026-12-19,Syd,Kaffebönor 1kg,1,192.22,SEK,Completed
+101895,2026-12-19,Norr,Kaffebönor 1kg,1,17.17,EUR,completed
+101896,2026-12-19,Väst,Espressomaskin,1,6839.38,SEK,completed
+101897,2026-12-19,Väst,Kaffebönor 1kg,2,189.26,SEK,cancelled
+101898,2026-12-19,Norr,Kaffebönor 1kg,1,16.40,EUR,completed
+101899,2026-12-20,Mitt,Termos,2,258.96,SEK,completed
+101900,2026-12-20,Norr,Mjölkskummare,10,558.13,SEK,completed
+101901,2026-12-20,Mitt,Kvarn,1,167.26,EUR,completed
+101902,2026-12-20,Mitt,Espressomaskin,5,6676.82,SEK,completed
+101903,2026-12-20,Mitt,Espressomaskin,1,6684.49,SEK,completed
+101904,2026-12-20,öst,Mjölkskummare,1,561.27,SEK,cancelled
+101905,2026-12-21,syd,Kvarn,3,1962.38,SEK,completed
+101906,2026-12-21,Norr,Termos,1,250.82,SEK,completed
+101907,2026-12-21,Öst,Kaffebönor 1kg,10,195.98,SEK,completed
+101908,2026-12-21,Väst,Espressomaskin,10,7028.83,SEK,Completed
+101909,2026-12-21,Norr,Kvarn,10,1982.55,SEK,completed
+101910,21.12.2026,Syd,Termos,3,255.26,SEK,completed
+101911,2026-12-21,Väst,Kvarn,5,1869.55,SEK,completed
+101912,2026-12-21,Mitt,Kvarn,1,1798.84,SEK,completed
+101913,2026-12-22,Norr,Kvarn,2,1883.13,SEK,completed
+101914,2026-12-22,Väst,Mjölkskummare,3,540.43,SEK,completed
+101915,2026-12-22,SYD,Kaffebryggare,3,1294.62,SEK,completed
+101916,2026-12-23,Öst,Termos,2,239.27,SEK,completed
+101917,2026-12-23,norr,Kaffebryggare,2,1352.17,SEK,completed
+101918,2026-12-23,Öst,Espressomaskin,3,7334.12,SEK,completed
+101919,2026-12-23,Mitt,Termos,2,247.47,SEK,completed
+101920,2026-12-23,Syd,Kvarn,5,1922.27,SEK,completed
+101921,2026-12-23,Väst,Kvarn,1,1901.22,SEK,completed
+101922,2026-12-24,Mitt,Kaffebönor 1kg,2,182.82,SEK,completed
+101923,2026-12-24,Öst,Mjölkskummare,5,567.94,SEK,completed
+101924,2026-12-24,SYD,Mjölkskummare,5,573.14,SEK,completed
+101925,2026-12-24,Syd,Kaffebönor 1kg,10,187.69,SEK,completed
+101926,2026-12-24, Väst ,Termos,10,251.34,SEK,Completed
+101927,2026-12-24,Väst,Kaffebönor 1kg,1,192.40,SEK,completed
+101928,2026-12-24,Väst,Kvarn,2,1964.69,SEK,completed
+101929,2026-12-25,ÖST,Termos,1,240.67,SEK,completed
+101930,2026-12-25,Mitt,Espressomaskin,3,7300.32,SEK,completed
+101931,2026-12-25,Syd,Kvarn,2,173.32,EUR,completed
+101932,2026-12-25,Öst,Kvarn,2,1863.78,SEK,completed
+101933,2026-12-25,Mitt,Espressomaskin,5,7257.71,SEK,Completed
+101934,2026-12-25,Syd,Kvarn,3,1875.84,SEK,completed
+101935,2026-12-26,Öst,Kaffebryggare,3,1295.10,SEK,completed
+101936,2026-12-26,Väst,Espressomaskin,1,6823.99,SEK,completed
+101937,2026-12-26, Väst ,Espressomaskin,1,6891.00,SEK,completed
+101938,2026-12-26, Syd ,Mjölkskummare,1,49.10,EUR,completed
+101939,2026-12-26,Syd,Espressomaskin,2,7155.14,SEK,Completed
+101940,2026-12-27,Mitt,Kaffebryggare,2,1351.36,SEK,completed
+101941,2026-12-27,Öst,Kaffebönor 1kg,1,184.53,SEK,completed
+101942,2026-12-27,Öst,Termos,5,254.58,SEK,Completed
+101943,2026-12-27,VÄST,Termos,5,244.83,SEK,completed
+101944,2026-12-28,Syd,Kaffebönor 1kg,2,192.14,SEK,completed
+101945,28.12.2026,Norr,Kaffebryggare,2,1303.13,SEK,completed
+101946,2026-12-29,Öst,Kvarn,2,1900.36,SEK,Completed
+101947,2026-12-29,Norr,Kaffebönor 1kg,1,196.23,SEK,refunded
+101948,2026-12-30,Öst,Mjölkskummare,2,47.89,EUR,refunded
+101949,2026-12-30,Mitt,Kvarn,2,167.32,EUR,completed
+101950,2026-12-30,Syd,Mjölkskummare,1,48.00,EUR,completed
+101951,2026-12-30,Väst,Kvarn,10,1802.62,SEK,completed
+101952,2026-12-30,Öst,Kvarn,1,1811.33,SEK,refunded
+101953,2026-12-30,Öst,Kaffebryggare,1,1346.83,SEK,completed
+101954,2026-12-31,syd,Kaffebryggare,2,1296.78,SEK,completed
+101955,2026-12-31,Mitt,Espressomaskin,2,6962.88,SEK,completed
+101956,2026-12-31,Norr,Mjölkskummare,10,543.16,SEK,cancelled
+101957,2026-12-31,Mitt,Espressomaskin,2,7225.19,SEK,completed
+101958,2026-12-31,Mitt,Kvarn,10,1827.61,SEK,completed

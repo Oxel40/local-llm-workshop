@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="600" fill="#eef0f3"/>
+  <rect x="0" y="0" width="800" height="56" fill="#1f2a44"/>
+  <text x="24" y="36" font-size="20" fill="#ffffff" font-weight="bold">Kodkollen</text>
+  <text x="600" y="36" font-size="14" fill="#8a93a8">Help · Sign up</text>
+  <rect x="200" y="96" width="400" height="440" rx="8" fill="#ffffff" stroke="#d4d8e0"/>
+  <text x="232" y="146" font-size="24" fill="#1f2a44" font-weight="bold">Log in to you account</text>
+  <rect x="232" y="172" width="336" height="36" rx="4" fill="#fde8e8" stroke="#e5a3a3"/>
+  <text x="244" y="195" font-size="13" fill="#b42318">Error 0x80040154: request failed</text>
+  <text x="232" y="238" font-size="13" fill="#333">E-mail</text>
+  <rect x="232" y="246" width="336" height="38" rx="4" fill="#fff" stroke="#c9ced8"/>
+  <text x="244" y="270" font-size="14" fill="#d9dce2">name@company.com</text>
+  <text x="240" y="312" font-size="13" fill="#333">Pasword</text>
+  <rect x="244" y="320" width="324" height="38" rx="4" fill="#fff" stroke="#c9ced8"/>
+  <text x="256" y="344" font-size="14" fill="#d9dce2">••••••••</text>
+  <rect x="232" y="378" width="9" height="9" fill="#fff" stroke="#999"/>
+  <text x="246" y="387" font-size="10" fill="#aaa">I accept the terms and the privacy policy and agree to receive marketing</text>
+  <rect x="232" y="412" width="200" height="44" rx="6" fill="#2563eb"/>
+  <text x="332" y="440" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">Cancel</text>
+  <rect x="444" y="412" width="124" height="44" rx="6" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="506" y="440" font-size="14" fill="#9ca3af" text-anchor="middle">Sign in</text>
+  <text x="232" y="492" font-size="12" fill="#c7ccd6">Forgot password?</text>
+  <text x="232" y="516" font-size="12" fill="#2563eb">Logga in med BankID</text>
+</svg>

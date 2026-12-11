@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Order",
+  "type": "object",
+  "required": ["customer_company", "contact", "po_number", "items", "delivery", "invoice_address"],
+  "additionalProperties": false,
+  "properties": {
+    "customer_company": { "type": "string" },
+    "contact": {
+      "type": "object",
+      "required": ["name", "email", "phone"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" }
+      }
+    },
+    "po_number": { "type": ["string", "null"] },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["product", "quantity"],
+        "additionalProperties": false,
+        "properties": {
+          "product": { "type": "string" },
+          "quantity": { "type": "integer", "minimum": 1 },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "required": ["address", "latest_date", "instructions"],
+      "additionalProperties": false,
+      "properties": {
+        "address": { "type": "string" },
+        "latest_date": { "type": "string", "format": "date", "description": "YYYY-MM-DD" },
+        "instructions": { "type": ["string", "null"] }
+      }
+    },
+    "invoice_address": { "type": "string" }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transactions",
+  "type": "object",
+  "required": ["transactions", "total_spent_sek", "total_received_sek"],
+  "additionalProperties": false,
+  "properties": {
+    "transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "merchant", "amount_sek", "category", "pending"],
+        "additionalProperties": false,
+        "properties": {
+          "date": { "type": "string", "description": "YYYY-MM-DD" },
+          "merchant": { "type": "string" },
+          "amount_sek": { "type": "number", "description": "negative = money out" },
+          "original_currency": { "type": ["string", "null"] },
+          "category": {
+            "enum": ["housing", "groceries", "restaurants", "transport", "subscriptions",
+                     "alcohol", "shopping", "salary", "transfer", "refund", "telecom", "other"]
+          },
+          "pending": { "type": "boolean" }
+        }
+      }
+    },
+    "total_spent_sek": { "type": "number", "description": "sum of booked (non-pending) outgoing amounts, as a positive number" },
+    "total_received_sek": { "type": "number", "description": "sum of booked incoming amounts" }
+  }
+}

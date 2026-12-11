@@ -1,0 +1,20 @@
+Export från internetbanken – Lönekonto 1234 56 78901 – 2026-11-01 – 2026-11-30
+(copy-pasted, columns got mangled)
+
+2026-11-01  ÖVERFÖRING HYRA NOV            -9 850,00
+2026-11-02  SPOTIFY AB STOCKHOLM            -119,00
+03/11  ICA NARA SODERMALM   245,50 kr  (kort)
+2026-11-04  Swish från Erik L "pizza"        +180,00
+2026-11-05	SL ACCESS	-1 060,00
+6 nov   AMZN Mktp DE*2K4LL91  EUR 23.99  (SEK -276,12)
+2026-11-08  SYSTEMBOLAGET 1402               -389,00
+2026-11-09  ICA NARA SODERMALM               -87,90
+2026-11-10  LÖN NOVEMBER   ARBETSGIVARE AB  +34 120,00
+2026-11-12  SPOTIFY AB STOCKHOLM             +119,00   ÅTERBETALNING
+2026-11-14  Netflix.com                       -149,00
+2026-11-14  Netflix.com                       -149,00   PREL (reserverat)
+2026-11-17  CLAS OHLSON 0042              -1 299,00
+18/11 MAX BURGERS GBG C    -134,00
+2026-11-21  Swish till Anna S "julklapp"      -400,00
+2026-11-25  TELIA SVERIGE AB                  -399,00
+2026-11-28  ICA NARA SODERMALM               -412,35

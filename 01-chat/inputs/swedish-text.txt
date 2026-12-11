@@ -1,0 +1,25 @@
+Hej allihopa!
+
+Kort update om deploy-grejen: från och med måndag kör vi inte längre manuella
+deployer på fredagar, typ alls. Vi har haft tre incidenter sen september där
+någon pushade en hotfix fredag eftermiddag och sen var det ingen som kunde
+rulla tillbaka när det small, eftersom halva teamet redan dragit till stugan.
+
+Så det nya flödet är asså såhär: allt går via pipelinen, inga undantag. Är det
+en riktig nödsituation (prod nere, kunder påverkade) så pingar ni on-call i
+#incident och så tar vi beslutet tillsammans, och då är det minst två pers som
+är online tills det är verifierat. Feature flags ska användas för allt som är
+större än en buggfix, så att vi kan slå av saker utan att behöva deploya om.
+
+Jag vet att det här kommer kännas segt i början, speciellt för er som är vana
+att bara köra på, men ärligt talat så är det värt det. Förra incidenten kostade
+oss typ sex timmars felsökning på en lördag plus en sur kund som nästan sa upp
+avtalet.
+
+Vi kör en genomgång av pipelinen på torsdag kl 14 i stora rummet (och på Meet
+för er som jobbar hemifrån). Ta med frågor! Och om nån har idéer på hur vi kan
+göra rollbacks snabbare så är jag jätteintresserad, just nu tar det runt 25
+minuter vilket är alldeles för länge.
+
+Tack för att ni hänger med!
+/Lina, tech lead

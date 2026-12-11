@@ -1,0 +1,1 @@
+Explain to a junior developer, in about 200 words, what a hash map is, how collisions are handled, and when you would not use one.

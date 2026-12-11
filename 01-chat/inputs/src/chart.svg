@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="40" font-size="22" text-anchor="middle" fill="#111" font-weight="bold">Production deploys per month, 2026</text>
+  <text x="450" y="64" font-size="13" text-anchor="middle" fill="#666">Team Plattform</text>
+  <!-- y axis from 40 to 70 (truncated on purpose); plot area y 440 (40) .. 100 (70) -->
+  <line x1="90" y1="100" x2="90" y2="440" stroke="#333"/>
+  <line x1="90" y1="440" x2="860" y2="440" stroke="#333"/>
+  <g font-size="12" fill="#444" text-anchor="end">
+    <text x="82" y="444">40</text><text x="82" y="331">50</text><text x="82" y="217">60</text><text x="82" y="104">70</text>
+  </g>
+  <g stroke="#eee"><line x1="90" y1="327" x2="860" y2="327"/><line x1="90" y1="213" x2="860" y2="213"/><line x1="90" y1="100" x2="860" y2="100"/></g>
+  <text x="30" y="270" font-size="13" fill="#444" transform="rotate(-90 30 270)" text-anchor="middle">Deploys</text>
+  <g><rect x="100" y="304.0" width="44" height="136.0" fill="#3b6fd4"/>
+<text x="122" y="298.0" font-size="12" text-anchor="middle" fill="#111">52</text>
+<text x="122" y="460" font-size="12" text-anchor="middle" fill="#444">Jan</text>
+<rect x="163" y="270.0" width="44" height="170.0" fill="#3b6fd4"/>
+<text x="185" y="264.0" font-size="12" text-anchor="middle" fill="#111">55</text>
+<text x="185" y="460" font-size="12" text-anchor="middle" fill="#444">Feb</text>
+<rect x="226" y="236.0" width="44" height="204.0" fill="#3b6fd4"/>
+<text x="248" y="230.0" font-size="12" text-anchor="middle" fill="#111">58</text>
+<text x="248" y="460" font-size="12" text-anchor="middle" fill="#444">Mar</text>
+<rect x="289" y="202.0" width="44" height="238.0" fill="#3b6fd4"/>
+<text x="311" y="196.0" font-size="12" text-anchor="middle" fill="#111">61</text>
+<text x="311" y="460" font-size="12" text-anchor="middle" fill="#444">Apr</text>
+<rect x="352" y="247.3" width="44" height="192.7" fill="#3b6fd4"/>
+<text x="374" y="241.3" font-size="12" text-anchor="middle" fill="#111">57</text>
+<text x="374" y="460" font-size="12" text-anchor="middle" fill="#444">May</text>
+<rect x="415" y="179.3" width="44" height="260.7" fill="#3b6fd4"/>
+<text x="437" y="173.3" font-size="12" text-anchor="middle" fill="#111">63</text>
+<text x="437" y="460" font-size="12" text-anchor="middle" fill="#444">Jun</text>
+<rect x="478" y="349.3" width="44" height="90.7" fill="#3b6fd4"/>
+<text x="500" y="343.3" font-size="12" text-anchor="middle" fill="#111">48</text>
+<text x="500" y="460" font-size="12" text-anchor="middle" fill="#444">Jul</text>
+<rect x="541" y="315.3" width="44" height="124.7" fill="#3b6fd4"/>
+<text x="563" y="309.3" font-size="12" text-anchor="middle" fill="#111">51</text>
+<text x="563" y="460" font-size="12" text-anchor="middle" fill="#444">Aug</text>
+<rect x="604" y="213.3" width="44" height="226.7" fill="#3b6fd4"/>
+<text x="626" y="207.3" font-size="12" text-anchor="middle" fill="#111">60</text>
+<text x="626" y="460" font-size="12" text-anchor="middle" fill="#444">Sep</text>
+<rect x="667" y="145.3" width="44" height="294.7" fill="#3b6fd4"/>
+<text x="689" y="139.3" font-size="12" text-anchor="middle" fill="#111">66</text>
+<text x="689" y="460" font-size="12" text-anchor="middle" fill="#444">Oct</text>
+<rect x="730" y="168.0" width="44" height="272.0" fill="#3b6fd4"/>
+<text x="752" y="162.0" font-size="12" text-anchor="middle" fill="#111">64</text>
+<text x="752" y="460" font-size="12" text-anchor="middle" fill="#444">Nov</text>
+<rect x="793" y="394.7" width="44" height="45.3" fill="#c2410c"/>
+<text x="815" y="388.7" font-size="12" text-anchor="middle" fill="#111">44</text>
+<text x="815" y="460" font-size="12" text-anchor="middle" fill="#444">Dec</text>
+<text x="808" y="490" font-size="11" text-anchor="middle" fill="#c2410c">Dec: month to date</text></g>
+</svg>
