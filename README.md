@@ -38,7 +38,7 @@ app reads from. On 18 GB Macs, leave out the last two `models--` lines:
 ```sh
 mkdir -p ~/.cache/huggingface/hub
 cd "/Volumes/External SSD/huggingface/hub"
-rsync -a --exclude '*.downloadInProgress' \
+rsync -a --progress --exclude '*.downloadInProgress' \
   models--ggml-org--LFM3-Omni-2B-GGUF \
   models--ggml-org--gemma-4-12B-it-GGUF \
   models--unsloth--gemma-4-26B-A4B-it-GGUF \
