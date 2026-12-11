@@ -20,9 +20,11 @@ prefill makes agents slow, and every model makes things up with confidence.
 These were **not tested against live models** when the repo was built. Check
 them on a real machine:
 
-- [ ] README step 3 → restart app → `setup/check.sh` shows `ctx 32768` (65536 for Qwen4).
+- [ ] README step 3 → restart app → `setup/check.sh` shows `ctx 65536` (131072 for the 26B and Qwen4 on 32 GB+).
       If not, the app may need the section headers spelled differently; compare with
       `~/Library/Application Support/Llama/models.ini`.
+- [ ] 24 GB Mac (untested; sizes are estimates from 18/32 GB measurements): do the
+      26B and Qwen4 load at 64k context and stay fast? If Qwen4 swaps, try 32768.
 - [ ] `~/.llama-app/llama download -hf <repo>:<quant>` is the right download syntax (`llama download --help`).
 - [ ] `setup/bench.py --think on|off` actually toggles Qwen4's thinking (it sends
       `chat_template_kwargs.enable_thinking`). Look for "thinking: N chars" with `--show`.
@@ -52,7 +54,7 @@ them on a real machine:
 >    paste the settings commands and run `setup/check.sh`.
 > 5. Reply with your Mac model + RAM and whether check.sh was green.
 >
-> 18 GB Macs are fine for the chat part. The coding-agent part works best with 32 GB+.
+> 18 GB Macs are fine for the chat part. The coding-agent part works best with 24 GB+.
 
 ## Answer keys: chat
 

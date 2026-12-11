@@ -13,7 +13,7 @@
           "id": "ggml-org/LFM3-Omni-2B-GGUF:Q8_0",
           "name": "LFM3-Omni 2B (local)",
           "input": ["text", "image"],
-          "contextWindow": 32768,
+          "contextWindow": 65536,
           "maxTokens": 4096,
           "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
         },
@@ -21,7 +21,7 @@
           "id": "ggml-org/gemma-4-12B-it-GGUF:Q4_0",
           "name": "Gemma 4 12B (local)",
           "input": ["text", "image"],
-          "contextWindow": 32768,
+          "contextWindow": 65536,
           "maxTokens": 8192,
           "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
         },
@@ -29,7 +29,7 @@
           "id": "unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS",
           "name": "Gemma 4 26B-A4B (local)",
           "input": ["text", "image"],
-          "contextWindow": 32768,
+          "contextWindow": 65536,
           "maxTokens": 8192,
           "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
         },

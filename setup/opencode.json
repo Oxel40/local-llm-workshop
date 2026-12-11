@@ -14,17 +14,17 @@
         "ggml-org/LFM3-Omni-2B-GGUF:Q8_0": {
           "name": "LFM3-Omni 2B",
           "tool_call": true,
-          "limit": { "context": 32768, "output": 4096 }
+          "limit": { "context": 65536, "output": 4096 }
         },
         "ggml-org/gemma-4-12B-it-GGUF:Q4_0": {
           "name": "Gemma 4 12B",
           "tool_call": true,
-          "limit": { "context": 32768, "output": 8192 }
+          "limit": { "context": 65536, "output": 8192 }
         },
         "unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS": {
           "name": "Gemma 4 26B-A4B (MoE)",
           "tool_call": true,
-          "limit": { "context": 32768, "output": 8192 }
+          "limit": { "context": 65536, "output": 8192 }
         },
         "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS": {
           "name": "Qwen4 35B-A3B (MoE)",

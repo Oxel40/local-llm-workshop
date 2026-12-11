@@ -27,7 +27,7 @@ In the Llama app's chat window. Do 1–2, then pick what interests you.
 
 ## Part 2: Coding agent (≈25 min)
 
-A local model drives opencode or pi on small Python projects. Best on 32 GB+.
+A local model drives opencode or pi on small Python projects. Best on 24 GB+.
 Start with task 2: it's quick and graded.
 
 | # | Task | Level | Project | Graded by |

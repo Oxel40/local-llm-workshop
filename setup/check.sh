@@ -10,8 +10,8 @@ GB = 1024 ** 3
 MODELS = [  # (id, min RAM in GB, used for agents)
     ("ggml-org/LFM3-Omni-2B-GGUF:Q8_0", 16, False),
     ("ggml-org/gemma-4-12B-it-GGUF:Q4_0", 16, True),
-    ("unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS", 32, True),
-    ("ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS", 32, True),
+    ("unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS", 24, True),
+    ("ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS", 24, True),
 ]
 problems = 0
 

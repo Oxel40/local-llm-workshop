@@ -25,15 +25,15 @@ Check your RAM under Apple menu → About This Mac.
 |---|---|---|---|
 | all | `ggml-org/LFM3-Omni-2B-GGUF:Q8_0` | 2.4 GB | speed demo, watching a small model fail |
 | all | `ggml-org/gemma-4-12B-it-GGUF:Q4_0` | 7.6 GB | chat, images, audio, light agent work |
-| 32 GB+ | `unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS` | 15 GB | MoE: faster *and* better than the 12B |
-| 32 GB+ | `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS` | 38 GB | best agent model, thinking on/off |
+| 24 GB+ | `unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS` | 15 GB | MoE: faster *and* better than the 12B |
+| 24 GB+ | `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS` | 38 GB | best agent model, thinking on/off |
 
 Qwen4's size includes a 22 GB n-gram table that's memory-mapped, not loaded
-into RAM, so it runs on a 32 GB Mac with the workshop settings from step 3.
+into RAM, so it runs on a 24 GB+ Mac with the workshop settings from step 3.
 
 From the workshop USB drive (fast, no download). Plug it in, check you have
 room (`df -h ~`), then copy the models for your Mac into the folder the Llama
-app reads from. On 18/24 GB Macs, leave out the last two `models--` lines:
+app reads from. On 18 GB Macs, leave out the last two `models--` lines:
 
 ```sh
 mkdir -p ~/.cache/huggingface/hub
@@ -65,8 +65,10 @@ git clone <this repo> && cd local-llm-workshop
 ```sh
 mkdir -p ~/.config/llama
 cp setup/models.user.ini ~/.config/llama/models.user.ini
-# 32 GB+ only, adds Qwen4:
+# 24 GB+ only, adds Qwen4:
 sed "s|~/|$HOME/|" setup/qwen4.user.ini >> ~/.config/llama/models.user.ini
+# 24 GB only: 128k context doesn't fit next to the 26B or Qwen4, use 64k:
+sed -i '' 's/^ctx-size = 131072$/ctx-size = 65536/' ~/.config/llama/models.user.ini
 ```
 
 This replaces `~/.config/llama/models.user.ini`. If you've put your own
