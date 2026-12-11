@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pre-flight check. Run before the workshop (online) and again with Wi-Fi off.
+# Pre-flight check. Run before the workshop and at the start of it.
 #   setup/check.sh
 # Override the server with LLAMA_URL=http://127.0.0.1:9931
 LLAMA_URL="${LLAMA_URL:-http://127.0.0.1:9931}" exec python3 - "$@" <<'EOF'
@@ -8,10 +8,10 @@ import json, os, re, shutil, subprocess, sys, urllib.request
 URL = os.environ["LLAMA_URL"].rstrip("/")
 GB = 1024 ** 3
 MODELS = [  # (id, min RAM in GB, used for agents)
-    ("ggml-org/LFM3-1.7B-GGUF:Q8_0", 16, False),
+    ("ggml-org/LFM3-Omni-2B-GGUF:Q8_0", 16, False),
     ("ggml-org/gemma-4-12B-it-GGUF:Q4_0", 16, True),
-    ("ggml-org/gemma-4-26B-A4B-it-GGUF:Q4_0", 32, True),
-    ("ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M", 48, True),
+    ("unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS", 32, True),
+    ("ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS", 32, True),
 ]
 problems = 0
 
@@ -81,7 +81,7 @@ if others:
 
 print()
 if problems:
-    print("%d problem(s) above. Fix them while you still have network." % problems)
+    print("%d problem(s) above. Fix them before the workshop starts." % problems)
     sys.exit(1)
-print("All good. Now try it with Wi-Fi off.")
+print("All good.")
 EOF

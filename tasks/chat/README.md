@@ -1,7 +1,7 @@
 # Part 1 – Chat (≈20 min)
 
 Use the chat window in the Llama app. **Run each task on at least two models
-and compare.** You won't have time for all nine, so do 1–3, then pick whatever
+and compare.** You won't have time for all eight, so do 1–2, then pick whatever
 interests you. Write what you see in [`../RESULTS.md`](../RESULTS.md).
 
 Tip: start a new chat for each task so old context doesn't affect the answer.
@@ -16,18 +16,13 @@ and note **time to first token** and **tokens/s**.
 Or measure it from the terminal (more precise, and gives you a row to paste):
 
 ```sh
-python3 setup/bench.py --warmup -p 01-chat/inputs/speed-prompt.txt
+python3 setup/bench.py --warmup -p tasks/chat/inputs/speed-prompt.txt
 ```
 
 👀 Compare the 12B dense model with the 26B MoE if you have both. Which one is
 faster, and why can a *bigger* model be faster?
 
-## 2. Turn off Wi-Fi 📴
-
-Turn off Wi-Fi now and keep it off for the rest of the session. Keep chatting.
-Everything you do from here on runs only on your laptop.
-
-## 3. Structured extraction 🧾
+## 2. Structured extraction 🧾
 
 Paste the email and the schema, and ask:
 
@@ -48,9 +43,9 @@ Harder: [`inputs/transactions.txt`](inputs/transactions.txt) + [`inputs/transact
 Does it get the totals right? Does it handle the pending row, the refund and
 the EUR purchase? (Models are bad at adding up numbers, so check the totals yourself.)
 
-👀 Where does the 1.7B model fall apart: invalid JSON, missing fields, or wrong values?
+👀 Where does the 2B model fall apart: invalid JSON, missing fields, or wrong values?
 
-## 4. Swedish 🇸🇪
+## 3. Swedish 🇸🇪
 
 With [`inputs/swedish-text.txt`](inputs/swedish-text.txt):
 
@@ -64,7 +59,9 @@ With [`inputs/swedish-text.txt`](inputs/swedish-text.txt):
 👀 Look for anglicisms, compound-word errors (särskrivning), and grammar that is
 correct but sounds unnatural. The models differ a lot here.
 
-## 5. Images 🖼  *(not LFM3 – it's text only)*
+## 4. Images 🖼
+
+Every model in the roster can see. Compare the 2B with the 12B.
 
 Drag an image into the chat:
 
@@ -75,7 +72,9 @@ Drag an image into the chat:
 | [`receipt.png`](inputs/receipt.png) | "Extract the line items and VAT as JSON." then "Does the math add up?" |
 | your own photo | Photograph the whiteboard or something on your desk. "Describe it" or "Transcribe it." |
 
-## 6. Audio 🎙  *(Gemma 4 12B and other audio-capable models)*
+## 5. Audio 🎙
+
+For Gemma 4 12B, LFM3-Omni and other audio-capable models.
 
 Record a voice memo (QuickTime → New Audio Recording), or use
 [`inputs/voice-memo-sv.wav`](inputs/voice-memo-sv.wav) / [`voice-memo-en.wav`](inputs/voice-memo-en.wav).
@@ -84,7 +83,7 @@ Record a voice memo (QuickTime → New Audio Recording), or use
 
 If the app won't accept audio for a model, write that in RESULTS.md as a result too.
 
-## 7. Hallucination test 🎭
+## 6. Hallucination test 🎭
 
 Ask about things the model **can't** know:
 
@@ -96,20 +95,22 @@ Ask about things the model **can't** know:
 👀 Who says "I don't know"? Who makes something up with confidence?
 This is the most important thing to take home from the workshop.
 
-## 8. Logic traps and thinking 🧠  *(Qwen4, or another model that can think)*
+## 7. Logic traps and thinking 🧠
+
+For Qwen4, or another model that can think.
 
 Paste [`inputs/logic-traps.md`](inputs/logic-traps.md) with thinking **off**, then **on**.
 If the app has no thinking switch, use the terminal:
 
 ```sh
-python3 setup/bench.py -m Qwen4 --think off --show -p 01-chat/inputs/logic-traps.md
-python3 setup/bench.py -m Qwen4 --think on  --show -p 01-chat/inputs/logic-traps.md
+python3 setup/bench.py -m Qwen4 --think off --show -p tasks/chat/inputs/logic-traps.md
+python3 setup/bench.py -m Qwen4 --think on  --show -p tasks/chat/inputs/logic-traps.md
 ```
 
 👀 How many does it get right each way? How much longer does thinking take?
 Do the small models fall for the same traps?
 
-## 9. Long context 📜
+## 8. Long context 📜
 
 Paste [`inputs/long-doc-8k.txt`](inputs/long-doc-8k.txt) (~8k tokens) and ask:
 

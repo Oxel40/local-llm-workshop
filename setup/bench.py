@@ -3,11 +3,11 @@
 
     python3 setup/bench.py                          # all models, default prompt
     python3 setup/bench.py -m gemma-4-12B           # models whose id contains this
-    python3 setup/bench.py -p 01-chat/inputs/speed-prompt.txt
-    python3 setup/bench.py -m Qwen4 --think off -p 01-chat/inputs/logic-traps.md --show
-    python3 setup/bench.py -m Qwen4 --think on  -p 01-chat/inputs/logic-traps.md --show
+    python3 setup/bench.py -p tasks/chat/inputs/speed-prompt.txt
+    python3 setup/bench.py -m Qwen4 --think off -p tasks/chat/inputs/logic-traps.md --show
+    python3 setup/bench.py -m Qwen4 --think on  -p tasks/chat/inputs/logic-traps.md --show
 
-Output is a Markdown row per model, ready to paste into RESULTS.md.
+Output is a Markdown row per model, ready to paste into tasks/RESULTS.md.
 The first run of a model includes loading it from disk -- run twice and use
 the second number (or pass --warmup).
 Standard library only; no network beyond 127.0.0.1.

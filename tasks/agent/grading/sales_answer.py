@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Answer key for the sales-report task, computed from the data itself.
 
-    python3 02-agent/grading/sales_answer.py            # print the correct answer
-    python3 02-agent/grading/sales_answer.py --traps    # also show what each shortcut gives
+    python3 tasks/agent/grading/sales_answer.py            # print the correct answer
+    python3 tasks/agent/grading/sales_answer.py --traps    # also show what each shortcut gives
 """
 
 import csv

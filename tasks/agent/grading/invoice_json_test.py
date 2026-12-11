@@ -1,7 +1,7 @@
 """Hidden acceptance test for agent task 4 (--format json on invoice-cli).
 
 Run by grade.py with the participant's work copy on PYTHONPATH. The spec it
-checks is the one written in 02-agent/tasks.md.
+checks is the one written in tasks/agent/README.md.
 """
 
 import io

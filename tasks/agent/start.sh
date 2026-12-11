@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Make a fresh, git-tracked work copy of an agent project.
 #
-#   02-agent/start.sh invoice-cli          # creates work/invoice-cli
-#   02-agent/start.sh invoice-cli --force  # throw away the old copy and start over
+#   tasks/agent/start.sh invoice-cli          # creates work/invoice-cli
+#   tasks/agent/start.sh invoice-cli --force  # throw away the old copy and start over
 #
 # Inside the work copy:
 #   git diff baseline        what has the agent changed?
@@ -10,7 +10,7 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
-root="$(dirname "$here")"
+root="$(cd "$here/../.." && pwd)"
 projects="$here/projects"
 
 name="${1:-}"
@@ -50,4 +50,4 @@ echo
 echo "  cd work/$name"
 echo "  opencode            # or: pi"
 echo
-echo "When done:  python3 02-agent/grade.py <task>   (from the repo root)"
+echo "When done:  python3 tasks/agent/grade.py <task>   (from the repo root)"

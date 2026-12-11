@@ -11,8 +11,8 @@
         "apiKey": "local"
       },
       "models": {
-        "ggml-org/LFM3-1.7B-GGUF:Q8_0": {
-          "name": "LFM3 1.7B",
+        "ggml-org/LFM3-Omni-2B-GGUF:Q8_0": {
+          "name": "LFM3-Omni 2B",
           "tool_call": true,
           "limit": { "context": 32768, "output": 4096 }
         },
@@ -21,12 +21,12 @@
           "tool_call": true,
           "limit": { "context": 32768, "output": 8192 }
         },
-        "ggml-org/gemma-4-26B-A4B-it-GGUF:Q4_0": {
+        "unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS": {
           "name": "Gemma 4 26B-A4B (MoE)",
           "tool_call": true,
           "limit": { "context": 32768, "output": 8192 }
         },
-        "ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M": {
+        "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS": {
           "name": "Qwen4 35B-A3B (MoE)",
           "tool_call": true,
           "reasoning": true,

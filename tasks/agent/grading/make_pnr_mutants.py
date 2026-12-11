@@ -5,7 +5,7 @@ Each mutant is the original module with one small, realistic bug. The script
 checks that the original passes the reference suite and that the reference
 suite kills every mutant, so every mutant is catchable by a good test suite.
 
-    python3 02-agent/grading/make_pnr_mutants.py
+    python3 tasks/agent/grading/make_pnr_mutants.py
 """
 
 import os

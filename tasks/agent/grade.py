@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Grade an agent task in your work copy.
 
-    python3 02-agent/grade.py bugfix     # task 2, work/invoice-cli
-    python3 02-agent/grade.py tests      # task 3, work/personnummer (mutation score)
-    python3 02-agent/grade.py json       # task 4, work/invoice-cli
-    python3 02-agent/grade.py sales      # task 5, work/sales-report/answer.txt
-    python3 02-agent/grade.py refactor   # task 6, work/mdlite
+    python3 tasks/agent/grade.py bugfix     # task 2, work/invoice-cli
+    python3 tasks/agent/grade.py tests      # task 3, work/personnummer (mutation score)
+    python3 tasks/agent/grade.py json       # task 4, work/invoice-cli
+    python3 tasks/agent/grade.py sales      # task 5, work/sales-report/answer.txt
+    python3 tasks/agent/grade.py refactor   # task 6, work/mdlite
 
 Prints PASS or FAIL plus details. Exit code 0 on PASS.
 """
@@ -19,7 +19,7 @@ import sys
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
+ROOT = os.path.dirname(os.path.dirname(HERE))  # repo root
 WORK = os.path.join(ROOT, "work")
 GRADING = os.path.join(HERE, "grading")
 
@@ -91,7 +91,7 @@ def grade_tests(wd):
     with tempfile.TemporaryDirectory() as tmp:
         base = os.path.join(tmp, "p")
         shutil.copytree(wd, base, ignore=shutil.ignore_patterns(".git", "__pycache__"))
-        original = os.path.join(ROOT, "02-agent", "projects", "personnummer", "pnr", "personnummer.py")
+        original = os.path.join(ROOT, "tasks", "agent", "projects", "personnummer", "pnr", "personnummer.py")
         target = os.path.join(base, "pnr", "personnummer.py")
         shutil.copy(original, target)
         code, n, out = unittest_in(base, timeout=60)
@@ -190,7 +190,7 @@ def main():
     task = sys.argv[1]
     wd = os.path.join(WORK, TASK_PROJECT[task])
     if not os.path.isdir(wd):
-        sys.exit("No work copy at %s -- run: 02-agent/start.sh %s" % (wd, TASK_PROJECT[task]))
+        sys.exit("No work copy at %s -- run: tasks/agent/start.sh %s" % (wd, TASK_PROJECT[task]))
     print("Grading '%s' in %s" % (task, os.path.relpath(wd, ROOT)))
     ok = globals()["grade_" + task](wd)
     sys.exit(0 if ok else 1)

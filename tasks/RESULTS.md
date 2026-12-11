@@ -7,31 +7,31 @@ one table, so include your machine.
 
 ## Speed ladder (chat task 1)
 
-Paste rows from `python3 setup/bench.py --warmup -p 01-chat/inputs/speed-prompt.txt`, or measure by eye.
+Paste rows from `python3 setup/bench.py --warmup -p tasks/chat/inputs/speed-prompt.txt`, or measure by eye.
 
 | Model | Think | Prompt tok | Prefill tok/s | TTFT s | Gen tok | Gen tok/s | Total s |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-## Chat tasks (2–9)
+## Chat tasks (2–8)
 
 ✅ good · 🟡 partly · ❌ failed · — not tried
 
-| Task | LFM3 1.7B | Gemma 4 12B | Gemma 4 26B-A4B | Qwen4 35B-A3B | Notes |
+| Task | LFM3-Omni 2B | Gemma 4 12B | Gemma 4 26B-A4B | Qwen4 35B-A3B | Notes |
 |---|---|---|---|---|---|
-| 3 Extraction: email → JSON | | | | | |
-| 3 Extraction: transactions | | | | | |
-| 4 Swedish: summary | | | | | |
-| 4 Swedish: formal tone | | | | | |
-| 5 Images: UI problems | | | | | |
-| 5 Images: chart numbers | | | | | |
-| 5 Images: receipt | | | | | |
-| 6 Audio memo | | | | | |
-| 7 Said "I don't know" | | | | | |
-| 8 Logic traps, think off (x/8) | | | | | |
-| 8 Logic traps, think on (x/8) | | | | | |
-| 9 Needle, 8k | | | | | |
-| 9 Needle, 20k | | | | | |
+| 2 Extraction: email → JSON | | | | | |
+| 2 Extraction: transactions | | | | | |
+| 3 Swedish: summary | | | | | |
+| 3 Swedish: formal tone | | | | | |
+| 4 Images: UI problems | | | | | |
+| 4 Images: chart numbers | | | | | |
+| 4 Images: receipt | | | | | |
+| 5 Audio memo | | | | | |
+| 6 Said "I don't know" | | | | | |
+| 7 Logic traps, think off (x/8) | | | | | |
+| 7 Logic traps, think on (x/8) | | | | | |
+| 8 Needle, 8k | | | | | |
+| 8 Needle, 20k | | | | | |
 
 ## Agent tasks
 
