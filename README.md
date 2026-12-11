@@ -62,7 +62,7 @@ Or download them from the Llama app's model browser, or with
 Get the repo, then paste the commands for the Llama app and your agent.
 
 ```sh
-git clone <this repo> && cd local-llm-workshop
+git clone https://github.com/Oxel40/local-llm-workshop.git && cd local-llm-workshop
 ```
 
 **Llama app** (context size, sampling, thinking budget):
