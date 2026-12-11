@@ -7,12 +7,13 @@ import json, os, re, shutil, subprocess, sys, urllib.request
 
 URL = os.environ["LLAMA_URL"].rstrip("/")
 GB = 1024 ** 3
-MODELS = [  # (id, min RAM in GB, used for agents)
-    ("ggml-org/LFM3-Omni-2B-GGUF:Q8_0", 16, False),
-    ("ggml-org/gemma-4-12B-it-GGUF:Q4_0", 16, True),
-    ("unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS", 24, True),
-    ("ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS", 24, True),
+MODELS = [  # (id, tier: RAM in GB from, up to (None = no limit), used for agents)
+    ("ggml-org/LFM3-Omni-2B-GGUF:Q8_0", 0, None, False),
+    ("ggml-org/gemma-4-12B-it-GGUF:Q4_0", 0, 24, True),
+    ("unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS", 24, 32, True),
+    ("ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS", 32, None, True),
 ]
+TIER_NAME = {0: "18 GB", 24: "24 GB", 32: "32 GB+"}
 problems = 0
 
 def ok(msg): print("  \033[32m✓\033[0m " + msg)
@@ -56,13 +57,13 @@ def ctx_of(m):
     return int(hit.group(1)) if hit else None
 
 print("\nWorkshop models")
-for mid, min_ram, agentic in MODELS:
-    expected = ram == 0 or ram >= min_ram
+for mid, lo, hi, agentic in MODELS:
+    in_tier = ram == 0 or (ram >= lo and (hi is None or ram < hi))
     if mid not in served:
-        if expected:
+        if in_tier:
             bad("%s not installed  →  ~/.llama-app/llama download -hf %s" % (mid, mid))
         else:
-            print("  - %s (optional, needs %d GB+)" % (mid, min_ram))
+            print("  - %s (for %s Macs)" % (mid, TIER_NAME[lo]))
         continue
     m = served[mid]
     inputs = "+".join((m.get("architecture") or {}).get("input_modalities") or ["text"])
@@ -70,7 +71,7 @@ for mid, min_ram, agentic in MODELS:
     note = "ctx %s, input %s" % (ctx or "?", inputs)
     if agentic and ctx is not None and ctx < 32768:
         warn("%s  %s -- below 32k: copy the settings (README step 3) and restart the app" % (mid, note))
-    elif not expected:
+    elif ram < lo:
         warn("%s  %s -- installed, but %d GB RAM is tight for it" % (mid, note, ram))
     else:
         ok("%s  %s" % (mid, note))

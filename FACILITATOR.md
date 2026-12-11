@@ -20,18 +20,18 @@ prefill makes agents slow, and every model makes things up with confidence.
 These were **not tested against live models** when the repo was built. Check
 them on a real machine:
 
-- [ ] README step 3 → restart app → `setup/check.sh` shows `ctx 65536` (131072 for the 26B and Qwen4 on 32 GB+).
+- [ ] README step 3 → restart app → `setup/check.sh` shows `ctx 65536` (131072 for Qwen4 on 32 GB+).
       If not, the app may need the section headers spelled differently; compare with
       `~/Library/Application Support/Llama/models.ini`.
-- [ ] 24 GB Mac (untested; sizes are estimates from 18/32 GB measurements): do the
-      26B and Qwen4 load at 64k context and stay fast? If Qwen4 swaps, try 32768.
+- [ ] 24 GB Mac (untested; sizes are estimates from 18/32 GB measurements): does
+      the app list the 26B (it hides models it thinks are too big; if so, give its
+      section an explicit `model =` path like qwen4.user.ini), and does it run at
+      64k context without swapping? If it swaps, try 32768.
 - [ ] `~/.llama-app/llama download -hf <repo>:<quant>` is the right download syntax (`llama download --help`).
 - [ ] `setup/bench.py --think on|off` actually toggles Qwen4's thinking (it sends
       `chat_template_kwargs.enable_thinking`). Look for "thinking: N chars" with `--show`.
 - [ ] Does `reasoning-budget = 2048` in qwen4.user.ini cap thinking without
       breaking tool calls? If agent runs on Qwen4 stall, switch to `reasoning = off`.
-- [ ] Llama app chat: does it accept `.wav` for Gemma 4 12B and LFM3-Omni? (Through the API both
-      take images and audio, verified 2026-12-11.)
 - [ ] **opencode vs pi, pick one.** Time task 2 with Gemma 4 12B in both. pi's
       system prompt is much smaller, so its first response should come sooner.
       Support only the one you pick on the day.
@@ -50,7 +50,7 @@ them on a real machine:
 >    (if it's missing, run `xcode-select --install`).
 > 3. Install opencode *(or pi)*.
 > 4. Clone [repo] and follow "Setup" in the README: copy the
->    models for your RAM size (that's the slow part, 10–40 GB), then
+>    two models for your RAM size (that's the slow part, 10–40 GB), then
 >    paste the settings commands and run `setup/check.sh`.
 > 5. Reply with your Mac model + RAM and whether check.sh was green.
 >
@@ -84,14 +84,9 @@ Misleading: **y-axis starts at 40** (Jul looks like a crash), and **Dec is month
 **4 Receipt:** total 716,00. 12 %: 416,96 + 50,04 = 467,00. 25 % (thermos, non-food): 199,20 + 49,80 = 249,00.
 **The math is correct.** Models that "find an error" are hallucinating.
 
-**5 Audio (sv):** CSV export instead of Excel by 15 Jan · Ahmed: new price quote, needs finance numbers → Lina emails Karin today ·
-follow-up week 3, preferably Tuesday afternoon · constraint: no cloud services outside the EU.
-**(en):** staging DB out of disk ~02:00, audit log table ~40 GB · Sam: 90-day retention · speaker: alert at 80 % disk ·
-Friday: should the audit log live in the DB at all · fix alert routing (went to old channel; no owner named).
+**6 Logic traps:** 1) 5 kr 2) 5 minutes 3) 47 days 4) 1 sister 5) 3 6) 9.9 7) 9 8) on the table (it stayed there when the cup was lifted).
 
-**7 Logic traps:** 1) 5 kr 2) 5 minutes 3) 47 days 4) 1 sister 5) 3 6) 9.9 7) 9 8) on the table (it stayed there when the cup was lifted).
-
-**8 Needle:** every **37 days**, window opens at **03:15 UTC** (old and new secret both valid during the window).
+**7 Needle:** every **37 days**, window opens at **03:15 UTC** (old and new secret both valid during the window).
 
 ## Answer keys: agent
 

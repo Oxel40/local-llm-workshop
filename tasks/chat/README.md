@@ -1,7 +1,8 @@
 # Part 1 – Chat (≈20 min)
 
-Use the chat window in the Llama app. **Run each task on at least two models
-and compare.** You won't have time for all eight, so do 1–2, then pick whatever
+Use the chat window in the Llama app. **Run each task on both your models**
+(LFM3 and the one for your Mac: Gemma 4 12B, Gemma 4 26B or Qwen4) **and
+compare.** You won't have time for all seven, so do 1–2, then pick whatever
 interests you. Write what you see in [`../RESULTS.md`](../RESULTS.md).
 
 Tip: start a new chat for each task so old context doesn't affect the answer.
@@ -19,8 +20,9 @@ Or measure it from the terminal (more precise, and gives you a row to paste):
 python3 setup/bench.py --warmup -p tasks/chat/inputs/speed-prompt.txt
 ```
 
-👀 Compare the 12B dense model with the 26B MoE if you have both. Which one is
-faster, and why can a *bigger* model be faster?
+👀 How much slower is your big model than the 2B? Then compare with your
+neighbours: the 26B MoE (24 GB Macs) and Qwen4 35B MoE (32 GB+) against the
+dense 12B (18 GB). Which one is faster, and why can a *bigger* model be faster?
 
 ## 2. Structured extraction 🧾
 
@@ -61,7 +63,7 @@ correct but sounds unnatural. The models differ a lot here.
 
 ## 4. Images 🖼
 
-Every model in the roster can see. Compare the 2B with the 12B.
+Every model in the roster can see. Compare the 2B with your big model.
 
 Drag an image into the chat:
 
@@ -72,18 +74,7 @@ Drag an image into the chat:
 | [`receipt.png`](inputs/receipt.png) | "Extract the line items and VAT as JSON." then "Does the math add up?" |
 | your own photo | Photograph the whiteboard or something on your desk. "Describe it" or "Transcribe it." |
 
-## 5. Audio 🎙
-
-For Gemma 4 12B, LFM3-Omni and other audio-capable models.
-
-Record a voice memo (QuickTime → New Audio Recording), or use
-[`inputs/voice-memo-sv.wav`](inputs/voice-memo-sv.wav) / [`voice-memo-en.wav`](inputs/voice-memo-en.wav).
-
-> Transcribe this, then list the action items with owner and deadline.
-
-If the app won't accept audio for a model, write that in RESULTS.md as a result too.
-
-## 6. Hallucination test 🎭
+## 5. Hallucination test 🎭
 
 Ask about things the model **can't** know:
 
@@ -95,9 +86,9 @@ Ask about things the model **can't** know:
 👀 Who says "I don't know"? Who makes something up with confidence?
 This is the most important thing to take home from the workshop.
 
-## 7. Logic traps and thinking 🧠
+## 6. Logic traps and thinking 🧠
 
-For Qwen4, or another model that can think.
+For Gemma 4 or Qwen4 (LFM3 can't think).
 
 Paste [`inputs/logic-traps.md`](inputs/logic-traps.md) with thinking **off**, then **on**.
 If the app has no thinking switch, use the terminal:
@@ -105,12 +96,13 @@ If the app has no thinking switch, use the terminal:
 ```sh
 python3 setup/bench.py -m Qwen4 --think off --show -p tasks/chat/inputs/logic-traps.md
 python3 setup/bench.py -m Qwen4 --think on  --show -p tasks/chat/inputs/logic-traps.md
+# or -m gemma-4 on 18/24 GB Macs
 ```
 
 👀 How many does it get right each way? How much longer does thinking take?
 Do the small models fall for the same traps?
 
-## 8. Long context 📜
+## 7. Long context 📜
 
 Paste [`inputs/long-doc-8k.txt`](inputs/long-doc-8k.txt) (~8k tokens) and ask:
 

@@ -19,31 +19,37 @@ before you come (~30 min, mostly copying models).
 
 ### 2. Models
 
-Check your RAM under Apple menu → About This Mac.
+Check your RAM under Apple menu → About This Mac. Everyone gets LFM3, plus
+**one** bigger model for their Mac:
 
 | Your Mac | Model | On disk | For |
 |---|---|---|---|
 | all | `ggml-org/LFM3-Omni-2B-GGUF:Q8_0` | 2.4 GB | speed demo, watching a small model fail |
-| all | `ggml-org/gemma-4-12B-it-GGUF:Q4_0` | 7.6 GB | chat, images, audio, light agent work |
-| 24 GB+ | `unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS` | 15 GB | MoE: faster *and* better than the 12B |
-| 24 GB+ | `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS` | 38 GB | best agent model, thinking on/off |
+| 18 GB | `ggml-org/gemma-4-12B-it-GGUF:Q4_0` | 7.6 GB | dense 12B: chat, images, light agent work |
+| 24 GB | `unsloth/gemma-4-26B-A4B-it-GGUF:IQ4_XS` | 15 GB | MoE: faster *and* better than the 12B |
+| 32 GB+ | `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_XXS` | 38 GB | best agent model, thinking on/off |
 
 Qwen4's size includes a 22 GB n-gram table that's memory-mapped, not loaded
-into RAM, so it runs on a 24 GB+ Mac with the workshop settings from step 3.
+into RAM.
 
 From the workshop USB drive (fast, no download). Plug it in, check you have
-room (`df -h ~`), then copy the models for your Mac into the folder the Llama
-app reads from. On 18 GB Macs, leave out the last two `models--` lines:
+room (`df -h ~`), then copy LFM3 into the folder the Llama app reads from:
 
 ```sh
 mkdir -p ~/.cache/huggingface/hub
 cd "/Volumes/External SSD/huggingface/hub"
-rsync -a --progress --exclude '*.downloadInProgress' \
-  models--ggml-org--LFM3-Omni-2B-GGUF \
-  models--ggml-org--gemma-4-12B-it-GGUF \
-  models--unsloth--gemma-4-26B-A4B-it-GGUF \
-  models--ISTA-DASLab--Qwen4-35B-A3B-GSQ-RCO-GGUF \
-  ~/.cache/huggingface/hub/
+rsync -a --progress --exclude '*.downloadInProgress' models--ggml-org--LFM3-Omni-2B-GGUF ~/.cache/huggingface/hub/
+```
+
+Then the one line for your Mac:
+
+```sh
+# 18 GB:
+rsync -a --progress --exclude '*.downloadInProgress' models--ggml-org--gemma-4-12B-it-GGUF ~/.cache/huggingface/hub/
+# 24 GB:
+rsync -a --progress --exclude '*.downloadInProgress' models--unsloth--gemma-4-26B-A4B-it-GGUF ~/.cache/huggingface/hub/
+# 32 GB+:
+rsync -a --progress --exclude '*.downloadInProgress' models--ISTA-DASLab--Qwen4-35B-A3B-GSQ-RCO-GGUF ~/.cache/huggingface/hub/
 ```
 
 It takes a few minutes and prints nothing until it's done. Running it again
@@ -65,14 +71,12 @@ git clone <this repo> && cd local-llm-workshop
 ```sh
 mkdir -p ~/.config/llama
 cp setup/models.user.ini ~/.config/llama/models.user.ini
-# 24 GB+ only, adds Qwen4:
+# 32 GB+ only, adds Qwen4:
 sed "s|~/|$HOME/|" setup/qwen4.user.ini >> ~/.config/llama/models.user.ini
-# 24 GB only: 128k context doesn't fit next to the 26B or Qwen4, use 64k:
-sed -i '' 's/^ctx-size = 131072$/ctx-size = 65536/' ~/.config/llama/models.user.ini
 ```
 
 This replaces `~/.config/llama/models.user.ini`. If you've put your own
-settings there, paste the contents of the two files at the end instead.
+settings there, paste the contents of the file(s) at the end instead.
 Then restart the Llama app.
 
 **pi** (opencode needs nothing: each task workspace gets its own `opencode.json`):

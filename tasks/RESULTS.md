@@ -3,7 +3,7 @@
 Fill in your own rows. At the end we combine every laptop's results into
 one table, so include your machine.
 
-**Machine:** M_ ___, ___ GB  **Name/handle:** ______
+**Machine:** M_ ___, ___ GB  **Big model:** Gemma 4 12B / Gemma 4 26B-A4B / Qwen4 35B-A3B  **Name/handle:** ______
 
 ## Speed ladder (chat task 1)
 
@@ -13,25 +13,24 @@ Paste rows from `python3 setup/bench.py --warmup -p tasks/chat/inputs/speed-prom
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-## Chat tasks (2–8)
+## Chat tasks (2–7)
 
 ✅ good · 🟡 partly · ❌ failed · — not tried
 
-| Task | LFM3-Omni 2B | Gemma 4 12B | Gemma 4 26B-A4B | Qwen4 35B-A3B | Notes |
-|---|---|---|---|---|---|
-| 2 Extraction: email → JSON | | | | | |
-| 2 Extraction: transactions | | | | | |
-| 3 Swedish: summary | | | | | |
-| 3 Swedish: formal tone | | | | | |
-| 4 Images: UI problems | | | | | |
-| 4 Images: chart numbers | | | | | |
-| 4 Images: receipt | | | | | |
-| 5 Audio memo | | | | | |
-| 6 Said "I don't know" | | | | | |
-| 7 Logic traps, think off (x/8) | | | | | |
-| 7 Logic traps, think on (x/8) | | | | | |
-| 8 Needle, 8k | | | | | |
-| 8 Needle, 20k | | | | | |
+| Task | LFM3-Omni 2B | Big model | Notes |
+|---|---|---|---|
+| 2 Extraction: email → JSON | | | |
+| 2 Extraction: transactions | | | |
+| 3 Swedish: summary | | | |
+| 3 Swedish: formal tone | | | |
+| 4 Images: UI problems | | | |
+| 4 Images: chart numbers | | | |
+| 4 Images: receipt | | | |
+| 5 Said "I don't know" | | | |
+| 6 Logic traps, think off (x/8) | — | | |
+| 6 Logic traps, think on (x/8) | — | | |
+| 7 Needle, 8k | | | |
+| 7 Needle, 20k | | | |
 
 ## Agent tasks
 

@@ -26,10 +26,10 @@ python3 ../../tasks/agent/grade.py bugfix   # PASS / FAIL
 (The grade commands below are written from the repo root. From inside
 `work/<project>`, put `../../` in front of `tasks/agent/grade.py`.)
 
-**Which model?** Use the best one you have for agent work: Qwen4 35B-A3B >
-Gemma 4 26B-A4B > Gemma 4 12B. Then try the same task with a weaker model and
-see where it breaks. LFM3-Omni 2B can make a single tool call, but try it on a
-real task once to see how far a 2B model gets on its own.
+**Which model?** Your big one (best for agent work: Qwen4 35B-A3B >
+Gemma 4 26B-A4B > Gemma 4 12B). LFM3-Omni 2B can make a single tool call, but
+try it on a real task once to see how far a 2B model gets on its own. Compare
+with neighbours on other tiers to see where each model breaks.
 
 **Slow first answer?** The agent sends several thousand tokens of
 instructions and tool definitions before your prompt, and the model has to

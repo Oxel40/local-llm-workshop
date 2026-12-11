@@ -7,9 +7,8 @@
 | `transactions.txt` + `transactions-schema.json` | 2 – structured extraction (harder) |
 | `swedish-text.txt` | 3 – Swedish |
 | `ui-screenshot.png`, `chart.png`, `receipt.png` | 4 – images (plus a whiteboard photo you take yourself) |
-| `voice-memo-sv.wav`, `voice-memo-en.wav` | 5 – audio (or record your own) |
-| `logic-traps.md` | 7 – thinking on/off |
-| `long-doc-8k.txt`, `long-doc-20k.txt` | 8 – long context (RFC 6749 with one sentence added) |
+| `logic-traps.md` | 6 – thinking on/off |
+| `long-doc-8k.txt`, `long-doc-20k.txt` | 7 – long context (RFC 6749 with one sentence added) |
 
 `src/` holds the SVG sources of the images; re-render with
 `rsvg-convert -w 1200 src/chart.svg -o chart.png`.

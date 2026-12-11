@@ -20,10 +20,9 @@ In the Llama app's chat window. Do 1–2, then pick what interests you.
 | 2 | [Structured extraction](chat/README.md#2-structured-extraction-) | Email/transactions → JSON. Valid? Complete? Made up? | all |
 | 3 | [Swedish](chat/README.md#3-swedish-) | Summaries, tone and translation in Swedish | all |
 | 4 | [Images](chat/README.md#4-images-) | UI review, chart numbers, receipt math | all |
-| 5 | [Audio](chat/README.md#5-audio-) | Voice memo → action items | Gemma 4 12B, LFM3-Omni |
-| 6 | [Hallucination](chat/README.md#6-hallucination-test-) | Who says "I don't know"? | all |
-| 7 | [Logic traps](chat/README.md#7-logic-traps-and-thinking-) | Thinking on vs off | Qwen4 |
-| 8 | [Long context](chat/README.md#8-long-context-) | Needle in 8k/20k tokens, and how slow prefill is | 12B+ |
+| 5 | [Hallucination](chat/README.md#5-hallucination-test-) | Who says "I don't know"? | all |
+| 6 | [Logic traps](chat/README.md#6-logic-traps-and-thinking-) | Thinking on vs off | Gemma 4, Qwen4 |
+| 7 | [Long context](chat/README.md#7-long-context-) | Needle in 8k/20k tokens, and how slow prefill is | Gemma 4, Qwen4 |
 
 ## Part 2: Coding agent (≈25 min)
 
