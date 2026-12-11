@@ -14,8 +14,7 @@ before you come (~30 min, mostly copying models).
 - The **Llama app**, installed and running.
 - **python3** 3.9+ and **git**: `python3 --version && git --version`.
   If either is missing, run `xcode-select --install`.
-- A coding agent: **[opencode](https://opencode.ai)** or
-  **[pi](https://github.com/earendil-works/pi)**, whichever we announce.
+- A coding agent: **[opencode](https://opencode.ai)**
 
 ### 2. Models
 
